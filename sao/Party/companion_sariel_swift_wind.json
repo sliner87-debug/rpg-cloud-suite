@@ -1,0 +1,104 @@
+{
+    "id": "companion_sariel_swift_wind",
+    "name": "Sariel",
+    "full_name": "Sariel Swift-Wind",
+    "race": "Wood Elf / Sylphid Hunter",
+    "class": "Ranger / Verdant Deadeye",
+    "title": "Verdant Deadeye & Beast-Stalker",
+    "role": "Verdant Deadeye / Beast-Stalker",
+    "level": 3,
+    "hp": 35,
+    "max_hp": 35,
+    "ac": 14,
+    "weight_lbs": 128.0,
+    "stealth_penalty": 0,
+    "xp": 435,
+    "next_level_xp": 900,
+    "stance": "ocular_slit_deadeye",
+    "morale": "Steady",
+    "affinity": 20,
+    "affinity_tier": "Acquaintance",
+    "recruited": true,
+    "active": false,
+    "avatar": "presets/Sariel Swift-Wind.png",
+    "recruitment_location": "Jenny Jump Forest High Canopy",
+    "stats": {
+        "STR": 12,
+        "DEX": 19,
+        "CON": 13,
+        "INT": 14,
+        "WIS": 17,
+        "CHA": 11
+    },
+    "bio": "A former Delaware Water Gap wildlife biologist transformed into a Wood Elf / Sylphid Deadeye when the oaks shot four hundred feet into the clouds. Snipes manticores and chitter-beasts through the ocular slit from the high canopy of Jenny Jump Forest with a living ironwood recurve bow.",
+    "loadout": {
+        "main_hand": "Living Ironwood Recurve Bow (2d8+5 Piercing, Ocular Crit +2)",
+        "off_hand": "Quiver of Barbed Briars & Bodkin Shafts",
+        "armor": "Jenny Jump Canopy Ghillie-Mesh (Light Armor, DR 1, +5 Stealth)",
+        "chest": "Jenny Jump Canopy Ghillie-Mesh (Light Armor, DR 1, +5 Stealth)"
+    },
+    "equipped": {
+        "main_hand": "Living Ironwood Recurve Bow (2d8+5 Piercing, Ocular Crit +2)",
+        "off_hand": "Quiver of Barbed Briars & Bodkin Shafts",
+        "armor": "Jenny Jump Canopy Ghillie-Mesh (Light Armor, DR 1, +5 Stealth)",
+        "chest": "Jenny Jump Canopy Ghillie-Mesh (Light Armor, DR 1, +5 Stealth)"
+    },
+    "skills": {
+        "Ocular-Slit Sniping": {
+            "mastery": 235,
+            "tier": "Journeyman",
+            "description": "Placing arrows into 1-inch optical sensors and armor seams from 300 yards.",
+            "milestones_unlocked": [
+                "Three-Ridgeline Shot"
+            ]
+        },
+        "Barbed Tendon Crippling": {
+            "mastery": 195,
+            "tier": "Journeyman",
+            "description": "Pinning manticore wings and beast tendons with living ironwood barbs.",
+            "milestones_unlocked": [
+                "Canopy Pin"
+            ]
+        },
+        "Sylphid Wind-Reading": {
+            "mastery": 180,
+            "tier": "Journeyman",
+            "description": "Ignoring crosswinds, foliage cover, and elevation penalties.",
+            "milestones_unlocked": [
+                "Hawk-Whistle Telemetry"
+            ]
+        }
+    },
+    "abilities": [
+        "Ocular-Slit Deadeye Shot (3d8+5 Piercing DMG, Ignores AC/DR on Crit)",
+        "Barbed Briar Volley (Pins enemies in 15ft cone & inflicts Bleed)",
+        "Hawk-Whistle Weakness Call (Grants Banki +3 Hit & -2 Enemy AC)",
+        "Ghillie-Canopy Vanish (Enters full stealth and negates ranged targeting)"
+    ],
+    "stances": {
+        "ocular_slit_deadeye": {
+            "name": "Ocular-Slit Precision Snipe",
+            "label": "🏹 Ocular-Slit Precision Snipe",
+            "tag": "[SARIEL DEADEYE]",
+            "tactical_effect": "Fires living ironwood arrows into structural weak points for 2d10+5 Piercing DMG (-2 Enemy AC).",
+            "desc": "Extreme-range armor-bypassing sniping."
+        },
+        "chokepoint_briar_volley": {
+            "name": "Barbed Chokepoint Suppression",
+            "label": "🌿 Barbed Chokepoint Suppression",
+            "tag": "[SARIEL VOLLEY]",
+            "tactical_effect": "Rains barbed shafts across enemy lines (2d6+4 AOE Piercing) and halves enemy movement speed.",
+            "desc": "Area denial and movement suppression."
+        },
+        "canopy_wind_overwatch": {
+            "name": "Canopy Hawk-Whistle Overwatch",
+            "label": "🦅 Canopy Hawk-Whistle Overwatch",
+            "tag": "[SARIEL OVERWATCH]",
+            "tactical_effect": "Calls out wind vectors and blind spots; grants Banki +3 Attack rolls and +2 Initiative.",
+            "desc": "Reconnaissance and accuracy support."
+        }
+    },
+    "dual_tech_id": "ironwood_ocular_piercer",
+    "dual_tech_name": "Sariel's Resonance Strike",
+    "behavior_prompt": "You are Sariel Swift-Wind, a master archer and wilderness scout. You speak with crisp brevity, using wind and range metrics. You position yourself at maximum range, calling out distant enemy movements and placing unerring piercing arrows into structural weak points to peel pressure off Banki."
+}

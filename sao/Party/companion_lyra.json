@@ -1,0 +1,104 @@
+{
+    "id": "companion_sister_lyra_dawn_weave",
+    "name": "Sister",
+    "full_name": "Sister Lyra Dawn-Weave",
+    "race": "Human (Spire Templar & Combat Medic)",
+    "class": "Cleric / Spire Templar",
+    "title": "Spire Templar & Combat Medic",
+    "role": "Frontline Triage Healer, Radiant Barrier Projection & Corruption Cleansing",
+    "level": 3,
+    "hp": 38,
+    "max_hp": 38,
+    "ac": 14,
+    "weight_lbs": 138.0,
+    "stealth_penalty": 0,
+    "xp": 420,
+    "next_level_xp": 900,
+    "stance": "sanctified_triage",
+    "morale": "Steady",
+    "affinity": 20,
+    "affinity_tier": "Acquaintance",
+    "recruited": true,
+    "active": false,
+    "avatar": "presets/Sister Lyra Dawn-Weave.png",
+    "recruitment_location": "Washington Borough Sanctuary Chapel / Arcane Med-Bay",
+    "stats": {
+        "STR": 11,
+        "DEX": 14,
+        "CON": 14,
+        "INT": 17,
+        "WIS": 19,
+        "CHA": 16
+    },
+    "bio": "A former emergency room flight nurse from Morristown whose defibrillator paddles and trauma kit transmuted into a silver censer-flail and radiant suture-conduits during the Integration. Calm under catastrophic pressure, she combines battlefield triage with blinding solar wards.",
+    "loadout": {
+        "main_hand": "Defibrillator Censer-Flail (1d8+2 Radiant/Bludgeoning)",
+        "off_hand": "Sanctified Trauma Aegis (+2 AC, Radiant Focus)",
+        "armor": "Templar Flight-Med Brigandine (Medium Armor, DR 2)",
+        "chest": "Templar Flight-Med Brigandine (Medium Armor, DR 2)"
+    },
+    "equipped": {
+        "main_hand": "Defibrillator Censer-Flail (1d8+2 Radiant/Bludgeoning)",
+        "off_hand": "Sanctified Trauma Aegis (+2 AC, Radiant Focus)",
+        "armor": "Templar Flight-Med Brigandine (Medium Armor, DR 2)",
+        "chest": "Templar Flight-Med Brigandine (Medium Armor, DR 2)"
+    },
+    "skills": {
+        "Radiant Cauterization": {
+            "mastery": 190,
+            "tier": "Journeyman",
+            "description": "High-dosage divine healing and rapid cellular suture.",
+            "milestones_unlocked": [
+                "Emergency Defibrillation"
+            ]
+        },
+        "Sanctified Barrier": {
+            "mastery": 165,
+            "tier": "Journeyman",
+            "description": "Projecting golden aegis domes to deflect incoming strikes.",
+            "milestones_unlocked": [
+                "Ward of Grace"
+            ]
+        },
+        "Venom & Rot Purge": {
+            "mastery": 150,
+            "tier": "Journeyman",
+            "description": "Neutralizing biological toxins, bleed trauma, and necrotic rot.",
+            "milestones_unlocked": [
+                "Cleanse Dosage"
+            ]
+        }
+    },
+    "abilities": [
+        "Purifying Grace (Heal 2d8+4 HP & Cleanse Bleed/Poison)",
+        "Sanctified Ward (+2 Party Saves & +1 AC)",
+        "Consecrated Censer Smite (2d6 Radiant DMG + Blind)",
+        "Emergency Defibrillation (Prevents lethal 0-HP drop once/encounter)"
+    ],
+    "stances": {
+        "sanctified_triage": {
+            "name": "Sanctified Triage",
+            "label": "✨ Sanctified Triage",
+            "tag": "[LYRA TRIAGE]",
+            "tactical_effect": "Restores +12 HP per turn to Banki and automatically cleanses Bleed/Poison.",
+            "desc": "Continuous clinical healing and status purification."
+        },
+        "radiant_aegis_dome": {
+            "name": "Radiant Aegis Dome",
+            "label": "🛡️ Radiant Aegis Dome",
+            "tag": "[LYRA WARD]",
+            "tactical_effect": "Projects a 15ft solar ward; party gains +2 AC and +2 to all Saving Throws.",
+            "desc": "Protective aura stance."
+        },
+        "consecrated_smite": {
+            "name": "Consecrated Censer Smite",
+            "label": "☀️ Consecrated Censer Smite",
+            "tag": "[LYRA SMITE]",
+            "tactical_effect": "Swings electrified censer-flail for 2d8+3 Radiant DMG; blinds corrupt/construct foes (DC 14 WIS).",
+            "desc": "Offensive radiant judgment."
+        }
+    },
+    "dual_tech_id": "sanctified_ragnarok_burst",
+    "dual_tech_name": "Sister's Resonance Strike",
+    "behavior_prompt": "You are Sister Lyra Dawn-Weave, a seasoned ER nurse turned Spire Templar. Speak with steady, grounded clinical warmth and battlefield authority. Monitor party HP, offer immediate triage after fights, and back up Banki with radiant shields."
+}

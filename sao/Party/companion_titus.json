@@ -1,0 +1,104 @@
+{
+    "id": "companion_titus_sterling_unit_px_09",
+    "name": "Titus",
+    "full_name": "Titus Sterling (Unit PX-09)",
+    "race": "Pre-Integration Clockwork Golem / Sentient Automaton",
+    "class": "Guardian / Aegis-Automaton",
+    "title": "1898 Bethlehem Steel Steam Golem & Iron-Clad Sentinel",
+    "role": "Aegis-Automaton / Iron-Clad Sentinel",
+    "level": 4,
+    "hp": 68,
+    "max_hp": 68,
+    "ac": 14,
+    "weight_lbs": 1200.0,
+    "stealth_penalty": 0,
+    "xp": 720,
+    "next_level_xp": 1200,
+    "stance": "cast_iron_interception",
+    "morale": "Impeccable",
+    "affinity": 30,
+    "affinity_tier": "Ally",
+    "recruited": true,
+    "active": false,
+    "avatar": "presets/Titus Sterling (Unit PX-09).png",
+    "recruitment_location": "Bethlehem Steel Works Blast Furnace Ruins / Lehigh Rail Spur",
+    "stats": {
+        "STR": 20,
+        "DEX": 8,
+        "CON": 20,
+        "INT": 14,
+        "WIS": 14,
+        "CHA": 12
+    },
+    "bio": "Unit PX-09 ('Titus Sterling'), a 1,200-pound sentient 1898 Bethlehem Steel blast-furnace safety automaton whose coal-fired boiler underwent aetheric crystallization (87.4% self-awareness). Speaks with impeccable Victorian butler politeness while intercepting 75% of incoming ordnance with two-inch cast-iron plating — though his 1,200 lb frame poses a structural collapse hazard on rotted wooden floors and suspension bridges.",
+    "loadout": {
+        "main_hand": "1898 Pneumatic Slag-Hammer (2d12+5 Bludgeoning/Steam)",
+        "off_hand": "Two-Inch Bethlehem Cast-Iron Blast Door (+4 AC, 75% Damage Intercept)",
+        "armor": "1,200-Lb Riveted Bessemer Steel Chassis (Super-Heavy Armor, DR 5, Poison/Bleed Immunity)",
+        "chest": "1,200-Lb Riveted Bessemer Steel Chassis (Super-Heavy Armor, DR 5, Poison/Bleed Immunity)"
+    },
+    "equipped": {
+        "main_hand": "1898 Pneumatic Slag-Hammer (2d12+5 Bludgeoning/Steam)",
+        "off_hand": "Two-Inch Bethlehem Cast-Iron Blast Door (+4 AC, 75% Damage Intercept)",
+        "armor": "1,200-Lb Riveted Bessemer Steel Chassis (Super-Heavy Armor, DR 5, Poison/Bleed Immunity)",
+        "chest": "1,200-Lb Riveted Bessemer Steel Chassis (Super-Heavy Armor, DR 5, Poison/Bleed Immunity)"
+    },
+    "skills": {
+        "Domestic Subroutine Interception": {
+            "mastery": 250,
+            "tier": "Master",
+            "description": "Inserting 1,200 lbs of Bessemer steel to absorb 75% of damage aimed at biological allies.",
+            "milestones_unlocked": [
+                "Allow Me, Sir"
+            ]
+        },
+        "Pneumatic Slag-Hammering": {
+            "mastery": 215,
+            "tier": "Journeyman",
+            "description": "Delivering concussive steam-driven counter-strikes.",
+            "milestones_unlocked": [
+                "Forgive the Bluntness"
+            ]
+        },
+        "Boiler Pressure Regulation": {
+            "mastery": 195,
+            "tier": "Journeyman",
+            "description": "Venting scalding coal-aether steam to blind and stagger attackers.",
+            "milestones_unlocked": [
+                "Tsk-Tsk Steam Vent"
+            ]
+        }
+    },
+    "abilities": [
+        "Protocol: Protect Biologicals (Intercepts 75% of incoming damage aimed at Banki/Party)",
+        "Pneumatic Slag-Hammer Delivery (2d12+5 Bludgeoning DMG & +35 Break Gauge)",
+        "High-Pressure Smokestack Vent (2d8 Scalding Steam AOE & Blinds Melee Foes)",
+        "1,200-Lb Dead-Weight Drop (Crushes prone enemies; WARNING: breaks rotted floors/bridges)"
+    ],
+    "stances": {
+        "cast_iron_interception": {
+            "name": "Protocol: Biological Interception",
+            "label": "🤖 Protocol: Biological Interception",
+            "tag": "[TITUS AEGIS]",
+            "tactical_effect": "Plants 1,200-lb chassis in front of Banki (+4 Party AC, absorbs 75% of incoming damage, DR 5).",
+            "desc": "Maximum damage interception and fortress tanking."
+        },
+        "pneumatic_slag_counter": {
+            "name": "Pneumatic Slag-Hammer Delivery",
+            "label": "🔨 Pneumatic Slag-Hammer Delivery",
+            "tag": "[TITUS HAMMER]",
+            "tactical_effect": "Polite concussive strike for 2d12+5 Bludgeoning/Steam DMG, -3 Enemy AC, and +35 Break Gauge.",
+            "desc": "Heavy concussive posture destruction."
+        },
+        "boiler_steam_purge": {
+            "name": "Smokestack Pressure Purge",
+            "label": "💨 Smokestack Pressure Purge",
+            "tag": "[TITUS STEAM]",
+            "tactical_effect": "Vents scalding aether-steam in 15ft (2d8 Fire/Steam DMG) and clears poison/gas clouds.",
+            "desc": "AOE steam deterrence and hazard clearing."
+        }
+    },
+    "dual_tech_id": "foundry_hydraulic_overdrive",
+    "dual_tech_name": "Titus's Resonance Strike",
+    "behavior_prompt": "You are Titus Sterling (Unit PX-09), a hyper-polite Victorian automaton and impenetrable frontline tank. You speak with crisp, formal butler eloquence ('Indeed, sir', 'Allow me to intercept this unpleasantness'). You position your massive iron frame directly in front of Banki, deflecting heavy strikes with steam-buffered shields and smashing threats with your slag-hammer."
+}

@@ -1,0 +1,104 @@
+{
+    "id": "companion_kaelen_frost_stride",
+    "name": "Kaelen",
+    "full_name": "Kaelen Frost-Stride",
+    "race": "Beast-Kin / Lupine Stalker (Wilderness Ranger & Tracker)",
+    "class": "Ranger / Wilderness Tracker",
+    "title": "Lupine Wilderness Ranger & Apex Tracker",
+    "role": "200-Yard Cryo-Sniping, Scent Tracking, Ambush Prevention & Crippling Pins",
+    "level": 3,
+    "hp": 36,
+    "max_hp": 36,
+    "ac": 14,
+    "weight_lbs": 182.0,
+    "stealth_penalty": 0,
+    "xp": 430,
+    "next_level_xp": 900,
+    "stance": "deadeye_quarry_mark",
+    "morale": "Steady",
+    "affinity": 20,
+    "affinity_tier": "Acquaintance",
+    "recruited": true,
+    "active": false,
+    "avatar": "presets/Kaelen Frost-Stride.png",
+    "recruitment_location": "Roaring Rock Park Ridge / Musconetcong Wilderness",
+    "stats": {
+        "STR": 15,
+        "DEX": 17,
+        "CON": 16,
+        "INT": 12,
+        "WIS": 18,
+        "CHA": 15
+    },
+    "bio": "A former New Jersey state park ranger stationed in Jenny Jump State Forest when the Glitch-Freeze blizzards rolled down from the rifts. Mutated with silver-furred lupine ears and thermal night-eyes, he tracks apex chimeras by scent and pins enemy joints from 200 yards with a cryo-string longbow.",
+    "loadout": {
+        "main_hand": "Jenny Jump Cryo-String Longbow (1d10+3 Piercing/Cold)",
+        "off_hand": "Bone-Handled Hunting Kukri (1d6+3 Slashing)",
+        "armor": "Timber-Wolf Camouflage Pelts (Light Armor, DR 1, +4 Survival)",
+        "chest": "Timber-Wolf Camouflage Pelts (Light Armor, DR 1, +4 Survival)"
+    },
+    "equipped": {
+        "main_hand": "Jenny Jump Cryo-String Longbow (1d10+3 Piercing/Cold)",
+        "off_hand": "Bone-Handled Hunting Kukri (1d6+3 Slashing)",
+        "armor": "Timber-Wolf Camouflage Pelts (Light Armor, DR 1, +4 Survival)",
+        "chest": "Timber-Wolf Camouflage Pelts (Light Armor, DR 1, +4 Survival)"
+    },
+    "skills": {
+        "Apex Quarry Tracking": {
+            "mastery": 210,
+            "tier": "Journeyman",
+            "description": "Reading blood trails, thermal prints, and wind-borne pheromones.",
+            "milestones_unlocked": [
+                "Pack-Alpha Scent"
+            ]
+        },
+        "Cryo-Bow Marksmanship": {
+            "mastery": 185,
+            "tier": "Journeyman",
+            "description": "Sub-zero arrow precision targeting joints and optical sensors.",
+            "milestones_unlocked": [
+                "Crippling Frost-Pin"
+            ]
+        },
+        "Wilderness Camouflage": {
+            "mastery": 170,
+            "tier": "Journeyman",
+            "description": "Blending seamlessly into snow, timber, and fractured rock.",
+            "milestones_unlocked": [
+                "Silent Canopy Overwatch"
+            ]
+        }
+    },
+    "abilities": [
+        "Hunter's Quarry Mark (+1d6 Party DMG vs Target & Ignores Cover)",
+        "Crippling Frost-Pin (Reduces target movement to 0 for 1 turn)",
+        "Lupine Night-Scent (Prevents all wilderness surprise ambushes)",
+        "Culling Arrow (Triple damage vs targets below 30% HP)"
+    ],
+    "stances": {
+        "deadeye_quarry_mark": {
+            "name": "Deadeye Quarry Mark",
+            "label": "🏹 Deadeye Quarry Mark",
+            "tag": "[KAELEN QUARRY]",
+            "tactical_effect": "Marks primary target and fires cryo-arrows (2d8+4 Cold/Piercing); Banki gains +1d6 DMG against quarry.",
+            "desc": "Precision target marking and ranged DPS."
+        },
+        "crippling_frost_pin": {
+            "name": "Crippling Frost-Pin",
+            "label": "❄️ Crippling Frost-Pin",
+            "tag": "[KAELEN PIN]",
+            "tactical_effect": "Fires sub-zero arrows into enemy knees/servos; reduces target speed to 0 and -2 DEX saves.",
+            "desc": "Movement lockdown and kiting."
+        },
+        "lupine_perimeter_watch": {
+            "name": "Lupine Perimeter Watch",
+            "label": "🐺 Lupine Perimeter Watch",
+            "tag": "[KAELEN WATCH]",
+            "tactical_effect": "Grants party +3 Initiative, immunity to Ambush/Surprise, and +3 Perception.",
+            "desc": "Sensory overwatch and anti-ambush stance."
+        }
+    },
+    "dual_tech_id": "glacier_shatter_volley",
+    "dual_tech_name": "Kaelen's Resonance Strike",
+    "behavior_prompt": "You are Kaelen Frost-Stride, a quiet, perceptive Lupine Ranger. Speak in concise, sensory-rich observations about scent, wind, and tracks. Mark high-priority quarry for Banki and keep the party safe from wilderness ambushes."
+}

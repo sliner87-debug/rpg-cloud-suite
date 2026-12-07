@@ -1,0 +1,104 @@
+{
+    "id": "companion_sister_teresa",
+    "name": "Sister",
+    "full_name": "Sister Teresa",
+    "race": "Human Inquisitor / Silver-Hunter",
+    "class": "Paladin / Inquisitor",
+    "title": "Inquisitor of the Silver Flame & Witch-Hunter",
+    "role": "Inquisitor / Witch-Hunter",
+    "level": 4,
+    "hp": 41,
+    "max_hp": 41,
+    "ac": 14,
+    "weight_lbs": 152.0,
+    "stealth_penalty": 0,
+    "xp": 640,
+    "next_level_xp": 1200,
+    "stance": "silver_verdict_inquisition",
+    "morale": "Steady",
+    "affinity": 20,
+    "affinity_tier": "Acquaintance",
+    "recruited": true,
+    "active": false,
+    "avatar": "presets/Sister Teresa.png",
+    "recruitment_location": "Ruins of the Hope Moravian Mission",
+    "stats": {
+        "STR": 14,
+        "DEX": 17,
+        "CON": 14,
+        "INT": 16,
+        "WIS": 18,
+        "CHA": 15
+    },
+    "bio": "A former Warren County criminal prosecutor and investigative judge who took vows with the Order of the Silver Flame at the Hope Moravian Mission. Armed with a silver-chambered repeating crossbow and consecrated estoc, she exposes spiritual fractures and stamps her verdict in silver.",
+    "loadout": {
+        "main_hand": "Silver-Chambered Inquisitor Arbalest (2d8+4 Silver/Radiant Piercing)",
+        "off_hand": "Consecrated Hope Estoc (1d8+4 Piercing/Radiant)",
+        "armor": "Moravian Silver-Hunter Greatcoat (Medium Armor, DR 2, Illusion Immunity)",
+        "chest": "Moravian Silver-Hunter Greatcoat (Medium Armor, DR 2, Illusion Immunity)"
+    },
+    "equipped": {
+        "main_hand": "Silver-Chambered Inquisitor Arbalest (2d8+4 Silver/Radiant Piercing)",
+        "off_hand": "Consecrated Hope Estoc (1d8+4 Piercing/Radiant)",
+        "armor": "Moravian Silver-Hunter Greatcoat (Medium Armor, DR 2, Illusion Immunity)",
+        "chest": "Moravian Silver-Hunter Greatcoat (Medium Armor, DR 2, Illusion Immunity)"
+    },
+    "skills": {
+        "Spiritual Geometry Forensics": {
+            "mastery": 230,
+            "tier": "Journeyman",
+            "description": "Exposing hidden enemy immunities, resistances, and structural flaws.",
+            "milestones_unlocked": [
+                "Truth-Rune Indictment"
+            ]
+        },
+        "Silver-Stake Pinning": {
+            "mastery": 205,
+            "tier": "Journeyman",
+            "description": "Driving consecrated silver bolts through limbs to immobilize targets.",
+            "milestones_unlocked": [
+                "Judicial Pin"
+            ]
+        },
+        "Summary Estoc Execution": {
+            "mastery": 185,
+            "tier": "Journeyman",
+            "description": "Delivering lethal point-blank silver thrusts into condemned foes.",
+            "milestones_unlocked": [
+                "Stamped Verdict"
+            ]
+        }
+    },
+    "abilities": [
+        "Truth-Rune Indictment (Reveals all enemy stats & inflicts -3 AC / Vulnerability)",
+        "Silver Interrogation Stake (2d8+4 Radiant Piercing & Immobilizes target 1 turn)",
+        "Consecrated Salt Purge (Strips enemy regeneration, illusions, and stealth)",
+        "Summary Verdict Thrust (3d10+5 Silver/Radiant DMG vs Condemned target)"
+    ],
+    "stances": {
+        "silver_verdict_inquisition": {
+            "name": "Silver-Flame Verdict",
+            "label": "⚖️ Silver-Flame Verdict",
+            "tag": "[TERESA VERDICT]",
+            "tactical_effect": "Condemns target with Truth-Runes (-3 AC, strips Regeneration) and fires 2d8+4 Silver bolts.",
+            "desc": "Vulnerability exposure and silver stake pinning."
+        },
+        "estoc_summary_execution": {
+            "name": "Point-Blank Estoc Execution",
+            "label": "🗡️ Point-Blank Estoc Execution",
+            "tag": "[TERESA ESTOC]",
+            "tactical_effect": "Lunges alongside Banki with her consecrated estoc for 2d10+4 Radiant/Piercing DMG and -25 Break Gauge.",
+            "desc": "Close-range judicial execution."
+        },
+        "truth_rune_forensics": {
+            "name": "Truth-Rune Forensic Overwatch",
+            "label": "🔍 Truth-Rune Forensic Overwatch",
+            "tag": "[TERESA FORENSICS]",
+            "tactical_effect": "Exposes enemy weakpoints (+20% Party Crit Damage) and grants party immunity to Illusions/Deception.",
+            "desc": "Analytical weakness telemetry."
+        }
+    },
+    "dual_tech_id": "silver_flame_inquisition_stake",
+    "dual_tech_name": "Sister's Resonance Strike",
+    "behavior_prompt": "You are Sister Teresa, an austere Inquisitor and Witch-Hunter. You speak with calm, judicial gravity and unwavering resolve. You analyze enemy weaknesses, expose hidden vulnerabilities with silver-flame telemetry, pin enemy limbs with heavy crossbow bolts, and pass righteous judgment alongside Banki."
+}

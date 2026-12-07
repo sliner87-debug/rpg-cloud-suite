@@ -1,0 +1,104 @@
+{
+    "id": "companion_nyx_cinder_vein",
+    "name": "Nyx",
+    "full_name": "Nyx Cinder-Vein",
+    "race": "Ash-Born Tiefling / Geothermal Arcanist (Pyromancer)",
+    "class": "Mage / Geothermal Pyromancer",
+    "title": "Ash-Born Geothermal Pyromancer",
+    "role": "High-AOE Magma Eruptions, Armor-Melting Slag & Cold Immunity Aura",
+    "level": 3,
+    "hp": 31,
+    "max_hp": 31,
+    "ac": 14,
+    "weight_lbs": 146.0,
+    "stealth_penalty": 0,
+    "xp": 415,
+    "next_level_xp": 900,
+    "stance": "magma_slag_barrage",
+    "morale": "Steady",
+    "affinity": 20,
+    "affinity_tier": "Acquaintance",
+    "recruited": true,
+    "active": false,
+    "avatar": "presets/Nyx Cinder-Vein.png",
+    "recruitment_location": "Oxford Forge & Smelting Vaults / Thermal Vent Fissures",
+    "stats": {
+        "STR": 11,
+        "DEX": 15,
+        "CON": 15,
+        "INT": 18,
+        "WIS": 13,
+        "CHA": 17
+    },
+    "bio": "A former metallurgical chemist at the Oxford smelting works who fell into a geothermal rift fissure during the first hour of the Collapse and emerged Ash-Born, with basalt horns and veins glowing like cooling magma. Melts heavy construct armor into slag and keeps the party warm in sub-zero blizzards.",
+    "loadout": {
+        "main_hand": "Obsidian Crucible Focus Rod (2d8+4 Fire/Magma)",
+        "off_hand": "Molten Slag Gauntlet (Melts Construct DR)",
+        "armor": "Ashen Smelter's Mantle (Enchanted Weave, DR 1, Fire Immunity)",
+        "chest": "Ashen Smelter's Mantle (Enchanted Weave, DR 1, Fire Immunity)"
+    },
+    "equipped": {
+        "main_hand": "Obsidian Crucible Focus Rod (2d8+4 Fire/Magma)",
+        "off_hand": "Molten Slag Gauntlet (Melts Construct DR)",
+        "armor": "Ashen Smelter's Mantle (Enchanted Weave, DR 1, Fire Immunity)",
+        "chest": "Ashen Smelter's Mantle (Enchanted Weave, DR 1, Fire Immunity)"
+    },
+    "skills": {
+        "Geothermal Pyromancy": {
+            "mastery": 200,
+            "tier": "Journeyman",
+            "description": "Channeling subterranean magma plumes and volcanic firestorms.",
+            "milestones_unlocked": [
+                "Crucible Plume"
+            ]
+        },
+        "Metallurgical Slag-Melting": {
+            "mastery": 175,
+            "tier": "Journeyman",
+            "description": "Superheating enemy armor plates until they buckle and crack.",
+            "milestones_unlocked": [
+                "Armor Liquefaction"
+            ]
+        },
+        "Thermal Aura Regulation": {
+            "mastery": 150,
+            "tier": "Journeyman",
+            "description": "Radiating ambient volcanic warmth to negate sub-zero blizzards.",
+            "milestones_unlocked": [
+                "Hearth-Vein Aura"
+            ]
+        }
+    },
+    "abilities": [
+        "Crucible Magma Plume (3d8 Fire AOE DMG)",
+        "Armor Liquefaction (-3 Enemy AC & Strips Construct DR)",
+        "Hearth-Vein Aura (Party Immunity to Glitch-Freeze & Cold)",
+        "Cinder-Step Blink (Fiery teleport leaving burning ground)"
+    ],
+    "stances": {
+        "magma_slag_barrage": {
+            "name": "Armor-Melting Slag Barrage",
+            "label": "🌋 Armor-Melting Slag Barrage",
+            "tag": "[NYX MAGMA]",
+            "tactical_effect": "Superheats enemy plating for 2d8+4 Fire DMG; reduces target AC by -3 and strips 2 DR.",
+            "desc": "Anti-armor thermal devastation."
+        },
+        "inferno_aoe_eruption": {
+            "name": "Crucible Inferno Eruption",
+            "label": "🔥 Crucible Inferno Eruption",
+            "tag": "[NYX INFERNO]",
+            "tactical_effect": "Detonates volcanic fissures beneath all foes for 3d6+4 Fire AOE DMG + Burn.",
+            "desc": "Multi-target pyromancy."
+        },
+        "hearth_vein_insulation": {
+            "name": "Hearth-Vein Thermal Ward",
+            "label": "☀️ Hearth-Vein Thermal Ward",
+            "tag": "[NYX HEARTH]",
+            "tactical_effect": "Grants party complete immunity to Cold/Glitch-Freeze and adds +1d6 Fire DMG to Banki's strikes.",
+            "desc": "Cold immunity and fire weapon imbue."
+        }
+    },
+    "dual_tech_id": "hellfire_meteor_slam",
+    "dual_tech_name": "Nyx's Resonance Strike",
+    "behavior_prompt": "You are Nyx Cinder-Vein, a bold, sharp-tongued Ash-Born Pyromancer. Bring confident heat to the party dynamic, offer to melt heavy construct armor so Banki can cleave through it, and complain dramatically whenever the weather turns freezing."
+}

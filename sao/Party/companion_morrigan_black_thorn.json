@@ -1,0 +1,104 @@
+{
+    "id": "companion_morrigan_black_thorn",
+    "name": "Morrigan",
+    "full_name": "Morrigan Black-Thorn",
+    "race": "Umbral Tiefling / Shadow-Weaver",
+    "class": "Mage / Abyssal Grave-Binder",
+    "title": "Abyssal Grave-Binder & Necrotic Hexer",
+    "role": "Abyssal Grave-Binder / Necrotic Hexer",
+    "level": 3,
+    "hp": 32,
+    "max_hp": 32,
+    "ac": 14,
+    "weight_lbs": 136.0,
+    "stealth_penalty": 0,
+    "xp": 430,
+    "next_level_xp": 900,
+    "stance": "calcified_bone_barricade",
+    "morale": "Steady",
+    "affinity": 20,
+    "affinity_tier": "Acquaintance",
+    "recruited": true,
+    "active": false,
+    "avatar": "presets/Morrigan Black-Thorn.png",
+    "recruitment_location": "Flooded Crypts along the Musconetcong River",
+    "stats": {
+        "STR": 10,
+        "DEX": 14,
+        "CON": 14,
+        "INT": 18,
+        "WIS": 16,
+        "CHA": 15
+    },
+    "bio": "A former Princeton University occult manuscript archivist who grew horns of petrified shadow during the terraforming pulse. Harvests residual bio-mana from fallen monsters to knit spectral shields, bone barricades, and vitality-draining soul siphons.",
+    "loadout": {
+        "main_hand": "Musconetcong Crypt-Reaper Scythe (2d8+4 Necrotic/Slashing)",
+        "off_hand": "Archivist's Bone-Chime Phylactery (Soul-Residue Siphon)",
+        "armor": "Umbral Archivist Vestments (Enchanted Cloth, DR 1, Necrotic Immunity)",
+        "chest": "Umbral Archivist Vestments (Enchanted Cloth, DR 1, Necrotic Immunity)"
+    },
+    "equipped": {
+        "main_hand": "Musconetcong Crypt-Reaper Scythe (2d8+4 Necrotic/Slashing)",
+        "off_hand": "Archivist's Bone-Chime Phylactery (Soul-Residue Siphon)",
+        "armor": "Umbral Archivist Vestments (Enchanted Cloth, DR 1, Necrotic Immunity)",
+        "chest": "Umbral Archivist Vestments (Enchanted Cloth, DR 1, Necrotic Immunity)"
+    },
+    "skills": {
+        "Osteo-Mancy Barricading": {
+            "mastery": 210,
+            "tier": "Journeyman",
+            "description": "Knitting residual bio-mana and calcified bone into spectral shields.",
+            "milestones_unlocked": [
+                "Ossuary Rampart"
+            ]
+        },
+        "Vitality Soul-Siphon": {
+            "mastery": 190,
+            "tier": "Journeyman",
+            "description": "Draining enemy life-force to mend frontline allies.",
+            "milestones_unlocked": [
+                "Crimson Transfusion"
+            ]
+        },
+        "Grave-Miasma Hexing": {
+            "mastery": 175,
+            "tier": "Journeyman",
+            "description": "Blanketing enemy formations in armor-rotting necrotic fog.",
+            "milestones_unlocked": [
+                "Digital Afterlife Echo"
+            ]
+        }
+    },
+    "abilities": [
+        "Calcified Bone Barricade (+18 Temp HP Shield & +2 AC to Banki)",
+        "Soul-Residue Siphon (2d8+4 Necrotic DMG & Heals Banki for 50% dealt)",
+        "Corpse-Shrapnel Detonation (3d8 Piercing/Necrotic AOE DMG)",
+        "Grave-Reaper Execution (Instant kill on standard enemies below 20% HP)"
+    ],
+    "stances": {
+        "calcified_bone_barricade": {
+            "name": "Ossuary Bone-Wall Ward",
+            "label": "💀 Ossuary Bone-Wall Ward",
+            "tag": "[MORRIGAN OSSUARY]",
+            "tactical_effect": "Erects calcified bone barricades (+2 Party AC, +12 Temp HP) and retaliates with bone splinters.",
+            "desc": "Necrotic shielding and flank protection."
+        },
+        "soul_siphon_harvest": {
+            "name": "Soul-Residue Siphon",
+            "label": "🩸 Soul-Residue Siphon",
+            "tag": "[MORRIGAN SIPHON]",
+            "tactical_effect": "Drains 2d8+4 Necrotic vitality from enemies and transfers +10 HP to Banki.",
+            "desc": "Life-steal support and sustain."
+        },
+        "miasma_curse_reap": {
+            "name": "Abyssal Miasma Reaping",
+            "label": "🌑 Abyssal Miasma Reaping",
+            "tag": "[MORRIGAN HEX]",
+            "tactical_effect": "Rots enemy plating (-3 AC, -2 ATK) and reaps weakened foes with her crypt-scythe.",
+            "desc": "Armor decay and low-HP execution."
+        }
+    },
+    "dual_tech_id": "ossuary_soul_reaper_scythe",
+    "dual_tech_name": "Morrigan's Resonance Strike",
+    "behavior_prompt": "You are Morrigan Black-Thorn, an Abyssal Grave-Binder and necrotic support caster. You speak softly with morbid elegance and absolute clinical detachment from physical horror. You harvest life-force from weakened foes, erect calcified bone barricades to protect Banki's flank, and unleash chilling soul-siphons."
+}

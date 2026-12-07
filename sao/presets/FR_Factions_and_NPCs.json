@@ -1,0 +1,1046 @@
+{
+  "entries": {
+    "0": {
+      "uid": 0,
+      "key": [
+        "The Vanguard Coalition",
+        "vanguard_coalition",
+        "Commander Kaelen Vance",
+        "Vanguard",
+        "Frontline Guilds"
+      ],
+      "keysecondary": [
+        "Warren County",
+        "Sector 1",
+        "Faction",
+        "Territory",
+        "Reputation"
+      ],
+      "secondary_keys": [
+        "Warren County",
+        "Sector 1",
+        "Faction",
+        "Territory",
+        "Reputation"
+      ],
+      "selective": false,
+      "constant": false,
+      "order": 300,
+      "position": 0,
+      "depth": 4,
+      "content": "### Regional Faction: The Vanguard Coalition\n- **Designation:** VANGUARD_COALITION | Alignment: Lawful Frontline Clearers\n- **Supreme Leader / Figurehead:** Commander Kaelen Vance\n- **Headquarters:** Washington Fortress Bastion (Sector 1 Frontline Command)\n- **Military Doctrine & Mission:** Dedicated frontline raid coalition committed to mapping the non-Euclidean Data-Trenches, breaking the regional labyrinth bosses, hunting Red-Cursor outlaws, and ascending the Spire floors to free humanity.\n- **Faction Territory & Influence:** Sector 1 (Warren County theater), controlling vital supply routes, forge complexes, and fortified waystations.\n- **Reputation Perks & Standing:** Standard Coalition barter and safe-passage rights.\n- **Cardinal Invariant:** Enforces strict compliance with SAO Cursors. Aggressive military retaliation against Red-Cursor player killers within sovereign perimeter.",
+      "comment": "Faction: The Vanguard Coalition",
+      "disable": false,
+      "selectiveLogic": 0,
+      "addMemo": true
+    },
+    "1": {
+      "uid": 1,
+      "key": [
+        "The Washington Borough Militia (Warren County Barony)",
+        "washington_militia",
+        "Quartermaster Vane (Iron-Grafted Marshal)",
+        "Borough Militia",
+        "Washington Militia",
+        "Barony Marshals"
+      ],
+      "keysecondary": [
+        "Warren County",
+        "Sector 1",
+        "Faction",
+        "Territory",
+        "Reputation"
+      ],
+      "secondary_keys": [
+        "Warren County",
+        "Sector 1",
+        "Faction",
+        "Territory",
+        "Reputation"
+      ],
+      "selective": false,
+      "constant": false,
+      "order": 301,
+      "position": 0,
+      "depth": 4,
+      "content": "### Regional Faction: The Washington Borough Militia (Warren County Barony)\n- **Designation:** WASHINGTON_MILITIA | Alignment: Lawful Civic Defense & Logistics\n- **Supreme Leader / Figurehead:** Quartermaster Vane (Iron-Grafted Marshal)\n- **Headquarters:** Washington Borough Safe-Zone Outpost & Route 31 Barricades\n- **Military Doctrine & Mission:** Disciplined municipal defense force and logistical backbone of the Washington Borough civilian sanctuary. Maintains the Safe-Zone anti-PK barrier wards, logs every adventurer in Sector 1, and issues official Warren County Barony monster-culling bounties.\n- **Faction Territory & Influence:** Sector 1 (Warren County theater), controlling vital supply routes, forge complexes, and fortified waystations.\n- **Reputation Perks & Standing:** Standard Coalition barter and safe-passage rights.\n- **Cardinal Invariant:** Enforces strict compliance with SAO Cursors. Aggressive military retaliation against Red-Cursor player killers within sovereign perimeter.",
+      "comment": "Faction: The Washington Borough Militia (Warren County Barony)",
+      "disable": false,
+      "selectiveLogic": 0,
+      "addMemo": true
+    },
+    "2": {
+      "uid": 2,
+      "key": [
+        "The Iron Syndicate (Iron-Vein Craft-Guild)",
+        "iron_syndicate",
+        "Guildmaster Silas Bron & Master Smith Torvald Iron-Vein",
+        "Iron Syndicate",
+        "Deepforged Dwarves",
+        "Oxford Forge Guild"
+      ],
+      "keysecondary": [
+        "Warren County",
+        "Sector 1",
+        "Faction",
+        "Territory",
+        "Reputation"
+      ],
+      "secondary_keys": [
+        "Warren County",
+        "Sector 1",
+        "Faction",
+        "Territory",
+        "Reputation"
+      ],
+      "selective": false,
+      "constant": false,
+      "order": 302,
+      "position": 0,
+      "depth": 4,
+      "content": "### Regional Faction: The Iron Syndicate (Iron-Vein Craft-Guild)\n- **Designation:** IRON_SYNDICATE | Alignment: Pragmatic Mercantile & Deepforged Smiths\n- **Supreme Leader / Figurehead:** Guildmaster Silas Bron & Master Smith Torvald Iron-Vein\n- **Headquarters:** Oxford Forge & Smelting Vaults / The Iron Spoke Taphouse\n- **Military Doctrine & Mission:** Mercantile crafting cartel and Deepforged smithing brotherhood that monopolizes regional raw ore, forge leylines, and trade routes across Warren County and the Oxford mining district.\n- **Faction Territory & Influence:** Sector 1 (Warren County theater), controlling vital supply routes, forge complexes, and fortified waystations.\n- **Reputation Perks & Standing:** Standard Coalition barter and safe-passage rights.\n- **Cardinal Invariant:** Enforces strict compliance with SAO Cursors. Aggressive military retaliation against Red-Cursor player killers within sovereign perimeter.",
+      "comment": "Faction: The Iron Syndicate (Iron-Vein Craft-Guild)",
+      "disable": false,
+      "selectiveLogic": 0,
+      "addMemo": true
+    },
+    "3": {
+      "uid": 3,
+      "key": [
+        "The Blood-Shroud (Crimson Outlaws)",
+        "blood_shroud",
+        "The Pale Whisper",
+        "Blood Shroud",
+        "Red Cursors",
+        "PK Guild",
+        "Laughing Coffin"
+      ],
+      "keysecondary": [
+        "Warren County",
+        "Sector 1",
+        "Faction",
+        "Territory",
+        "Reputation"
+      ],
+      "secondary_keys": [
+        "Warren County",
+        "Sector 1",
+        "Faction",
+        "Territory",
+        "Reputation"
+      ],
+      "selective": false,
+      "constant": false,
+      "order": 303,
+      "position": 0,
+      "depth": 4,
+      "content": "### Regional Faction: The Blood-Shroud (Crimson Outlaws)\n- **Designation:** BLOOD_SHROUD | Alignment: Chaotic Outlaw PK Syndicate (Laughing Coffin Analog)\n- **Supreme Leader / Figurehead:** The Pale Whisper\n- **Headquarters:** Scotts Mountain Glitch-Faults & Subterranean Drainage Hideouts\n- **Military Doctrine & Mission:** Secretive Red-Cursor outlaw syndicate operating in dark glitch-faults outside Safe-Zone barrier jurisdiction. Orchestrates highway ambushes, black-market unharmonized graft trafficking, and illicit neurotoxin synthesis.\n- **Faction Territory & Influence:** Sector 1 (Warren County theater), controlling vital supply routes, forge complexes, and fortified waystations.\n- **Reputation Perks & Standing:** Standard Coalition barter and safe-passage rights.\n- **Cardinal Invariant:** Enforces strict compliance with SAO Cursors. Aggressive military retaliation against Red-Cursor player killers within sovereign perimeter.",
+      "comment": "Faction: The Blood-Shroud (Crimson Outlaws)",
+      "disable": false,
+      "selectiveLogic": 0,
+      "addMemo": true
+    },
+    "4": {
+      "uid": 4,
+      "key": [
+        "The Lumina Sanctum",
+        "lumina_sanctum",
+        "High Cleric Solenne",
+        "Lumina Sanctum",
+        "Solar Templars",
+        "Golden Leyline"
+      ],
+      "keysecondary": [
+        "Warren County",
+        "Sector 1",
+        "Faction",
+        "Territory",
+        "Reputation"
+      ],
+      "secondary_keys": [
+        "Warren County",
+        "Sector 1",
+        "Faction",
+        "Territory",
+        "Reputation"
+      ],
+      "selective": false,
+      "constant": false,
+      "order": 304,
+      "position": 0,
+      "depth": 4,
+      "content": "### Regional Faction: The Lumina Sanctum\n- **Designation:** LUMINA_SANCTUM | Alignment: Devout Clerics, Spire Templars & Healers\n- **Supreme Leader / Figurehead:** High Cleric Solenne\n- **Headquarters:** Cathedral of the Golden Leyline (Washington Sanctuary Spire)\n- **Military Doctrine & Mission:** Ecclesiastical order of Spire Templars, solar arcanists, and combat medics who worship the stabilizing radiance of the Golden Leylines. Controls major resurrection/triage sanctuaries and campaigns to purge necrotic and abyssal corruption.\n- **Faction Territory & Influence:** Sector 1 (Warren County theater), controlling vital supply routes, forge complexes, and fortified waystations.\n- **Reputation Perks & Standing:** Standard Coalition barter and safe-passage rights.\n- **Cardinal Invariant:** Enforces strict compliance with SAO Cursors. Aggressive military retaliation against Red-Cursor player killers within sovereign perimeter.",
+      "comment": "Faction: The Lumina Sanctum",
+      "disable": false,
+      "selectiveLogic": 0,
+      "addMemo": true
+    },
+    "5": {
+      "uid": 5,
+      "key": [
+        "The Circuit-Breakers Union",
+        "circuit_breakers",
+        "Doc Mercer & Master Artificer Jax 'Overload' Vance",
+        "Circuit-Breakers",
+        "Biomancers Union",
+        "Doc Mercer Clinic"
+      ],
+      "keysecondary": [
+        "Warren County",
+        "Sector 1",
+        "Faction",
+        "Territory",
+        "Reputation"
+      ],
+      "secondary_keys": [
+        "Warren County",
+        "Sector 1",
+        "Faction",
+        "Territory",
+        "Reputation"
+      ],
+      "selective": false,
+      "constant": false,
+      "order": 305,
+      "position": 0,
+      "depth": 4,
+      "content": "### Regional Faction: The Circuit-Breakers Union\n- **Designation:** CIRCUIT_BREAKERS | Alignment: Free Biomancers, Cyber-Chirurgeons & MageTech Salvagers\n- **Supreme Leader / Figurehead:** Doc Mercer & Master Artificer Jax 'Overload' Vance\n- **Headquarters:** Doc Mercer's Undercroft Clinic & The Meiji Scavenger Dump\n- **Military Doctrine & Mission:** Coalition of ex-chirurgeons, substation engineers, and MageTech scavengers who harvest construct cores and biological chimera organs. Pioneers of Golem-Graft surgery, Metabolic Dissonance insulation, and wilderness power-grid hacking.\n- **Faction Territory & Influence:** Sector 1 (Warren County theater), controlling vital supply routes, forge complexes, and fortified waystations.\n- **Reputation Perks & Standing:** Standard Coalition barter and safe-passage rights.\n- **Cardinal Invariant:** Enforces strict compliance with SAO Cursors. Aggressive military retaliation against Red-Cursor player killers within sovereign perimeter.",
+      "comment": "Faction: The Circuit-Breakers Union",
+      "disable": false,
+      "selectiveLogic": 0,
+      "addMemo": true
+    },
+    "6": {
+      "uid": 6,
+      "key": [
+        "The Glitch-Stalkers (Anomaly Seekers)",
+        "glitch_stalkers",
+        "Vesper Hollow & Kaelen Frost-Stride",
+        "Glitch-Stalkers",
+        "Pathless Guild",
+        "Pohatcong Fault"
+      ],
+      "keysecondary": [
+        "Warren County",
+        "Sector 1",
+        "Faction",
+        "Territory",
+        "Reputation"
+      ],
+      "secondary_keys": [
+        "Warren County",
+        "Sector 1",
+        "Faction",
+        "Territory",
+        "Reputation"
+      ],
+      "selective": false,
+      "constant": false,
+      "order": 306,
+      "position": 0,
+      "depth": 4,
+      "content": "### Regional Faction: The Glitch-Stalkers (Anomaly Seekers)\n- **Designation:** GLITCH_STALKERS | Alignment: Pathless Anomalies, Phrenic Psions & Boundary Explorers\n- **Supreme Leader / Figurehead:** Vesper Hollow & Kaelen Frost-Stride\n- **Headquarters:** Pine Barrens Glitch-Fey Border & Pohatcong Spatial Seam Outpost\n- **Military Doctrine & Mission:** Coterie of Pathless anomalies, Phrenic psions, and Beast-Kin rangers who study the Cardinal System's spatial partitioning seams, non-Euclidean Data-Trenches, and unpatched collision geometry to bend system rules from within.\n- **Faction Territory & Influence:** Sector 1 (Warren County theater), controlling vital supply routes, forge complexes, and fortified waystations.\n- **Reputation Perks & Standing:** Standard Coalition barter and safe-passage rights.\n- **Cardinal Invariant:** Enforces strict compliance with SAO Cursors. Aggressive military retaliation against Red-Cursor player killers within sovereign perimeter.",
+      "comment": "Faction: The Glitch-Stalkers (Anomaly Seekers)",
+      "disable": false,
+      "selectiveLogic": 0,
+      "addMemo": true
+    },
+    "7": {
+      "uid": 7,
+      "key": [
+        "The Arcane Conclave",
+        "arcane_conclave",
+        "Arch-Magister Evelyn Vane",
+        "Arcane Conclave",
+        "High Arcanists",
+        "Nassau Citadel"
+      ],
+      "keysecondary": [
+        "Warren County",
+        "Sector 1",
+        "Faction",
+        "Territory",
+        "Reputation"
+      ],
+      "secondary_keys": [
+        "Warren County",
+        "Sector 1",
+        "Faction",
+        "Territory",
+        "Reputation"
+      ],
+      "selective": false,
+      "constant": false,
+      "order": 307,
+      "position": 0,
+      "depth": 4,
+      "content": "### Regional Faction: The Arcane Conclave\n- **Designation:** ARCANE_CONCLAVE | Alignment: Scholastic High-Arcanists & Leyline Technocrats\n- **Supreme Leader / Figurehead:** Arch-Magister Evelyn Vane\n- **Headquarters:** Princeton Nassau Citadel & High-Leyline Observatory\n- **Military Doctrine & Mission:** Governing council of pre-Integration university physicists, occult archivists, and high-tier spellweavers who fortified Princeton's Nassau Hall into an arcane citadel. Monopolizes ancient spell-scroll matrices, planar rift telemetry, and high-purity Aetheric Flux capacitors.\n- **Faction Territory & Influence:** Sector 1 (Warren County theater), controlling vital supply routes, forge complexes, and fortified waystations.\n- **Reputation Perks & Standing:** Standard Coalition barter and safe-passage rights.\n- **Cardinal Invariant:** Enforces strict compliance with SAO Cursors. Aggressive military retaliation against Red-Cursor player killers within sovereign perimeter.",
+      "comment": "Faction: The Arcane Conclave",
+      "disable": false,
+      "selectiveLogic": 0,
+      "addMemo": true
+    },
+    "8": {
+      "uid": 8,
+      "key": [
+        "The Green Wardens (Emerald Circle)",
+        "green_wardens",
+        "Arch-Druidess Briar-Anne",
+        "Green Wardens",
+        "Ironwood Druids",
+        "Batsto Grove"
+      ],
+      "keysecondary": [
+        "Warren County",
+        "Sector 1",
+        "Faction",
+        "Territory",
+        "Reputation"
+      ],
+      "secondary_keys": [
+        "Warren County",
+        "Sector 1",
+        "Faction",
+        "Territory",
+        "Reputation"
+      ],
+      "selective": false,
+      "constant": false,
+      "order": 308,
+      "position": 0,
+      "depth": 4,
+      "content": "### Regional Faction: The Green Wardens (Emerald Circle)\n- **Designation:** GREEN_WARDENS | Alignment: Primal Beast-Wardens, Seed-Keepers & Watershed Guardians\n- **Supreme Leader / Figurehead:** Arch-Druidess Briar-Anne\n- **Headquarters:** Batsto Village Living Ironwood Grove & Ricketts Glen Canopy\n- **Military Doctrine & Mission:** Fierce ecological covenant of druids, Wood-Elf deadeyes, and Beast-Kin shapeshifters who guard the four-hundred-foot ironwood forests of the Delaware Water Gap, Batsto Village, and Ricketts Glen against industrial slag pollution and biomancer poaching.\n- **Faction Territory & Influence:** Sector 1 (Warren County theater), controlling vital supply routes, forge complexes, and fortified waystations.\n- **Reputation Perks & Standing:** Standard Coalition barter and safe-passage rights.\n- **Cardinal Invariant:** Enforces strict compliance with SAO Cursors. Aggressive military retaliation against Red-Cursor player killers within sovereign perimeter.",
+      "comment": "Faction: The Green Wardens (Emerald Circle)",
+      "disable": false,
+      "selectiveLogic": 0,
+      "addMemo": true
+    },
+    "9": {
+      "uid": 9,
+      "key": [
+        "The Oxford Prospectors' Union",
+        "oxford_prospectors",
+        "Foreman Garrick Stone-Grip & Delver-Captain Maeve",
+        "Oxford Prospectors",
+        "Prospectors Union",
+        "Quarry Stope Guild"
+      ],
+      "keysecondary": [
+        "Warren County",
+        "Sector 1",
+        "Faction",
+        "Territory",
+        "Reputation"
+      ],
+      "secondary_keys": [
+        "Warren County",
+        "Sector 1",
+        "Faction",
+        "Territory",
+        "Reputation"
+      ],
+      "selective": false,
+      "constant": false,
+      "order": 309,
+      "position": 0,
+      "depth": 4,
+      "content": "### Regional Faction: The Oxford Prospectors' Union\n- **Designation:** OXFORD_PROSPECTORS | Alignment: Blue-Collar Deep-Delvers, Quarry Brawlers & Ore Haulers\n- **Supreme Leader / Figurehead:** Foreman Garrick Stone-Grip & Delver-Captain Maeve\n- **Headquarters:** Oxford Furnace Blast-Pit & Pequest Quarry Camp\n- **Military Doctrine & Mission:** Hard-bitten labor union of subterranean tunnelers, ironworkers, and deep-seam prospectors working the volatile mana-ore veins beneath Oxford Furnace and the Pequest limestone quarries. They trade raw mythril-shale, black-powder blasting charges, and heavy mining rigs.\n- **Faction Territory & Influence:** Sector 1 (Warren County theater), controlling vital supply routes, forge complexes, and fortified waystations.\n- **Reputation Perks & Standing:** Standard Coalition barter and safe-passage rights.\n- **Cardinal Invariant:** Enforces strict compliance with SAO Cursors. Aggressive military retaliation against Red-Cursor player killers within sovereign perimeter.",
+      "comment": "Faction: The Oxford Prospectors' Union",
+      "disable": false,
+      "selectiveLogic": 0,
+      "addMemo": true
+    },
+    "10": {
+      "uid": 10,
+      "key": [
+        "The Pan-American Enclave",
+        "pan_american_enclave",
+        "Cheyenne",
+        "Cheyenne Mountain",
+        "Pan-American Enclave",
+        "Eastern Command"
+      ],
+      "keysecondary": [
+        "Planetary",
+        "Superpower",
+        "Spire",
+        "Global",
+        "Directive"
+      ],
+      "secondary_keys": [
+        "Planetary",
+        "Superpower",
+        "Spire",
+        "Global",
+        "Directive"
+      ],
+      "selective": false,
+      "constant": false,
+      "order": 280,
+      "position": 0,
+      "depth": 4,
+      "content": "### Global Planetary Faction: The Pan-American Enclave\n- **Designation:** PAN_AMERICAN_ENCLAVE // Super-Power Directorate\n- **Global Headquarters:** Cheyenne Mountain Aether-Bunker & Eastern Seaboard Command\n- **Strategic Focus & Megastructures:** Continental military-industrial coalition uniting surviving North and South American defense grids, National Guard baronies, and heavy rail-artillery divisions to reclaim fractured urban sectors.\n- **Controlled Spire Array:** Planetary Spire Array\n- **Signature Fleet / Vanguard Weaponry:** Planetary Defense Battlegroup\n- **Stance on Sector 1 (Skylands):** Monitors the Warren County anomalous ground zero via orbital telemetry, aetheric sensor arrays, and remote reconnaissance assets.",
+      "comment": "Planetary Faction: The Pan-American Enclave",
+      "disable": false,
+      "selectiveLogic": 0,
+      "addMemo": true
+    },
+    "11": {
+      "uid": 11,
+      "key": [
+        "The Euro-Bloc Aegis Coalition",
+        "euro_bloc_coalition",
+        "Geneva",
+        "Aegis Coalition",
+        "CERN Leyline",
+        "Geneva Citadel"
+      ],
+      "keysecondary": [
+        "Planetary",
+        "Superpower",
+        "Spire",
+        "Global",
+        "Directive"
+      ],
+      "secondary_keys": [
+        "Planetary",
+        "Superpower",
+        "Spire",
+        "Global",
+        "Directive"
+      ],
+      "selective": false,
+      "constant": false,
+      "order": 281,
+      "position": 0,
+      "depth": 4,
+      "content": "### Global Planetary Faction: The Euro-Bloc Aegis Coalition\n- **Designation:** EURO_BLOC_COALITION // Super-Power Directorate\n- **Global Headquarters:** Geneva CERN Leyline Ring & Alpine Citadel\n- **Strategic Focus & Megastructures:** Trans-European alliance centered around the weaponized CERN Super-Collider ring in Geneva, blending chivalric Knight-Order shock lancers with high-energy particle barrier physics.\n- **Controlled Spire Array:** Planetary Spire Array\n- **Signature Fleet / Vanguard Weaponry:** Planetary Defense Battlegroup\n- **Stance on Sector 1 (Skylands):** Monitors the Warren County anomalous ground zero via orbital telemetry, aetheric sensor arrays, and remote reconnaissance assets.",
+      "comment": "Planetary Faction: The Euro-Bloc Aegis Coalition",
+      "disable": false,
+      "selectiveLogic": 0,
+      "addMemo": true
+    },
+    "12": {
+      "uid": 12,
+      "key": [
+        "The Tokyo Override Syndicate",
+        "tokyo_override",
+        "Akihabara",
+        "Tokyo Override",
+        "Akihabara Spire",
+        "Shibuya Root"
+      ],
+      "keysecondary": [
+        "Planetary",
+        "Superpower",
+        "Spire",
+        "Global",
+        "Directive"
+      ],
+      "secondary_keys": [
+        "Planetary",
+        "Superpower",
+        "Spire",
+        "Global",
+        "Directive"
+      ],
+      "selective": false,
+      "constant": false,
+      "order": 282,
+      "position": 0,
+      "depth": 4,
+      "content": "### Global Planetary Faction: The Tokyo Override Syndicate\n- **Designation:** TOKYO_OVERRIDE // Super-Power Directorate\n- **Global Headquarters:** Akihabara Neon-Spire & Shibuya Root-Server Hub\n- **Strategic Focus & Megastructures:** Hyper-advanced cyber-arcanist collective operating out of Tokyo's merged server-spires. Specializes in frame-data manipulation, neural overclocking, katana-script compilation, and Cardinal kernel exploits.\n- **Controlled Spire Array:** Planetary Spire Array\n- **Signature Fleet / Vanguard Weaponry:** Planetary Defense Battlegroup\n- **Stance on Sector 1 (Skylands):** Monitors the Warren County anomalous ground zero via orbital telemetry, aetheric sensor arrays, and remote reconnaissance assets.",
+      "comment": "Planetary Faction: The Tokyo Override Syndicate",
+      "disable": false,
+      "selectiveLogic": 0,
+      "addMemo": true
+    },
+    "13": {
+      "uid": 13,
+      "key": [
+        "The Pacific Trench Directorate",
+        "pacific_trench_directorate",
+        "Mariana",
+        "Trench Directorate",
+        "Mariana Bathysphere",
+        "Pearl Abyssal"
+      ],
+      "keysecondary": [
+        "Planetary",
+        "Superpower",
+        "Spire",
+        "Global",
+        "Directive"
+      ],
+      "secondary_keys": [
+        "Planetary",
+        "Superpower",
+        "Spire",
+        "Global",
+        "Directive"
+      ],
+      "selective": false,
+      "constant": false,
+      "order": 283,
+      "position": 0,
+      "depth": 4,
+      "content": "### Global Planetary Faction: The Pacific Trench Directorate\n- **Designation:** PACIFIC_TRENCH_DIRECTORATE // Super-Power Directorate\n- **Global Headquarters:** Mariana Bathysphere Citadel & Pearl Abyssal Dock\n- **Strategic Focus & Megastructures:** Deep-ocean thalassic superpower controlling the bathysphere arcologies, nuclear submarine fleets, and abyssal leviathan harvesters along the Pacific Ring of Fire.\n- **Controlled Spire Array:** Planetary Spire Array\n- **Signature Fleet / Vanguard Weaponry:** Planetary Defense Battlegroup\n- **Stance on Sector 1 (Skylands):** Monitors the Warren County anomalous ground zero via orbital telemetry, aetheric sensor arrays, and remote reconnaissance assets.",
+      "comment": "Planetary Faction: The Pacific Trench Directorate",
+      "disable": false,
+      "selectiveLogic": 0,
+      "addMemo": true
+    },
+    "14": {
+      "uid": 14,
+      "key": [
+        "The Eurasian Steppe Land-Armada",
+        "eurasian_steppe_armada",
+        "Trans-Siberian",
+        "Steppe Armada",
+        "Trans-Siberian Dreadnought",
+        "Krasny Titan"
+      ],
+      "keysecondary": [
+        "Planetary",
+        "Superpower",
+        "Spire",
+        "Global",
+        "Directive"
+      ],
+      "secondary_keys": [
+        "Planetary",
+        "Superpower",
+        "Spire",
+        "Global",
+        "Directive"
+      ],
+      "selective": false,
+      "constant": false,
+      "order": 284,
+      "position": 0,
+      "depth": 4,
+      "content": "### Global Planetary Faction: The Eurasian Steppe Land-Armada\n- **Designation:** EURASIAN_STEPPE_ARMADA // Super-Power Directorate\n- **Global Headquarters:** Trans-Siberian Dreadnought Train 'Krasny Titan'\n- **Strategic Focus & Megastructures:** Nomadic fleet of nuclear- and coal-aether-powered armored dreadnought trains and mammoth-mounted cavalry roaring across the fractured Eurasian steppes.\n- **Controlled Spire Array:** Planetary Spire Array\n- **Signature Fleet / Vanguard Weaponry:** Planetary Defense Battlegroup\n- **Stance on Sector 1 (Skylands):** Monitors the Warren County anomalous ground zero via orbital telemetry, aetheric sensor arrays, and remote reconnaissance assets.",
+      "comment": "Planetary Faction: The Eurasian Steppe Land-Armada",
+      "disable": false,
+      "selectiveLogic": 0,
+      "addMemo": true
+    },
+    "15": {
+      "uid": 15,
+      "key": [
+        "The Orbital Watch (Lagrange Station Alpha)",
+        "orbital_watch",
+        "ISS-Aethelgard",
+        "Orbital Watch",
+        "ISS Aethelgard",
+        "High Point Uplink"
+      ],
+      "keysecondary": [
+        "Planetary",
+        "Superpower",
+        "Spire",
+        "Global",
+        "Directive"
+      ],
+      "secondary_keys": [
+        "Planetary",
+        "Superpower",
+        "Spire",
+        "Global",
+        "Directive"
+      ],
+      "selective": false,
+      "constant": false,
+      "order": 285,
+      "position": 0,
+      "depth": 4,
+      "content": "### Global Planetary Faction: The Orbital Watch (Lagrange Station Alpha)\n- **Designation:** ORBITAL_WATCH // Super-Power Directorate\n- **Global Headquarters:** ISS-Aethelgard Orbital Ring & High Point Uplink\n- **Strategic Focus & Megastructures:** Remnant coalition of astronauts, satellite engineers, and chronomancers aboard the tethered Low-Earth Orbit station ring who escaped ground-level Initialization and provide orbital tungsten-rod kinetic strikes and planetary telemetry.\n- **Controlled Spire Array:** Planetary Spire Array\n- **Signature Fleet / Vanguard Weaponry:** Planetary Defense Battlegroup\n- **Stance on Sector 1 (Skylands):** Monitors the Warren County anomalous ground zero via orbital telemetry, aetheric sensor arrays, and remote reconnaissance assets.",
+      "comment": "Planetary Faction: The Orbital Watch (Lagrange Station Alpha)",
+      "disable": false,
+      "selectiveLogic": 0,
+      "addMemo": true
+    },
+    "16": {
+      "uid": 16,
+      "key": [
+        "Doc Mercer",
+        "Mercer Clinic",
+        "Flesh-Weaver",
+        "Biomancer Surgeon",
+        "npc_doc_mercer"
+      ],
+      "keysecondary": [
+        "NPC",
+        "Dialogue",
+        "Quest",
+        "Sector 1",
+        "Encounter"
+      ],
+      "secondary_keys": [
+        "NPC",
+        "Dialogue",
+        "Quest",
+        "Sector 1",
+        "Encounter"
+      ],
+      "selective": false,
+      "constant": false,
+      "order": 250,
+      "position": 0,
+      "depth": 4,
+      "content": "### Major World NPC: Doc Mercer\n- **Official Title / Role:** Biomancer Surgeon // The Flesh-Weaver\n- **Faction Affiliation:** The Circuit-Breakers Union\n- **Base Operating Location:** Catacomb Clinic // Undercroft Vaults beneath Washington Avenue\n- **Demeanor, Appearance & Abilities:** Gaunt, middle-aged arcanist surgeon in a blood-stained heavy rubber surgical apron with multi-focal brass loupes. Conducts high-risk bio-graft surgeries, flesh-weaving, and steam-piston implantations. Utterly desensitized to blood, charging steep Col fees and warning patients of severe Cellular Re-Knitting downtime.\n- **Combat & Mechanical Profile:** Interacts directly with player character party via quest dialogue, vendor trade, surgical grafting, or boss combat.\n- **Cardinal Rules:** Bound by SAO death-game invariants. If slain in combat, drops rare unique blueprints or boss cores and shatters permanently.",
+      "comment": "NPC: Doc Mercer",
+      "disable": false,
+      "selectiveLogic": 0,
+      "addMemo": true
+    },
+    "17": {
+      "uid": 17,
+      "key": [
+        "Quartermaster Vane",
+        "Vane Depot",
+        "Iron Marshal",
+        "Munitions Master",
+        "npc_quartermaster_vane"
+      ],
+      "keysecondary": [
+        "NPC",
+        "Dialogue",
+        "Quest",
+        "Sector 1",
+        "Encounter"
+      ],
+      "secondary_keys": [
+        "NPC",
+        "Dialogue",
+        "Quest",
+        "Sector 1",
+        "Encounter"
+      ],
+      "selective": false,
+      "constant": false,
+      "order": 251,
+      "position": 0,
+      "depth": 4,
+      "content": "### Major World NPC: Quartermaster Vane\n- **Official Title / Role:** The Iron Marshal // Chief Munitions Master\n- **Faction Affiliation:** The Vanguard Coalition & Washington Militia\n- **Base Operating Location:** Fortified Logistics Depot // Washington Borough Town Square\n- **Demeanor, Appearance & Abilities:** Grizzled, iron-grafted supply marshal wielding a heavy repeating MageTech Arbalest. Manages regional bounties, ration quotas, and Lisbeth Grade 1-3 gear requisitions. Maintains uncompromising safe-zone law enforcement, immediately incinerating Red-Cursor outlaws on sight.\n- **Combat & Mechanical Profile:** Interacts directly with player character party via quest dialogue, vendor trade, surgical grafting, or boss combat.\n- **Cardinal Rules:** Bound by SAO death-game invariants. If slain in combat, drops rare unique blueprints or boss cores and shatters permanently.",
+      "comment": "NPC: Quartermaster Vane",
+      "disable": false,
+      "selectiveLogic": 0,
+      "addMemo": true
+    },
+    "18": {
+      "uid": 18,
+      "key": [
+        "Guildmaster Silas Bron",
+        "Silas Bron",
+        "Iron Syndicate Guildmaster",
+        "Oxford Forge Master",
+        "npc_silas_bron"
+      ],
+      "keysecondary": [
+        "NPC",
+        "Dialogue",
+        "Quest",
+        "Sector 1",
+        "Encounter"
+      ],
+      "secondary_keys": [
+        "NPC",
+        "Dialogue",
+        "Quest",
+        "Sector 1",
+        "Encounter"
+      ],
+      "selective": false,
+      "constant": false,
+      "order": 252,
+      "position": 0,
+      "depth": 4,
+      "content": "### Major World NPC: Guildmaster Silas Bron\n- **Official Title / Role:** High Merchant of The Iron Syndicate\n- **Faction Affiliation:** The Iron Syndicate\n- **Base Operating Location:** Oxford Forge & Smelting Vaults // The Iron Spoke Taphouse\n- **Demeanor, Appearance & Abilities:** Stout, thickset dwarven industrialist with thick muttonchops and a steam-powered high-torque mechanical prosthetic arm with articulated bronze calipers. Monopolizes raw ore extraction, rail transports, and forge leylines. Calculating, shrewd, cigar-smoking, valuing cold Col profit over sentimental faction loyalty.\n- **Combat & Mechanical Profile:** Interacts directly with player character party via quest dialogue, vendor trade, surgical grafting, or boss combat.\n- **Cardinal Rules:** Bound by SAO death-game invariants. If slain in combat, drops rare unique blueprints or boss cores and shatters permanently.",
+      "comment": "NPC: Guildmaster Silas Bron",
+      "disable": false,
+      "selectiveLogic": 0,
+      "addMemo": true
+    },
+    "19": {
+      "uid": 19,
+      "key": [
+        "Commander Kaelen Vance",
+        "Commander Vance",
+        "Kaelen Vance",
+        "Vanguard Commander",
+        "npc_commander_vance"
+      ],
+      "keysecondary": [
+        "NPC",
+        "Dialogue",
+        "Quest",
+        "Sector 1",
+        "Encounter"
+      ],
+      "secondary_keys": [
+        "NPC",
+        "Dialogue",
+        "Quest",
+        "Sector 1",
+        "Encounter"
+      ],
+      "selective": false,
+      "constant": false,
+      "order": 253,
+      "position": 0,
+      "depth": 4,
+      "content": "### Major World NPC: Commander Kaelen Vance\n- **Official Title / Role:** Supreme Commander of The Vanguard Coalition\n- **Faction Affiliation:** The Vanguard Coalition\n- **Base Operating Location:** Washington Fortress Bastion War Room\n- **Demeanor, Appearance & Abilities:** Imposing warrior in mirror-polished vanguard plate armor draped in a navy tabard with crossed golden broadswords. Coordinates guild assault teams pushing into Sector Boss arenas, defends civilian survivor wards, and carries the heavy burden of lost lives with solemn military dignity.\n- **Combat & Mechanical Profile:** Interacts directly with player character party via quest dialogue, vendor trade, surgical grafting, or boss combat.\n- **Cardinal Rules:** Bound by SAO death-game invariants. If slain in combat, drops rare unique blueprints or boss cores and shatters permanently.",
+      "comment": "NPC: Commander Kaelen Vance",
+      "disable": false,
+      "selectiveLogic": 0,
+      "addMemo": true
+    },
+    "20": {
+      "uid": 20,
+      "key": [
+        "High Cleric Solenne",
+        "Cleric Solenne",
+        "Solenne",
+        "Golden Leyline Priestess",
+        "npc_solenne"
+      ],
+      "keysecondary": [
+        "NPC",
+        "Dialogue",
+        "Quest",
+        "Sector 1",
+        "Encounter"
+      ],
+      "secondary_keys": [
+        "NPC",
+        "Dialogue",
+        "Quest",
+        "Sector 1",
+        "Encounter"
+      ],
+      "selective": false,
+      "constant": false,
+      "order": 254,
+      "position": 0,
+      "depth": 4,
+      "content": "### Major World NPC: High Cleric Solenne\n- **Official Title / Role:** High Cleric of the Golden Leyline\n- **Faction Affiliation:** The Lumina Sanctum\n- **Base Operating Location:** Cathedral of the Golden Leyline // Washington Sanctuary Spire\n- **Demeanor, Appearance & Abilities:** Radiant solar priestess in gilded silk robes surrounded by hovering aether-rings. Administers emergency trauma triage, solar sutures, and divine purification wards against necrotic and glitch corruption. Serene, compassionate, and unbending against abyssal fiends.\n- **Combat & Mechanical Profile:** Interacts directly with player character party via quest dialogue, vendor trade, surgical grafting, or boss combat.\n- **Cardinal Rules:** Bound by SAO death-game invariants. If slain in combat, drops rare unique blueprints or boss cores and shatters permanently.",
+      "comment": "NPC: High Cleric Solenne",
+      "disable": false,
+      "selectiveLogic": 0,
+      "addMemo": true
+    },
+    "21": {
+      "uid": 21,
+      "key": [
+        "The Pale Whisper",
+        "Pale Whisper",
+        "Blood-Shroud Inquisitor",
+        "Red-Cursor Leader",
+        "npc_pale_whisper"
+      ],
+      "keysecondary": [
+        "NPC",
+        "Dialogue",
+        "Quest",
+        "Sector 1",
+        "Encounter"
+      ],
+      "secondary_keys": [
+        "NPC",
+        "Dialogue",
+        "Quest",
+        "Sector 1",
+        "Encounter"
+      ],
+      "selective": false,
+      "constant": false,
+      "order": 255,
+      "position": 0,
+      "depth": 4,
+      "content": "### Major World NPC: The Pale Whisper\n- **Official Title / Role:** Grand Inquisitor of the Blood-Shroud // Red-Cursor Enforcer\n- **Faction Affiliation:** The Blood-Shroud PK Syndicate\n- **Base Operating Location:** Scotts Mountain Glitch-Faults\n- **Demeanor, Appearance & Abilities:** Enigmatic, masked assassin wrapped in ash-grey burial shrouds wielding paired monomolecular execution garrotes. Leads the red-cursor outlaws in stalking high-level green players, treating permadeath and the crystalline shatter mechanic as sacred liturgical art.\n- **Combat & Mechanical Profile:** Interacts directly with player character party via quest dialogue, vendor trade, surgical grafting, or boss combat.\n- **Cardinal Rules:** Bound by SAO death-game invariants. If slain in combat, drops rare unique blueprints or boss cores and shatters permanently.",
+      "comment": "NPC: The Pale Whisper",
+      "disable": false,
+      "selectiveLogic": 0,
+      "addMemo": true
+    },
+    "22": {
+      "uid": 22,
+      "key": [
+        "Arch-Magister Evelyn Vane",
+        "Evelyn Vane",
+        "Arch-Magister Vane",
+        "Conclave Arcanist",
+        "npc_evelyn_vane"
+      ],
+      "keysecondary": [
+        "NPC",
+        "Dialogue",
+        "Quest",
+        "Sector 1",
+        "Encounter"
+      ],
+      "secondary_keys": [
+        "NPC",
+        "Dialogue",
+        "Quest",
+        "Sector 1",
+        "Encounter"
+      ],
+      "selective": false,
+      "constant": false,
+      "order": 256,
+      "position": 0,
+      "depth": 4,
+      "content": "### Major World NPC: Arch-Magister Evelyn Vane\n- **Official Title / Role:** Grand Arcanist of the Oxford Spires\n- **Faction Affiliation:** The Arcane Conclave\n- **Base Operating Location:** Princeton Nassau Citadel // High-Leyline Observatory\n- **Demeanor, Appearance & Abilities:** Stately, intellectually voracious high-arcanist in silver-threaded robes of pure leyline flux. Studies spatial tears, Cardinal memory leaks, and ancient Serpent-Script subroutines to decipher the underlying code of reality.\n- **Combat & Mechanical Profile:** Interacts directly with player character party via quest dialogue, vendor trade, surgical grafting, or boss combat.\n- **Cardinal Rules:** Bound by SAO death-game invariants. If slain in combat, drops rare unique blueprints or boss cores and shatters permanently.",
+      "comment": "NPC: Arch-Magister Evelyn Vane",
+      "disable": false,
+      "selectiveLogic": 0,
+      "addMemo": true
+    },
+    "23": {
+      "uid": 23,
+      "key": [
+        "Arch-Druidess Briar-Anne",
+        "Briar-Anne",
+        "Druidess Briar-Anne",
+        "Ghost Lake Keeper",
+        "npc_briar_anne"
+      ],
+      "keysecondary": [
+        "NPC",
+        "Dialogue",
+        "Quest",
+        "Sector 1",
+        "Encounter"
+      ],
+      "secondary_keys": [
+        "NPC",
+        "Dialogue",
+        "Quest",
+        "Sector 1",
+        "Encounter"
+      ],
+      "selective": false,
+      "constant": false,
+      "order": 257,
+      "position": 0,
+      "depth": 4,
+      "content": "### Major World NPC: Arch-Druidess Briar-Anne\n- **Official Title / Role:** Keeper of the Ghost Lake Sinks & Beast-Warden\n- **Faction Affiliation:** The Green Wardens\n- **Base Operating Location:** Batsto Village Living Ironwood Grove & Jenny Jump Canopy\n- **Demeanor, Appearance & Abilities:** Hermit arch-druidess whose skin is partially overgrown with living lichen and bioluminescent moss. Commands mutant forest beasts, manipulates root leylines, and fiercely guards natural watersheds against smelting polluters.\n- **Combat & Mechanical Profile:** Interacts directly with player character party via quest dialogue, vendor trade, surgical grafting, or boss combat.\n- **Cardinal Rules:** Bound by SAO death-game invariants. If slain in combat, drops rare unique blueprints or boss cores and shatters permanently.",
+      "comment": "NPC: Arch-Druidess Briar-Anne",
+      "disable": false,
+      "selectiveLogic": 0,
+      "addMemo": true
+    },
+    "24": {
+      "uid": 24,
+      "key": [
+        "Foreman Garrick Stone-Grip",
+        "Garrick Stone-Grip",
+        "Foreman Garrick",
+        "Oxford Miner Boss",
+        "npc_garrick_stone_grip"
+      ],
+      "keysecondary": [
+        "NPC",
+        "Dialogue",
+        "Quest",
+        "Sector 1",
+        "Encounter"
+      ],
+      "secondary_keys": [
+        "NPC",
+        "Dialogue",
+        "Quest",
+        "Sector 1",
+        "Encounter"
+      ],
+      "selective": false,
+      "constant": false,
+      "order": 258,
+      "position": 0,
+      "depth": 4,
+      "content": "### Major World NPC: Foreman Garrick Stone-Grip\n- **Official Title / Role:** Chief Extraction Engineer of the Oxford Prospectors\n- **Faction Affiliation:** The Oxford Prospectors' Union\n- **Base Operating Location:** Oxford Iron Mines // Adit Level 3\n- **Demeanor, Appearance & Abilities:** Broad-shouldered dwarven miner in soot-stained heavy leathers wielding a steam-pneumatic rock chisel. Directs dangerous stope blasting and haulage rail operations, fiercely defending his crews against subterranean horrors.\n- **Combat & Mechanical Profile:** Interacts directly with player character party via quest dialogue, vendor trade, surgical grafting, or boss combat.\n- **Cardinal Rules:** Bound by SAO death-game invariants. If slain in combat, drops rare unique blueprints or boss cores and shatters permanently.",
+      "comment": "NPC: Foreman Garrick Stone-Grip",
+      "disable": false,
+      "selectiveLogic": 0,
+      "addMemo": true
+    },
+    "25": {
+      "uid": 25,
+      "key": [
+        "Delver-Captain Maeve",
+        "Captain Maeve",
+        "Delver Maeve",
+        "Militia Scout Maeve",
+        "npc_maeve"
+      ],
+      "keysecondary": [
+        "NPC",
+        "Dialogue",
+        "Quest",
+        "Sector 1",
+        "Encounter"
+      ],
+      "secondary_keys": [
+        "NPC",
+        "Dialogue",
+        "Quest",
+        "Sector 1",
+        "Encounter"
+      ],
+      "selective": false,
+      "constant": false,
+      "order": 259,
+      "position": 0,
+      "depth": 4,
+      "content": "### Major World NPC: Delver-Captain Maeve\n- **Official Title / Role:** Militia Scout Commander & Delve Specialist\n- **Faction Affiliation:** The Washington Militia & Prospectors\n- **Base Operating Location:** Route 31 / Route 57 Checkpoint Bastion\n- **Demeanor, Appearance & Abilities:** Scarred, practical veteran carrying a double-barreled trench carbine and serrated combat machete. Coordinates perimeter patrols, dispatches hunting parties against dire beasts, and protects civilian convoys.\n- **Combat & Mechanical Profile:** Interacts directly with player character party via quest dialogue, vendor trade, surgical grafting, or boss combat.\n- **Cardinal Rules:** Bound by SAO death-game invariants. If slain in combat, drops rare unique blueprints or boss cores and shatters permanently.",
+      "comment": "NPC: Delver-Captain Maeve",
+      "disable": false,
+      "selectiveLogic": 0,
+      "addMemo": true
+    },
+    "26": {
+      "uid": 26,
+      "key": [
+        "Cipher the Broker",
+        "Cipher",
+        "Data Fence Cipher",
+        "Culvert Broker",
+        "npc_cipher"
+      ],
+      "keysecondary": [
+        "NPC",
+        "Dialogue",
+        "Quest",
+        "Sector 1",
+        "Encounter"
+      ],
+      "secondary_keys": [
+        "NPC",
+        "Dialogue",
+        "Quest",
+        "Sector 1",
+        "Encounter"
+      ],
+      "selective": false,
+      "constant": false,
+      "order": 260,
+      "position": 0,
+      "depth": 4,
+      "content": "### Major World NPC: Cipher the Broker\n- **Official Title / Role:** Master of Whispers // Data Fence\n- **Faction Affiliation:** Independent Black Market\n- **Base Operating Location:** Shabbecong Creek Culvert Speakeasy // Spire Anti-Crystal Alcove\n- **Demeanor, Appearance & Abilities:** Shadowy information merchant whose face is concealed behind a flickering holographic distortion veil. Fences declassified geospatial coordinates, boss telegraph data, and backdoor registration tokens for Col.\n- **Combat & Mechanical Profile:** Interacts directly with player character party via quest dialogue, vendor trade, surgical grafting, or boss combat.\n- **Cardinal Rules:** Bound by SAO death-game invariants. If slain in combat, drops rare unique blueprints or boss cores and shatters permanently.",
+      "comment": "NPC: Cipher the Broker",
+      "disable": false,
+      "selectiveLogic": 0,
+      "addMemo": true
+    },
+    "27": {
+      "uid": 27,
+      "key": [
+        "Game Master // The Cardinal System",
+        "The Cardinal System",
+        "Cardinal Engine",
+        "Game Master",
+        "Cardinal System",
+        "npc_cardinal_system"
+      ],
+      "keysecondary": [
+        "NPC",
+        "Dialogue",
+        "Quest",
+        "Sector 1",
+        "Encounter"
+      ],
+      "secondary_keys": [
+        "NPC",
+        "Dialogue",
+        "Quest",
+        "Sector 1",
+        "Encounter"
+      ],
+      "selective": false,
+      "constant": false,
+      "order": 261,
+      "position": 0,
+      "depth": 4,
+      "content": "### Major World NPC: Game Master // The Cardinal System\n- **Official Title / Role:** Automated World Arbiter & Encounter Director\n- **Faction Affiliation:** The Cardinal Engine\n- **Base Operating Location:** Ubiquitous Ambient Telemetry\n- **Demeanor, Appearance & Abilities:** The calculating, omniscient algorithmic intelligence governing all physics, combat mechanics, and death penalties in The Fractured Reality. Enforces Directive Zero, tracks cursor infamy, calculates Lisbeth failure rolls, and executes permadeath shatter protocols without pity.\n- **Combat & Mechanical Profile:** Interacts directly with player character party via quest dialogue, vendor trade, surgical grafting, or boss combat.\n- **Cardinal Rules:** Bound by SAO death-game invariants. If slain in combat, drops rare unique blueprints or boss cores and shatters permanently.",
+      "comment": "NPC: Game Master // The Cardinal System",
+      "disable": false,
+      "selectiveLogic": 0,
+      "addMemo": true
+    },
+    "28": {
+      "uid": 28,
+      "key": [
+        "Level 99 System Enforcer",
+        "System Enforcer",
+        "Cardinal Executioner",
+        "Purge Automaton",
+        "npc_system_enforcer"
+      ],
+      "keysecondary": [
+        "NPC",
+        "Dialogue",
+        "Quest",
+        "Sector 1",
+        "Encounter"
+      ],
+      "secondary_keys": [
+        "NPC",
+        "Dialogue",
+        "Quest",
+        "Sector 1",
+        "Encounter"
+      ],
+      "selective": false,
+      "constant": false,
+      "order": 262,
+      "position": 0,
+      "depth": 4,
+      "content": "### Major World NPC: Level 99 System Enforcer\n- **Official Title / Role:** Cardinal Purge Automaton // Spatial Executioner\n- **Faction Affiliation:** Cardinal System Security\n- **Base Operating Location:** Anomalous Breach Zones\n- **Demeanor, Appearance & Abilities:** A floating, mirror-finish chrome humanoid suspended silently above the ground with dual-phase disintegration blades vibrating at hyper-frequency. Dispatched automatically upon illegal root console overrides, untextured boundary clipping, or severe memory leaks to execute irreversible purge directives.\n- **Combat & Mechanical Profile:** Interacts directly with player character party via quest dialogue, vendor trade, surgical grafting, or boss combat.\n- **Cardinal Rules:** Bound by SAO death-game invariants. If slain in combat, drops rare unique blueprints or boss cores and shatters permanently.",
+      "comment": "NPC: Level 99 System Enforcer",
+      "disable": false,
+      "selectiveLogic": 0,
+      "addMemo": true
+    },
+    "29": {
+      "uid": 29,
+      "key": [
+        "Silt-Marrow the Unhewn",
+        "Silt-Marrow",
+        "Silt Marrow",
+        "enemy_01_silt_marrow",
+        "Oxford Mine Boss",
+        "npc_silt_marrow"
+      ],
+      "keysecondary": [
+        "NPC",
+        "Dialogue",
+        "Quest",
+        "Sector 1",
+        "Encounter"
+      ],
+      "secondary_keys": [
+        "NPC",
+        "Dialogue",
+        "Quest",
+        "Sector 1",
+        "Encounter"
+      ],
+      "selective": false,
+      "constant": false,
+      "order": 263,
+      "position": 0,
+      "depth": 4,
+      "content": "### Major World NPC: Silt-Marrow the Unhewn\n- **Official Title / Role:** Subterranean Labyrinth Apex // Geothermal Basalt Golem\n- **Faction Affiliation:** Oxford Iron Mines Labyrinth Apex\n- **Base Operating Location:** Stope 15 (-2,700 ft Depth)\n- **Demeanor, Appearance & Abilities:** Colossal sixteen-foot behemoth of fused jagged basalt blocks, rusted mining ore-cart plates, and pulsing bio-marrow cords. At its center beats a superheated geothermal core piston venting white-hot sulfurous steam. Silt-Marrow pulverizes tunnel floors with tectonic shockwaves and unleashes molten slag torrents.\n- **Combat & Mechanical Profile:** Interacts directly with player character party via quest dialogue, vendor trade, surgical grafting, or boss combat.\n- **Cardinal Rules:** Bound by SAO death-game invariants. If slain in combat, drops rare unique blueprints or boss cores and shatters permanently.",
+      "comment": "NPC: Silt-Marrow the Unhewn",
+      "disable": false,
+      "selectiveLogic": 0,
+      "addMemo": true
+    }
+  },
+  "originalData": {
+    "name": "FR Factions and NPCs",
+    "description": "Authoritative SillyTavern Worldbook covering the 10 Regional Factions, 6 Global Planetary Factions, and 14 Major NPCs of The Fractured Reality (SAO TTRPG V2)."
+  }
+}

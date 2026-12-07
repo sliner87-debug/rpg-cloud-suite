@@ -1,0 +1,26 @@
+{
+    "name": "Survivor",
+    "slug": "Survivor",
+    "gender": "Male",
+    "level": 3,
+    "race": "Pixie (Gossamer Meadow-Sprite)",
+    "class": "Pathless (Freeform Anomaly)",
+    "hp": "140 / 140",
+    "hp_cur": 140,
+    "hp_max": 140,
+    "col": 825,
+    "location": "Sector 1 Safe-Zone: Washington Borough, NJ",
+    "equipped": {
+        "head": "None",
+        "chest": "Threadbare Scavenger Tunic",
+        "main_hand": "Twin Scavenger Daggers",
+        "off_hand": "Aetheric Focusing Wand",
+        "accessory": "Crucible Vanguard Signet"
+    },
+    "avatar_image_path": null,
+    "avatar_locked": false,
+    "only_alter_by_equipment": false,
+    "turns_logged": 11,
+    "unique_url": "?character=Survivor",
+    "last_saved": 1792159284.160892
+}

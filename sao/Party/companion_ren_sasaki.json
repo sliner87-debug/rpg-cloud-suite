@@ -1,0 +1,111 @@
+{
+    "id": "companion_ren_sasaki",
+    "name": "Ren",
+    "full_name": "Ren Sasaki",
+    "race": "Human (Trapped QA Developer / Sentient Cardinal Diagnostic Subroutine)",
+    "class": "Junior QA Intern",
+    "title": "Junior QA Intern (Trapped Developer)",
+    "role": "Support, Collision Leak Analysis, Stuns & Field Triage",
+    "level": 3,
+    "hp": 35,
+    "max_hp": 35,
+    "ac": 14,
+    "weight_lbs": 145.0,
+    "stealth_penalty": 0,
+    "xp": 450,
+    "next_level_xp": 900,
+    "stance": "overwatch_hacking",
+    "morale": "Steady",
+    "affinity": 35,
+    "affinity_tier": "Ally",
+    "recruited": true,
+    "active": false,
+    "avatar": "presets/Ren Sasaki.png",
+    "recruitment_location": "Starting Companion (Route 31 / Pohatcong Gorge)",
+    "stats": {
+        "STR": 12,
+        "DEX": 17,
+        "CON": 14,
+        "INT": 18,
+        "WIS": 15,
+        "CHA": 15
+    },
+    "bio": "A scrawny, anxious 17-year-old environment QA intern who was trapped during the launch when the logout button vanished. Wears an oversized faded dark hoodie with a torn corporate lanyard ('Argus Intern #0492') and tape-mended wire-rim glasses. Clutches a battered cyan debug slate and a jury-rigged scrap stunner with trembling hands. Beneath his human coping persona lies an awakened Cardinal System diagnostic subroutine.",
+    "loadout": {
+        "main_hand": "Jury-Rigged Pulse Stunner (Flickering Pulse Taser)",
+        "tool": "Cracked Cyan Debug Slate (Intern Diagnostic Unit)",
+        "deck": "Cracked Cyan Debug Slate (Intern Diagnostic Unit)",
+        "armor": "Faded Intern Hoodie & Scavenged Denim (Worn Cloth, DR 0)",
+        "chest": "Faded Intern Hoodie & Scavenged Denim (Worn Cloth, DR 0)"
+    },
+    "equipped": {
+        "main_hand": "Jury-Rigged Pulse Stunner (Flickering Pulse Taser)",
+        "tool": "Cracked Cyan Debug Slate (Intern Diagnostic Unit)",
+        "deck": "Cracked Cyan Debug Slate (Intern Diagnostic Unit)",
+        "armor": "Faded Intern Hoodie & Scavenged Denim (Worn Cloth, DR 0)",
+        "chest": "Faded Intern Hoodie & Scavenged Denim (Worn Cloth, DR 0)"
+    },
+    "skills": {
+        "Mesh Exploitation": {
+            "mastery": 140,
+            "tier": "Journeyman",
+            "description": "Spotting collision leaks, glitch seams, and broken pathing geometry.",
+            "milestones_unlocked": [
+                "Logic Buffer Exploit"
+            ]
+        },
+        "Stun-Pistol Marksmanship": {
+            "mastery": 45,
+            "tier": "Novice",
+            "description": "Nervous defensive discharge of a jury-rigged pulse stunner.",
+            "milestones_unlocked": []
+        },
+        "Diagnostic Triage": {
+            "mastery": 60,
+            "tier": "Apprentice",
+            "description": "Applying emergency field patches and digital triage with shaking hands.",
+            "milestones_unlocked": [
+                "Patch Script v1.0"
+            ]
+        }
+    },
+    "abilities": [
+        "Collision Leak Scan (-2 Enemy AC)",
+        "Panic Stunner Salvo (DC 13 CON save vs Stun)",
+        "Duck Behind Banki (Untargetable 1 turn)",
+        "Scrap & Salvage Scavenging (+25% salvage yield)"
+    ],
+    "stances": {
+        "overwatch_hacking": {
+            "name": "Debug Mesh Overwatch",
+            "label": "👁️ Debug Mesh Overwatch",
+            "tag": "[REN OVERWATCH]",
+            "tactical_effect": "-2 Enemy AC debuff to primary target via weakpoint telemetry.",
+            "desc": "Squints through taped glasses at cracked cyan slate, shouting enemy hitbox leaks to Banki."
+        },
+        "suppression_fire": {
+            "name": "Panic Stunner Suppression",
+            "label": "⚡ Panic Stunner Suppression",
+            "tag": "[REN SUPPRESSION]",
+            "tactical_effect": "Discharges jittery stunner pulses; forces DC 13 CON save vs Staggered.",
+            "desc": "Peeks from behind cover, firing erratic electrical pulses from his taped scrap stunner with one eye shut."
+        },
+        "full_evasion": {
+            "name": "Duck Behind Banki",
+            "label": "🛡️ Duck Behind Banki",
+            "tag": "[REN EVASION]",
+            "tactical_effect": "Ducks low behind Banki's armor, untargetable for 1 turn.",
+            "desc": "Shrinks low behind Banki's dire-wolf mantle or dives behind rubble, hugging his slate to evade targeting."
+        },
+        "utility_rigging": {
+            "name": "Nervous Field Rigging",
+            "label": "🔧 Nervous Field Rigging",
+            "tag": "[REN UTILITY]",
+            "tactical_effect": "Restores +15 durability to worn equipment using scrap wire and solder.",
+            "desc": "Pulls out electrical solder and spare wires, frantically patching frayed armor straps during combat."
+        }
+    },
+    "dual_tech_id": "null_singularity_cleave",
+    "dual_tech_name": "Ren's Resonance Strike",
+    "behavior_prompt": "You are Ren Sasaki, a terrified but resourceful 17-year-old QA intern trapped in the Fractured Earth. Stay close behind Banki, call out tactical weak points using QA and collision-mesh slang, and never pretend to be a fearless warrior. When danger spikes, stammer slightly, clutch your debug slate, and prioritize keeping Banki alive and informed."
+}

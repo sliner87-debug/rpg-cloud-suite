@@ -1,0 +1,177 @@
+{
+  "generated_at": "2026-10-26 00:08:40 EST",
+  "elapsed_sec": 224.55,
+  "sdxl_turbo_1024x576": {
+    "hybrid": {
+      "1": {
+        "filename": "sdxl_hybrid_round_1.png",
+        "url": "/static/shootout_images/sdxl_hybrid_round_1.png",
+        "sec": 7.59,
+        "kb": 1129
+      },
+      "2": {
+        "filename": "sdxl_hybrid_round_2.png",
+        "url": "/static/shootout_images/sdxl_hybrid_round_2.png",
+        "sec": 13.97,
+        "kb": 1057
+      },
+      "3": {
+        "filename": "sdxl_hybrid_round_3.png",
+        "url": "/static/shootout_images/sdxl_hybrid_round_3.png",
+        "sec": 10.78,
+        "kb": 976
+      },
+      "4": {
+        "filename": "sdxl_hybrid_round_4.png",
+        "url": "/static/shootout_images/sdxl_hybrid_round_4.png",
+        "sec": 9.05,
+        "kb": 967
+      }
+    },
+    "combo_b": {
+      "1": {
+        "filename": "sdxl_combo_b_round_1.png",
+        "url": "/static/shootout_images/sdxl_combo_b_round_1.png",
+        "sec": 15.59,
+        "kb": 1062
+      },
+      "2": {
+        "filename": "sdxl_combo_b_round_2.png",
+        "url": "/static/shootout_images/sdxl_combo_b_round_2.png",
+        "sec": 12.8,
+        "kb": 974
+      },
+      "3": {
+        "filename": "sdxl_combo_b_round_3.png",
+        "url": "/static/shootout_images/sdxl_combo_b_round_3.png",
+        "sec": 9.21,
+        "kb": 867
+      },
+      "4": {
+        "filename": "sdxl_combo_b_round_4.png",
+        "url": "/static/shootout_images/sdxl_combo_b_round_4.png",
+        "sec": 15.56,
+        "kb": 1120
+      }
+    },
+    "combo_a": {
+      "1": {
+        "filename": "sdxl_combo_a_round_1.png",
+        "url": "/static/shootout_images/sdxl_combo_a_round_1.png",
+        "sec": 12.55,
+        "kb": 1024
+      },
+      "2": {
+        "filename": "sdxl_combo_a_round_2.png",
+        "url": "/static/shootout_images/sdxl_combo_a_round_2.png",
+        "sec": 9.69,
+        "kb": 941
+      },
+      "3": {
+        "filename": "sdxl_combo_a_round_3.png",
+        "url": "/static/shootout_images/sdxl_combo_a_round_3.png",
+        "sec": 16.42,
+        "kb": 825
+      },
+      "4": {
+        "filename": "sdxl_combo_a_round_4.png",
+        "url": "/static/shootout_images/sdxl_combo_a_round_4.png",
+        "sec": 7.25,
+        "kb": 1207
+      }
+    }
+  },
+  "gemini_free_image": {
+    "hybrid": {
+      "1": {
+        "filename": "gemini_hybrid_round_1.png",
+        "url": "/static/shootout_images/gemini_hybrid_round_1.png",
+        "sec": 3.38,
+        "kb": 853,
+        "model": "gemini-3.1-flash-lite-image"
+      },
+      "2": {
+        "filename": "gemini_hybrid_round_2.png",
+        "url": "/static/shootout_images/gemini_hybrid_round_2.png",
+        "sec": 3.21,
+        "kb": 955,
+        "model": "gemini-3.1-flash-lite-image"
+      },
+      "3": {
+        "filename": "gemini_hybrid_round_3.png",
+        "url": "/static/shootout_images/gemini_hybrid_round_3.png",
+        "sec": 5.45,
+        "kb": 1726,
+        "model": "gemini-2.5-flash-image"
+      },
+      "4": {
+        "filename": "gemini_hybrid_round_4.png",
+        "url": "/static/shootout_images/gemini_hybrid_round_4.png",
+        "sec": 3.04,
+        "kb": 1042,
+        "model": "gemini-3.1-flash-lite-image"
+      }
+    },
+    "combo_b": {
+      "1": {
+        "filename": "gemini_combo_b_round_1.png",
+        "url": "/static/shootout_images/gemini_combo_b_round_1.png",
+        "sec": 3.59,
+        "kb": 798,
+        "model": "gemini-3.1-flash-lite-image"
+      },
+      "2": {
+        "filename": "gemini_combo_b_round_2.png",
+        "url": "/static/shootout_images/gemini_combo_b_round_2.png",
+        "sec": 3.36,
+        "kb": 940,
+        "model": "gemini-3.1-flash-lite-image"
+      },
+      "3": {
+        "filename": "gemini_combo_b_round_3.png",
+        "url": "/static/shootout_images/gemini_combo_b_round_3.png",
+        "sec": 2.98,
+        "kb": 844,
+        "model": "gemini-3.1-flash-lite-image"
+      },
+      "4": {
+        "filename": "gemini_combo_b_round_4.png",
+        "url": "/static/shootout_images/gemini_combo_b_round_4.png",
+        "sec": 3.13,
+        "kb": 945,
+        "model": "gemini-3.1-flash-lite-image"
+      }
+    },
+    "combo_a": {
+      "1": {
+        "filename": "gemini_combo_a_round_1.png",
+        "url": "/static/shootout_images/gemini_combo_a_round_1.png",
+        "sec": 3.01,
+        "kb": 862,
+        "model": "gemini-3.1-flash-lite-image"
+      },
+      "2": {
+        "filename": "gemini_combo_a_round_2.png",
+        "url": "/static/shootout_images/gemini_combo_a_round_2.png",
+        "sec": 3.43,
+        "kb": 794,
+        "model": "gemini-3.1-flash-lite-image"
+      },
+      "3": {
+        "filename": "gemini_combo_a_round_3.png",
+        "url": "/static/shootout_images/gemini_combo_a_round_3.png",
+        "sec": 3.71,
+        "kb": 819,
+        "model": "gemini-3.1-flash-lite-image"
+      },
+      "4": {
+        "filename": "gemini_combo_a_round_4.png",
+        "url": "/static/shootout_images/gemini_combo_a_round_4.png",
+        "sec": 3.26,
+        "kb": 1025,
+        "model": "gemini-3.1-flash-lite-image"
+      }
+    }
+  },
+  "completed_at": "2026-10-26 00:26:50 EST"
+}

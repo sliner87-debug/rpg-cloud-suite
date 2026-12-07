@@ -1,0 +1,1079 @@
+{
+  "system_title": "Cardinal System War // Master Class & Progression Codex",
+  "version": "4.2.0-POST-DETANGLING",
+  "updated_at": "2026-11-07T12:12:00Z",
+  "classes": {
+    "WARRIOR": {
+      "title": "Warrior (Kinetic Vanguard)",
+      "full_title": "Warrior (Kinetic Vanguard / Ironclad Centurion)",
+      "primary_attrs": [
+        "STR",
+        "CON"
+      ],
+      "hp_mod": 1.15,
+      "sta_mod": 1.2,
+      "mp_mod": 1.0,
+      "movement_mod": 0,
+      "passive": "Unstoppable Momentum (Bypasses 2 DT, +5 STA on Parry)",
+      "passive_detail": "Heavy melee weapon attacks ignore 2 points of enemy Damage Threshold (DT). Successful parries refund 5 Stamina.",
+      "active_ability": "Sundering Vault-Cleave",
+      "defensive_reaction": "Iron Shell Bulwark",
+      "abilities": [
+        "Sundering Vault-Cleave",
+        "Iron Shell Bulwark"
+      ],
+      "ability_details": {
+        "Sundering Vault-Cleave": {
+          "type": "Active",
+          "cost": {
+            "ap": 2,
+            "sta": 15
+          },
+          "range": "20 ft leap / 10 ft shockwave",
+          "damage": "2d10 + STR (Crushing/Slashing)",
+          "effect": "Targets must succeed on a DC 13 CON save or be knocked Prone."
+        },
+        "Iron Shell Bulwark": {
+          "type": "Defensive Reaction",
+          "cost": {
+            "reaction": 1,
+            "sta": 10
+          },
+          "effect": "Gain +4 Temporary DT against incoming physical attack; completely immune to knockback or repositioning."
+        }
+      },
+      "synergies": [
+        "Two-handed felling axes",
+        "Bec-de-Corbin pole-hammers",
+        "Tower shields",
+        "Heavy reinforced exo-rigs"
+      ],
+      "thematic_role": "Heavy frontline breaker who harnesses raw kinetic force, reinforced plate armor, and physical momentum to shatter chitinous armor and breach enemy lines.",
+      "archetypes": {
+        "JUGGERNAUT_BERSERKER": {
+          "name": "Juggernaut Berserker",
+          "title": "Warrior // Juggernaut Berserker",
+          "description": "Unchecked physical momentum fueled by rage and pain. Hits harder as HP drops.",
+          "passive": "Blood-Fueled Momentum: When below 50% HP, gain +3 flat physical damage and ignore difficult terrain.",
+          "perk": "+10 Max STA, +1 Physical DT when charging",
+          "stat_bias": {
+            "STR": 2,
+            "CON": 1
+          }
+        },
+        "SLAG_SHIELDMASTER": {
+          "name": "Slag Shieldmaster",
+          "title": "Warrior // Slag Shieldmaster",
+          "description": "Immovable defensive anchor specializing in tower shields, deflection geometry, and counter-strikes.",
+          "passive": "Bastion Wall: Blocking an attack with a shield generates 3 Kinetic Charge points, convertible into stun-slams.",
+          "perk": "+2 Shield DT Bonus, +15 Max HP",
+          "stat_bias": {
+            "CON": 2,
+            "STR": 1
+          }
+        },
+        "ARMS_TACTICIAN": {
+          "name": "Arms Tactician",
+          "title": "Warrior // Arms Tactician",
+          "description": "Calculated combatant who reads enemy attack rhythms and exploits weapon-reach advantages.",
+          "passive": "Flaw Analysis: Melee attacks against previously parried enemies gain +3 to Hit and ignore 2 enemy DT.",
+          "perk": "+1 Action Point on initial combat turn, +5 Max STA",
+          "stat_bias": {
+            "STR": 1,
+            "DEX": 1,
+            "INT": 1
+          }
+        }
+      }
+    },
+    "MAGE": {
+      "title": "Mage (Arcane Ley-Weaver)",
+      "full_title": "Mage (Arcane Ley-Weaver / Aether-Geometrician)",
+      "primary_attrs": [
+        "INT",
+        "WIS"
+      ],
+      "hp_mod": 0.9,
+      "sta_mod": 1.0,
+      "mp_mod": 1.3,
+      "movement_mod": 0,
+      "passive": "Aetheric Overcharge (30% Mana Forking)",
+      "passive_detail": "Spells have a 30% chance to trigger Mana Forking, duplicating the spell effect against a second nearby target within 20 feet for 0 additional MP.",
+      "active_ability": "Crystalline Rail-Lance",
+      "defensive_reaction": "Phase-Blink Refraction",
+      "abilities": [
+        "Crystalline Rail-Lance",
+        "Phase-Blink Refraction"
+      ],
+      "ability_details": {
+        "Crystalline Rail-Lance": {
+          "type": "Active",
+          "cost": {
+            "ap": 2,
+            "mp": 12
+          },
+          "range": "40 ft straight line",
+          "damage": "2d8 + INT (Arcane Force)",
+          "effect": "Piercing beam of condensed aether, ignoring 4 points of armor DT."
+        },
+        "Phase-Blink Refraction": {
+          "type": "Defensive Reaction",
+          "cost": {
+            "reaction": 1,
+            "mp": 8
+          },
+          "effect": "Instantaneous 15-ft micro-blink; attacker suffers Disadvantage on attack roll and incoming damage is halved."
+        }
+      },
+      "synergies": [
+        "Runic foci",
+        "Aether-geometry staves",
+        "Conduit spines",
+        "Light hazard-weave robes"
+      ],
+      "thematic_role": "Master of aetheric vectoring and ley-geometry who weaves fractured atmospheric mana into piercing energy lances and defensive phase-shifts.",
+      "archetypes": {
+        "ARCANE_ELEMENTALIST": {
+          "name": "Arcane Elementalist",
+          "title": "Mage // Arcane Elementalist",
+          "description": "Channels raw pyretic, cryogenic, and voltaic energy bursts across the battlefield.",
+          "passive": "Elemental Flux: Casting an elemental spell increases opposite-element damage by +20% for 2 turns.",
+          "perk": "+12 Max MP, +10% Spell Critical Chance",
+          "stat_bias": {
+            "INT": 2,
+            "WIS": 1
+          }
+        },
+        "SPATIAL_WARP_WEAVER": {
+          "name": "Spatial Warp-Weaver",
+          "title": "Mage // Spatial Warp-Weaver",
+          "description": "Manipulates local coordinate vectors, fold-spaces, and micro-wormholes to reposition allies and foes.",
+          "passive": "Tether Slip: Teleportation and blink reactions leave behind a spatial distortion field that slows enemies by 50%.",
+          "perk": "-2 MP cost on phase-blinks, +10 ft Teleport Range",
+          "stat_bias": {
+            "INT": 2,
+            "DEX": 1
+          }
+        },
+        "AETHER_LEY_CHANNELER": {
+          "name": "Aether Ley-Channeler",
+          "title": "Mage // Aether Ley-Channeler",
+          "description": "Taps directly into planetary mana veins to sustain perpetual spell loops and ward arrays.",
+          "passive": "Ley Syphon: Eliminating an enemy or overloading a construct refunds 25% of the spent spell's MP cost.",
+          "perk": "+2 MP regeneration per turn, +8 Max MP",
+          "stat_bias": {
+            "INT": 1,
+            "WIS": 2
+          }
+        }
+      }
+    },
+    "ROGUE": {
+      "title": "Rogue (Glitch-Infiltrator)",
+      "full_title": "Rogue (Glitch-Infiltrator / Shadow Stalker)",
+      "primary_attrs": [
+        "DEX",
+        "INT"
+      ],
+      "hp_mod": 1.0,
+      "sta_mod": 1.25,
+      "mp_mod": 1.0,
+      "movement_mod": 10,
+      "passive": "Exploit Vulnerability (Crit 19-20, +2d6 Sneak Dmg)",
+      "passive_detail": "Critical hit threat range expands to 19–20 on D20 rolls. Attacks against flanked, surprised, or incapacitated targets inflict +2d6 Sneak/Exploit Damage.",
+      "active_ability": "Phantom Wire Flurry",
+      "defensive_reaction": "Smoke-Veil Vanish",
+      "abilities": [
+        "Phantom Wire Flurry",
+        "Smoke-Veil Vanish"
+      ],
+      "ability_details": {
+        "Phantom Wire Flurry": {
+          "type": "Active",
+          "cost": {
+            "ap": 2,
+            "sta": 12
+          },
+          "range": "Melee / Point-blank suppressed",
+          "damage": "1d8 + DEX (Slashing/Ballistic)",
+          "effect": "Inflicts Severed Sinew (-50% movement speed, -2 to enemy hit rolls for 1 turn)."
+        },
+        "Smoke-Veil Vanish": {
+          "type": "Defensive Reaction",
+          "cost": {
+            "reaction": 1,
+            "sta": 8
+          },
+          "effect": "Detonate electromagnetic smoke bead to break line-of-sight instantly; grants Concealment and +4 Bonus to next stealth/surprise action."
+        }
+      },
+      "synergies": [
+        "Hel-Typer SMGs",
+        "High-frequency vibro-blades",
+        "Monofilament wire",
+        "Stealth hazard vests"
+      ],
+      "thematic_role": "Covert operative who exploits errors in the local reality kernel, slipping through sensor dead-zones and delivering devastating critical strikes to structural weak-points.",
+      "archetypes": {
+        "SHADOW_ASSASSIN": {
+          "name": "Shadow Assassin",
+          "title": "Rogue // Shadow Assassin",
+          "description": "Lethal executioner strikes from unseen angles, turning concealment into fatal damage.",
+          "passive": "Death Mark: First strike made from stealth or smoke guarantees a critical hit on targets with full HP.",
+          "perk": "+3 Critical Multiplier, +10 Max STA",
+          "stat_bias": {
+            "DEX": 2,
+            "INT": 1
+          }
+        },
+        "SABOTEUR_ENGINEER": {
+          "name": "Saboteur Engineer",
+          "title": "Rogue // Saboteur Engineer",
+          "description": "Combat trapper and device specialist deploying magnetic tripwires, sonic grenades, and corrosive traps.",
+          "passive": "Shrapnel Primer: Deployed traps detonate with +30% blast radius and inflict 2 stacks of Bleed/Corrosion.",
+          "perk": "+3 Trap Detection / Disarm DC, +2 Free Grenades/Traps per Rest",
+          "stat_bias": {
+            "DEX": 1,
+            "INT": 2
+          }
+        },
+        "GLITCH_STALKER_SPLICER": {
+          "name": "Glitch-Stalker Splicer",
+          "title": "Rogue // Glitch-Stalker Splicer",
+          "description": "Exploits Cardinal System telemetry leaks to phase through solid obstacles and clip behind targets.",
+          "passive": "Buffer Desync: Moving through enemy threat zones has a 50% chance to trigger an ephemeral desync, avoiding attacks of opportunity.",
+          "perk": "+10 ft Base Movement, +2 Initiative",
+          "stat_bias": {
+            "DEX": 2,
+            "WIS": 1
+          }
+        }
+      }
+    },
+    "CLERIC": {
+      "title": "Cleric (Covenant Templar)",
+      "full_title": "Cleric (Covenant Templar / Divine Sanctifier)",
+      "primary_attrs": [
+        "WIS",
+        "CHA"
+      ],
+      "hp_mod": 1.05,
+      "sta_mod": 1.0,
+      "mp_mod": 1.15,
+      "movement_mod": 0,
+      "passive": "Sanctuary Beacon (+1 DT & +2 Saves to Allies Aura)",
+      "passive_detail": "Emits a continuous 20-ft aura granting all allies +1 DT and +2 to Tenacity/Saving throws. Smites and healing grant +10 Devotion.",
+      "active_ability": "Radiant Judgement Smite",
+      "defensive_reaction": "Hand of Salvation",
+      "abilities": [
+        "Radiant Judgement Smite",
+        "Hand of Salvation"
+      ],
+      "ability_details": {
+        "Radiant Judgement Smite": {
+          "type": "Active",
+          "cost": {
+            "ap": 2,
+            "mp": 10
+          },
+          "range": "Melee or Firearm burst",
+          "damage": "1d10 + WIS (Radiant) + 1d6 (Fire)",
+          "effect": "Undead and aberrant glitch constructs suffer double damage."
+        },
+        "Hand of Salvation": {
+          "type": "Defensive Reaction",
+          "cost": {
+            "reaction": 1,
+            "mp": 10
+          },
+          "effect": "Channel radiant grace to ally or self upon taking damage, absorbing up to 16 damage and restoring 10 HP."
+        }
+      },
+      "synergies": [
+        "Warhammers",
+        "Shields",
+        "Sanctuary domes",
+        "Holy anointing salves",
+        "Covenant talismans"
+      ],
+      "thematic_role": "Devout channeler of cosmic patron covenants who anchors sanctuary domes, cleanses biological toxins, and strikes with searing radiant judgment.",
+      "archetypes": {
+        "RUNESMITH_THEURGE": {
+          "name": "Runesmith Theurge",
+          "title": "Cleric // Runesmith Theurge",
+          "description": "The folded Elder Futhark artificer doctrine. Inscribes divine bindrunes into steel, bone, and bedrock.",
+          "passive": "Master Inscriber (+1 Free Rune Slot, +25% Potency): All equipped weapons and armor gain +1 free Rune Slot. Inscribed bindrunes function with +25% potency and zero risk of misfire.",
+          "perk": "Unlocks Elder Futhark Inscription bench; +10 Max STA, +8 Max MP, +1 Rune Slot on all gear",
+          "stat_bias": {
+            "INT": 2,
+            "STR": 1,
+            "WIS": 1
+          }
+        },
+        "RADIANT_LIFE_WARDEN": {
+          "name": "Radiant Life-Warden",
+          "title": "Cleric // Radiant Life-Warden",
+          "description": "Dedicated healer and trauma medic anchoring biological restoration and anti-toxin fields.",
+          "passive": "Vital Conduit: Healing an ally also restores 30% of the healed amount to yourself and cleanses 1 minor status condition.",
+          "perk": "+15 Max HP, +10 Max MP, +20% Outgoing Healing Potency",
+          "stat_bias": {
+            "WIS": 2,
+            "CON": 1
+          }
+        },
+        "JUDICATOR_TEMPLAR": {
+          "name": "Judicator Templar",
+          "title": "Cleric // Judicator Templar",
+          "description": "Militant covenant inquisitor delivering righteous solar smites and punishing heretical constructs.",
+          "passive": "Zealot's Brand: Smites inflict Brand of Judgement; branded targets take +3 Radiant damage from all ally attacks.",
+          "perk": "+2 Melee Attack with Warhammers, +10 Max STA",
+          "stat_bias": {
+            "STR": 1,
+            "WIS": 1,
+            "CHA": 1
+          }
+        }
+      }
+    },
+    "RUNESMITH": {
+      "title": "Runesmith (Elder Futhark Engraver)",
+      "full_title": "Runesmith (Elder Futhark Engraver / Tech-Forgemaster)",
+      "primary_attrs": [
+        "INT",
+        "STR"
+      ],
+      "hp_mod": 1.05,
+      "sta_mod": 1.1,
+      "mp_mod": 1.0,
+      "movement_mod": 0,
+      "passive": "Master Inscriber (+1 Free Rune Slot, +25% Potency)",
+      "passive_detail": "All equipped weapons and armor gain +1 free Rune Slot. Inscribed bindrunes function with +25% potency and zero risk of misfire.",
+      "active_ability": "Thurisaz Kinetic Discharge",
+      "defensive_reaction": "Algiz Aegis Warding",
+      "abilities": [
+        "Thurisaz Kinetic Discharge",
+        "Algiz Aegis Warding"
+      ],
+      "ability_details": {
+        "Thurisaz Kinetic Discharge": {
+          "type": "Active",
+          "cost": {
+            "ap": 2,
+            "sta": 8,
+            "mp": 6
+          },
+          "range": "15 ft cone",
+          "damage": "2d8 Force + 1d6 Voltaic",
+          "effect": "Strikes in a 15-ft cone, detonating an explosive thorn-rune and stripping 3 points of enemy DT."
+        },
+        "Algiz Aegis Warding": {
+          "type": "Defensive Reaction",
+          "cost": {
+            "reaction": 1,
+            "mp": 8
+          },
+          "effect": "Manifest shimmering elk-rune barrier absorbing up to 20 damage; unspent barrier energy converted to +5 bonus damage on next attack."
+        }
+      },
+      "synergies": [
+        "Bec-de-Corbin hammers",
+        "Double-bit woodsman axes",
+        "Lisbeth modular forges",
+        "Dvergr alloy plates"
+      ],
+      "thematic_role": "Arcane artificer who carves sacred Elder Futhark bindrunes into metal, flesh, and bedrock, fusing ancient Norse seidr with modern post-apocalyptic technology.",
+      "archetypes": {
+        "ELDER_FUTHARK_WARSMITH": {
+          "name": "Elder Futhark Warsmith",
+          "title": "Runesmith // Elder Futhark Warsmith",
+          "description": "Frontline combat engineer who engraves heavy war-staves and power armor with direct kinetic impact runes (Thurisaz, Uruz).",
+          "passive": "Kinetic Inscription: Melee attacks charge weapons with explosive rune potential, dealing +1d8 Force damage on impact.",
+          "perk": "+15 Max STA, +1 Armor DT, Inscribe weapons with dual-runes",
+          "stat_bias": {
+            "STR": 2,
+            "INT": 1
+          }
+        },
+        "LEY_CIRCUIT_TECH_FORGER": {
+          "name": "Ley-Circuit Tech-Forger",
+          "title": "Runesmith // Ley-Circuit Tech-Forger",
+          "description": "Cyber-occult technician who splices Old Norse staves into modern diesel engines, convoy rigs, and automated sentry batteries.",
+          "passive": "Overclocked Geometry: Tuned vehicles and machinery operate at +30% speed and efficiency, regenerating 5 Flux per round.",
+          "perk": "+10 Max MP, +10 Max STA, Rapid Field Repairs (50% materials discount)",
+          "stat_bias": {
+            "INT": 2,
+            "WIS": 1
+          }
+        },
+        "GINNUNGAGAP_DECRYPTOR": {
+          "name": "Ginnungagap Decryptor",
+          "title": "Runesmith // Ginnungagap Decryptor",
+          "description": "Esoteric void-scholar who uses ancient null-staves to unravel enemy magic, dismantle spatial anomalies, and collapse glitch storms.",
+          "passive": "Null-Stave Dissolution: Spellcasting within 20 ft of the Decryptor suffers a 40% misfire chance, converting dissipated mana into personal shield barrier.",
+          "perk": "+12 Max MP, Advantage on saves vs Arcane/Psionic attacks",
+          "stat_bias": {
+            "INT": 2,
+            "WIS": 1
+          }
+        }
+      }
+    },
+    "RANGER": {
+      "title": "Ranger (Wildland Marksman)",
+      "full_title": "Ranger (Wildland Marksman / Apex Beast-Stalker)",
+      "primary_attrs": [
+        "DEX",
+        "WIS"
+      ],
+      "hp_mod": 1.0,
+      "sta_mod": 1.2,
+      "mp_mod": 1.0,
+      "movement_mod": 0,
+      "passive": "Apex Predator's Eye (Free Weak-Point Recon, +2 Hit >30ft)",
+      "passive_detail": "Identify enemy vulnerabilities, resistances, and remaining HP as a Free Action. Ranged attacks beyond 30 feet gain +2 to Hit.",
+      "active_ability": "Twin-Fang Pinning Shot",
+      "defensive_reaction": "Tether-Line Disengage",
+      "abilities": [
+        "Twin-Fang Pinning Shot",
+        "Tether-Line Disengage"
+      ],
+      "ability_details": {
+        "Twin-Fang Pinning Shot": {
+          "type": "Active",
+          "cost": {
+            "ap": 2,
+            "sta": 12
+          },
+          "range": "Ranged weapon range",
+          "damage": "1d10 + DEX (Piercing)",
+          "effect": "Pinning shot: DC 14 STR save or immobilized for 1 turn."
+        },
+        "Tether-Line Disengage": {
+          "type": "Defensive Reaction",
+          "cost": {
+            "reaction": 1,
+            "sta": 6
+          },
+          "effect": "Pneumatic grappling wire vaults 30 ft backward or to high ground away from melee attackers without provoking opportunity attacks."
+        }
+      },
+      "synergies": [
+        "High-caliber sniper rifles",
+        "Compound hunting bows",
+        "Ghillie mesh",
+        "Beast-calling whistles (familiar coordination with Ormundr)"
+      ],
+      "thematic_role": "Wilderness survivalist who reads the broken terrain of Earth, taming monstrous familiars and eliminating high-threat targets from extreme range.",
+      "archetypes": {
+        "MARKSMAN_GHOST_SNIPER": {
+          "name": "Marksman Ghost-Sniper",
+          "title": "Ranger // Marksman Ghost-Sniper",
+          "description": "Extreme-range ballistics expert eliminating high-value targets before enemy engagement lines close.",
+          "passive": "Zeroed In: Stationary turns grant +2 Attack and +4 Flat Damage to next ranged projectile attack.",
+          "perk": "+40 ft Effective Range on Firearms and Bows, +2 to Hit >30ft",
+          "stat_bias": {
+            "DEX": 2,
+            "WIS": 1
+          }
+        },
+        "BEAST_BINDER_PACK_MASTER": {
+          "name": "Beast-Binder Pack Master",
+          "title": "Ranger // Beast-Binder Pack Master",
+          "description": "Symbiotic bond with apex familiars (like Ormundr the Winter Wolf), commanding coordinated flanking strikes.",
+          "passive": "Pack Coordination: Attacking a target engaged by your animal companion grants Advantage on attack rolls.",
+          "perk": "+20% Companion Max HP and Damage, Shared Threat Awareness",
+          "stat_bias": {
+            "WIS": 2,
+            "CHA": 1
+          }
+        },
+        "APPALACHIAN_SURVIVALIST": {
+          "name": "Appalachian Survivalist",
+          "title": "Ranger // Appalachian Survivalist",
+          "description": "Rugged mountainous tracker skilled in natural foraging, terrain navigation, and improvised field gear.",
+          "passive": "High-Country Conditioning: Immune to environmental cold/frostbite and receives double rations/foraging yield.",
+          "perk": "+15 Max STA, +1 Natural Armor DT in wildlands",
+          "stat_bias": {
+            "CON": 1,
+            "WIS": 1,
+            "DEX": 1
+          }
+        }
+      }
+    },
+    "PALADIN": {
+      "title": "Paladin (Oath-Bound Crusader)",
+      "full_title": "Paladin (Oath-Bound Crusader / Aegis Sentinel)",
+      "primary_attrs": [
+        "STR",
+        "CHA"
+      ],
+      "hp_mod": 1.25,
+      "sta_mod": 1.1,
+      "mp_mod": 1.0,
+      "movement_mod": 0,
+      "passive": "Aura of the Sovereign Oath (+2 Attack & Fear Immunity Aura)",
+      "passive_detail": "While standing in the frontline vanguard, grants all allies within 30 feet +2 to Attack rolls and absolute immunity to Fear and Panic debuffs.",
+      "active_ability": "Wrath of the Dawnbringer",
+      "defensive_reaction": "Divine Retribution Bulwark",
+      "abilities": [
+        "Wrath of the Dawnbringer",
+        "Divine Retribution Bulwark"
+      ],
+      "ability_details": {
+        "Wrath of the Dawnbringer": {
+          "type": "Active",
+          "cost": {
+            "ap": 2,
+            "sta": 10,
+            "mp": 8
+          },
+          "range": "15 ft arc",
+          "damage": "2d10 + STR (Physical) + 1d8 (Holy Solar)",
+          "effect": "Forces all targets hit to focus hostility on the Paladin (DC 13 CHA Taunt)."
+        },
+        "Divine Retribution Bulwark": {
+          "type": "Defensive Reaction",
+          "cost": {
+            "reaction": 1,
+            "sta": 10
+          },
+          "effect": "Interpose shield/blade against incoming strike; 100% of blocked damage reflected back to attacker as Radiant retaliation damage."
+        }
+      },
+      "synergies": [
+        "Bastard swords",
+        "Heavy warhammers",
+        "Reinforced aegis plate",
+        "Broadcast hype loudspeakers"
+      ],
+      "thematic_role": "Armored paragon sworn to sacred civic and metaphysical oaths, anchoring the defensive perimeter of the Slag-Citadel with divine wrath and unbreakable authority.",
+      "archetypes": {
+        "CITADEL_AEGIS_SENTINEL": {
+          "name": "Citadel Aegis Sentinel",
+          "title": "Paladin // Citadel Aegis Sentinel",
+          "description": "The ultimate defensive vanguard for bastions and settlements, taking damage on behalf of comrades.",
+          "passive": "Martyr's Redoubt: Intercept 50% of incoming damage directed at adjacent allies, converting absorbed damage into Divine Favor.",
+          "perk": "+20 Max HP, +2 Base Armor DT while guarding allies",
+          "stat_bias": {
+            "CON": 2,
+            "STR": 1
+          }
+        },
+        "SOLAR_VENGEANCE_INQUISITOR": {
+          "name": "Solar Vengeance Inquisitor",
+          "title": "Paladin // Solar Vengeance Inquisitor",
+          "description": "Aggressive crusader channeler of solar fire who turns blocked hits into blinding retaliatory blasts.",
+          "passive": "Solar Flare Retaliation: Blocking an attack emits a blinding flash that imposes Disadvantage on enemy attacks for 1 turn.",
+          "perk": "+8 Max MP, +1d6 Holy Solar Damage on critical smites",
+          "stat_bias": {
+            "STR": 1,
+            "CHA": 2
+          }
+        },
+        "DAWNBREAKER_BEACON_PARAGON": {
+          "name": "Dawnbringer Beacon Paragon",
+          "title": "Paladin // Dawnbringer Beacon Paragon",
+          "description": "Inspirational commander whose radiant presence rallies shaken defenders and drives back demonic hordes.",
+          "passive": "Rallying Radiance: When casting an aura or rally shout, all squad members recover 10 STA and gain +2 on Morale saves.",
+          "perk": "+2 Aura Radius (+10 ft), +10 Max STA, +5 Max HP",
+          "stat_bias": {
+            "CHA": 2,
+            "WIS": 1
+          }
+        }
+      }
+    },
+    "PSIONIC": {
+      "title": "Psionic (Thought-Weft Manifester)",
+      "full_title": "Psionic (Thought-Weft Manifester / Mind-Blade Savant)",
+      "primary_attrs": [
+        "INT",
+        "WIS"
+      ],
+      "hp_mod": 1.0,
+      "sta_mod": 1.1,
+      "mp_mod": 1.2,
+      "movement_mod": 0,
+      "passive": "Psionic Focus Surge (Empowers Powers & Strikes)",
+      "passive_detail": "Maintaining Psionic Focus grants +2 to Concentration saves and saves against mental disruption. Expending Focus empowers psionic attacks or reactions with +2d6 Telepathic/Force damage.",
+      "active_ability": "Mind Thrust Concussion",
+      "defensive_reaction": "Inertial Thought Barrier",
+      "abilities": [
+        "Mind Thrust Concussion",
+        "Inertial Thought Barrier"
+      ],
+      "ability_details": {
+        "Mind Thrust Concussion": {
+          "type": "Active",
+          "cost": {
+            "ap": 2,
+            "mp": 10
+          },
+          "range": "30 ft line-of-sight",
+          "damage": "2d8 + INT (Pure Psionic Force)",
+          "effect": "Overloads target neural pathways; DC 14 WIS save or Stunned for 1 turn. Completely bypasses physical armor DT."
+        },
+        "Inertial Thought Barrier": {
+          "type": "Defensive Reaction",
+          "cost": {
+            "reaction": 1,
+            "mp": 8
+          },
+          "effect": "Erects a telekinetic kinetic dampening field absorbing up to 18 incoming damage and repelling melee attackers 10 feet."
+        }
+      },
+      "synergies": [
+        "Crystalline foci",
+        "Mind blades",
+        "Ultrasonic psionic resonators",
+        "Aegis astral plating"
+      ],
+      "thematic_role": "Master of internal cognitive discipline and externalized will, shaping pure mental energy into telekinetic force-lances, razor-sharp mind blades, and kinetic inertia barriers.",
+      "archetypes": {
+        "PSIONIC_SAVANT": {
+          "name": "Psionic (Thought-Weft Savant)",
+          "title": "Psionic // Thought-Weft Savant",
+          "description": "Pure discipline manifester who channels mental power points and telekinetic geometry directly into devastating neural shocks and force manipulation.",
+          "passive": "Overchannel Resonator: Spells and psionic powers gain +25% potency. Maintaining Psionic Focus reduces all manifestation costs by 2 MP.",
+          "perk": "+16 Max MP, +2 Spell/Power DC, Free Telekinetic Grab Free Action",
+          "stat_bias": {
+            "INT": 2,
+            "WIS": 1
+          }
+        },
+        "SOULBLADE": {
+          "name": "Soulblade (Mind-Blade Duelist)",
+          "title": "Psionic // Soulblade Duelist",
+          "description": "Weaponizes personal psychic consciousness into semi-solid blades of coherent light and telepathic force, slicing armor and minds simultaneously.",
+          "passive": "Psychic Strike: Striking with a manifested Mind Blade discharges stored psychic charge for +2d8 Telepathic damage that ignores physical armor DT.",
+          "perk": "+12 Max STA, +10 Max MP, Free Mind Blade Manifestation, +2 Melee Attack",
+          "stat_bias": {
+            "DEX": 2,
+            "WIS": 1
+          }
+        },
+        "PSYCHIC_WARRIOR": {
+          "name": "Psychic Warrior (Astral Juggernaut)",
+          "title": "Psionic // Psychic Warrior",
+          "description": "Fuses heavy frontline melee combat and martial weapon arts with bio-feedback psionic augmentation, astral armor hardening, and kinetic shockwaves.",
+          "passive": "Biofeedback Hardening: When taking physical or ballistic damage, your subconscious mind hardens your flesh, granting +3 Temporary DT and +5 STA.",
+          "perk": "+18 Max HP, +12 Max STA, +1 Base Armor DT, Heavy Armor & Martial Weapon Proficiency",
+          "stat_bias": {
+            "STR": 2,
+            "CON": 1
+          }
+        }
+      }
+    },
+    "PATHLESS": {
+      "title": "Pathless (The Unbound System-Breaker)",
+      "full_title": "Pathless (The Unbound System-Breaker / Null-Doctrine Sovereign)",
+      "primary_attrs": [
+        "ADAPTIVE",
+        "UNBOUND"
+      ],
+      "hp_mod": 1.15,
+      "sta_mod": 1.15,
+      "mp_mod": 1.15,
+      "movement_mod": 0,
+      "passive": "Unbound Sovereignty (Cross-Class Feature Synthesis & Null-DRM)",
+      "passive_detail": "Permanently shatters all Syndicate class locks. At every level, the Pathless chooses 1 Core Technique, 1 Passive Resonance Node, and custom vitals allocation from ANY class matrix in existence without penalty.",
+      "active_ability": "Omni-Discipline Nexus",
+      "defensive_reaction": "Reality Glitch Phase-Shift",
+      "abilities": [
+        "Omni-Discipline Nexus",
+        "Reality Glitch Phase-Shift"
+      ],
+      "ability_details": {
+        "Omni-Discipline Nexus": {
+          "type": "Active / Modular",
+          "cost": {
+            "ap": 2,
+            "sta": 10,
+            "mp": 6
+          },
+          "range": "Adaptive (Melee / 40 ft Ranged / Aetheric)",
+          "damage": "2d10 + Highest Attr Mod (Adaptive Physical/Aetheric/Radiant)",
+          "effect": "Channels multiple class doctrines simultaneously; can infuse kinetic strikes with arcane piercing, radiant smite, or runic detonation."
+        },
+        "Reality Glitch Phase-Shift": {
+          "type": "Defensive Reaction / Modular",
+          "cost": {
+            "reaction": 1,
+            "sta": 6,
+            "mp": 6
+          },
+          "effect": "Exploits kernel null-pointer exceptions to slip between reality frames, granting +4 Temporary DT and micro-blinking 15 ft without provoking opportunity attacks."
+        }
+      },
+      "synergies": [
+        "Any weapon/armor combination",
+        "Cross-class hybrid conduits",
+        "All artifact relics",
+        "Universal panoplies"
+      ],
+      "thematic_role": "An unbound combatant who rejects the Cardinal Syndicate's commercial class licensing DRM, forging a bespoke class path every level by synthesizing the strongest features of warriors, mages, rogues, clerics, runesmiths, rangers, and paladins into an uncounterable hybrid art.",
+      "archetypes": {
+        "NULL_DOCTRINE_ARCHITECT": {
+          "name": "Null-Doctrine Architect",
+          "title": "Pathless // Null-Doctrine Architect",
+          "description": "Deconstructs system code in real-time, synthesizing cross-class techniques into impossible dual-tech combos with zero friction.",
+          "passive": "Synergy Resonance: +15% damage and healing when chaining abilities from two different class origins in the same round.",
+          "perk": "Custom progression slot at every level; gains +1 free cross-class technique slot every 3 levels.",
+          "stat_bias": {
+            "INT": 2,
+            "WIS": 1
+          }
+        },
+        "ANOMALOUS_SOVEREIGN": {
+          "name": "Anomalous Sovereign",
+          "title": "Pathless // Anomalous Sovereign",
+          "description": "Harnesses the 84.6% Apex Anomaly Soul-Core Density to assert unyielding mortal willpower against divine, alien, or syndicate interference.",
+          "passive": "Kernel Override Immunity: +3 to all saving throws vs System Status Overrides, Fear, Stun, and Administrative Disconnects.",
+          "perk": "Equip heavy vanguard armor and high-yield firearms simultaneously with zero movement or dexterity penalty.",
+          "stat_bias": {
+            "STR": 1,
+            "INT": 1,
+            "WIS": 1
+          }
+        },
+        "CHIMERA_WARLORD": {
+          "name": "Chimera Warlord",
+          "title": "Pathless // Chimera Warlord",
+          "description": "Bridges frontline kinetic vanguard brutality with occult runic weaving, ballistic fire, and draconic pack coordination.",
+          "passive": "Apex Chimera: +2 DT to self and bonded familiar, +10% max STA/MP pool.",
+          "perk": "All active abilities can be co-channeled through familiar (Ormundr) as a dual-tech reaction or breath-attack infusion.",
+          "stat_bias": {
+            "STR": 1,
+            "CON": 1,
+            "INT": 1
+          }
+        }
+      }
+    }
+  },
+  "progression_table": [
+    {
+      "level": 0,
+      "title": "Unregistered Survivor (Post-Rollback)",
+      "xp_required": 0,
+      "xp_next": 500,
+      "base_hp_gain": 0,
+      "base_sta_gain": 0,
+      "base_mp_gain": 0,
+      "attr_points": 0,
+      "skill_tokens": 0,
+      "milestone_features": [
+        "Unregistered baseline status",
+        "Past Life selection (Grants attribute, resource, and thematic passive boons)",
+        "CADRM Lockdown warning active"
+      ]
+    },
+    {
+      "level": 1,
+      "title": "Class Awakening // Kernel Lock-in",
+      "xp_required": 0,
+      "xp_next": 500,
+      "base_hp_gain": 25,
+      "base_sta_gain": 20,
+      "base_mp_gain": 20,
+      "attr_points": 2,
+      "skill_tokens": 1,
+      "milestone_features": [
+        "Primary Class Core Passive unlock",
+        "Signature Active Ability unlock",
+        "Signature Defensive Reaction unlock",
+        "Weapon & Armor Syndicate Synergy proficiencies",
+        "Pathless Unlock: If selected, eliminates all archetype DRM and allows cross-tree selection"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "Combat Specialist // Branch Selection",
+      "xp_required": 500,
+      "xp_next": 1100,
+      "base_hp_gain": 8,
+      "base_sta_gain": 10,
+      "base_mp_gain": 6,
+      "attr_points": 2,
+      "skill_tokens": 1,
+      "milestone_features": [
+        "Secondary Active Technique branch choice",
+        "Stave-Trace / Skill rank evolution ready",
+        "+1 Action Economy flexibility"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "Archetype Branch Awakening",
+      "xp_required": 1100,
+      "xp_next": 1900,
+      "base_hp_gain": 8,
+      "base_sta_gain": 10,
+      "base_mp_gain": 6,
+      "attr_points": 2,
+      "skill_tokens": 1,
+      "milestone_features": [
+        "Archetype Selection (Choose 1 of 3 specialized doctrines per class)",
+        "Archetype Specialized Passive permanently active",
+        "Archetype Unique Perk granted",
+        "Pathless: Synthesize any archetype perk or craft custom dual-doctrine node"
+      ]
+    },
+    {
+      "level": 4,
+      "title": "Hardened Veteran // Co-Action Mastery",
+      "xp_required": 1900,
+      "xp_next": 3100,
+      "base_hp_gain": 8,
+      "base_sta_gain": 10,
+      "base_mp_gain": 6,
+      "attr_points": 2,
+      "skill_tokens": 1,
+      "milestone_features": [
+        "Familiar / Convoy Co-Action coordination (Dual-tech execution with companions)",
+        "+1 Base Damage Threshold (DT)",
+        "Pre-Tier I Capstone preparation"
+      ]
+    },
+    {
+      "level": 5,
+      "title": "Tier I Capstone // Apex Evolution",
+      "xp_required": 3100,
+      "xp_next": 4100,
+      "base_hp_gain": 8,
+      "base_sta_gain": 10,
+      "base_mp_gain": 6,
+      "attr_points": 2,
+      "skill_tokens": 2,
+      "milestone_features": [
+        "Tier I Capstone Mastery unlock",
+        "Cumulative Level 1-5 Totals: +32 HP, +40 STA, +24 MP, +8 Attribute Points, +4 Skill Tokens",
+        "Primary Attribute Soft-Cap elevated from 20 -> 24",
+        "Master Class Technique unlock (e.g. Sovereign Apex Strike, Ley-Storm Overdrive)",
+        "Sponsor Superchat Multiplier +5.0x"
+      ]
+    },
+    {
+      "level": 6,
+      "title": "Planar Operative // Void Inscription",
+      "xp_required": 4100,
+      "xp_next": 5600,
+      "base_hp_gain": 10,
+      "base_sta_gain": 12,
+      "base_mp_gain": 8,
+      "attr_points": 2,
+      "skill_tokens": 1,
+      "milestone_features": [
+        "Planar Energy Inscription (Infuse attacks with Draconic, Celestial, or Glitch code)",
+        "Action Point expansion option: 3 AP base on opening turn",
+        "Advanced Bindrune slot unlock"
+      ]
+    },
+    {
+      "level": 7,
+      "title": "Sovereign Vanguard // Citadel Anchor",
+      "xp_required": 5600,
+      "xp_next": 7400,
+      "base_hp_gain": 10,
+      "base_sta_gain": 12,
+      "base_mp_gain": 8,
+      "attr_points": 2,
+      "skill_tokens": 1,
+      "milestone_features": [
+        "Citadel Commander Aura (Allies within 30 ft share 50% of your defensive reactions)",
+        "+2 Permanent Armor Damage Threshold (DT)",
+        "Artillery / Convoy weapon coordination protocol"
+      ]
+    },
+    {
+      "level": 8,
+      "title": "Sub-Sector Champion // Anomaly Splicer",
+      "xp_required": 7400,
+      "xp_next": 9700,
+      "base_hp_gain": 12,
+      "base_sta_gain": 14,
+      "base_mp_gain": 10,
+      "attr_points": 2,
+      "skill_tokens": 1,
+      "milestone_features": [
+        "Secondary Archetype Hybridization (Access 2nd archetype perk)",
+        "Pathless: Completely eliminates all combo cooldown penalties",
+        "+1 Free Reaction per combat round"
+      ]
+    },
+    {
+      "level": 9,
+      "title": "Demigod Contender // Ley-Node Sovereign",
+      "xp_required": 9700,
+      "xp_next": 12500,
+      "base_hp_gain": 12,
+      "base_sta_gain": 14,
+      "base_mp_gain": 10,
+      "attr_points": 2,
+      "skill_tokens": 1,
+      "milestone_features": [
+        "Reality Glitch Immunity (Immune to spatial dislocation, banishment, and forced state rollbacks)",
+        "Planar Ley-Tap: Restore 15 MP or 20 STA as a Free Action once per combat encounter"
+      ]
+    },
+    {
+      "level": 10,
+      "title": "Tier II Planar Transcendence // Demigod Sovereign",
+      "xp_required": 12500,
+      "xp_next": 16000,
+      "base_hp_gain": 20,
+      "base_sta_gain": 25,
+      "base_mp_gain": 20,
+      "attr_points": 4,
+      "skill_tokens": 3,
+      "milestone_features": [
+        "Tier II Transcendence status achieved",
+        "Kernel Command Line Privilege: Access to /override, /compile, /nullify reality commands",
+        "Sub-Sector Hegemony Claim: Establish independent Planar Free Zone immune to Syndicate tithes",
+        "Permanent +5 to all Saving Throws"
+      ]
+    }
+  ],
+  "past_lives": {
+    "TRAUMA_PARAMEDIC": {
+      "name": "Trauma Paramedic / EMT",
+      "title": "Trauma Paramedic (Pre-Collapse Earth)",
+      "lore": "Trained in the high-stress urban trauma bays and ambulance sirens of pre-collapse Earth. You know how the human machine breaks and how to hold it together when seconds count.",
+      "stat_bonuses": {
+        "WIS": 2,
+        "CON": 1
+      },
+      "resource_bonuses": {
+        "hp": 8,
+        "sta": 10,
+        "mp": 5
+      },
+      "passive": "Tourniquet Protocol: Healing and medical stabilization actions consume 50% fewer supplies and restore +5 extra HP.",
+      "system_boon": "Triage Instinct: Automatically detect ally HP thresholds and bleeding states as an innate HUD overlay.",
+      "starting_item": "Pre-Collapse Emergency Hemostatic Pack (3 charges, stops mortal bleed)"
+    },
+    "MILITARY_COMBAT_VET": {
+      "name": "Military Combat Veteran",
+      "title": "Military Combat Veteran (Pre-Collapse Earth)",
+      "lore": "Served in forward tactical units before reality collapsed. Muscle memory for fire-and-movement drills, room-clearing, and situational alertness never left your bones.",
+      "stat_bonuses": {
+        "STR": 1,
+        "DEX": 1,
+        "CON": 1
+      },
+      "resource_bonuses": {
+        "hp": 10,
+        "sta": 15,
+        "mp": 0
+      },
+      "passive": "Battlefield Drill Reflex: You cannot be surprised on the first turn of combat and gain +2 to Initiative rolls.",
+      "system_boon": "Suppressing Fire Rhythm: Firearm bursts inflict -1 to target hit rolls for 1 round.",
+      "starting_item": "Surplus Kevlar Tactical Rigging (+1 Armor DT, 2 quick-draw pouches)"
+    },
+    "HEAVY_INDUSTRIAL_MACHINIST": {
+      "name": "Heavy Industrial Machinist",
+      "title": "Heavy Industrial Machinist (Pre-Collapse Earth)",
+      "lore": "Decades running CNC mills, hydraulic presses, and heavy fabrication shops. You understand stress fractures, torque limits, and the raw durability of tempered alloys.",
+      "stat_bonuses": {
+        "STR": 2,
+        "INT": 1
+      },
+      "resource_bonuses": {
+        "hp": 6,
+        "sta": 12,
+        "mp": 4
+      },
+      "passive": "Structural Assessment: Melee bludgeoning attacks against constructs, exoskeletons, and barricades ignore 2 points of DT.",
+      "system_boon": "Field Maintenance: Equipped weapons and armor degrade 35% slower and repair costs at forges are discounted 25%.",
+      "starting_item": "Machinist's Monofilament Calipers & Tungsten Punch (Tool / +2 Crafting)"
+    },
+    "WILDERNESS_SURVIVALIST": {
+      "name": "Wilderness Survivalist / Forest Ranger",
+      "title": "Wilderness Survivalist (Pre-Collapse Earth)",
+      "lore": "Lived off the grid in the deep Appalachian ridges and national parks. You can read broken twigs, water run-offs, and animal habits with zero technology required.",
+      "stat_bonuses": {
+        "WIS": 2,
+        "DEX": 1
+      },
+      "resource_bonuses": {
+        "hp": 8,
+        "sta": 14,
+        "mp": 2
+      },
+      "passive": "Wildland Wayfinder: Double foraging yields and complete immunity to natural environmental hypothermia or poison ivy flora.",
+      "system_boon": "Stalker's Step: Moving through brush, rubble, or unpaved terrain produces zero acoustic audio signature.",
+      "starting_item": "Weathered Carbon-Steel Bushcraft Machete (1d6+STR, +2 Survival)"
+    },
+    "QUANTUM_PHYSICIST": {
+      "name": "Quantum Physicist / Logic Researcher",
+      "title": "Quantum Physicist (Pre-Collapse Earth)",
+      "lore": "Researched high-energy particle collisions and quantum computing nodes. While others see pure magic, you recognize the Cardinal System's subatomic mathematical syntax.",
+      "stat_bonuses": {
+        "INT": 2,
+        "WIS": 1
+      },
+      "resource_bonuses": {
+        "hp": 4,
+        "sta": 4,
+        "mp": 16
+      },
+      "passive": "Algorithmic Intuition: Gain +10% Spell Critical Hit chance and +2 to saving throws against mental/psychic intrusion.",
+      "system_boon": "Dimensional Decoupling: Once per long rest, negate a single magic or energy attack completely through coordinate phase cancellation.",
+      "starting_item": "Pre-Collapse Micro-Spectrometer (Scans enemy elemental affinities)"
+    },
+    "WALL_STREET_BROKER": {
+      "name": "Corporate Negotiator / Wall Street Broker",
+      "title": "Corporate Negotiator (Pre-Collapse Earth)",
+      "lore": "Thrived in high-stakes financial arbitrage and corporate takeovers. You know that survival in any reality comes down to trade margins, logistics supply, and knowing everyone's price.",
+      "stat_bonuses": {
+        "CHA": 2,
+        "WIS": 1
+      },
+      "resource_bonuses": {
+        "hp": 4,
+        "sta": 8,
+        "mp": 10
+      },
+      "passive": "Extortion Bypass: Automated System vending hubs and NPC merchants offer a permanent 20% discount on purchases.",
+      "system_boon": "Silver Tongue: Once per social encounter, turn an initial hostile negotiation state into a cautious ceasefire.",
+      "starting_item": "Pre-Collapse Titanium Ledger & Silver Cufflinks (Worth 150 Credits to collectors)"
+    },
+    "UNDERGROUND_GEARHEAD": {
+      "name": "Underground Gearhead / Street Tuner",
+      "title": "Underground Gearhead (Pre-Collapse Earth)",
+      "lore": "Built turbocharged engines, illegal street rigs, and hot-wired electrical harnesses in abandoned warehouses. You know how to push any motor or circuit past its redline.",
+      "stat_bonuses": {
+        "DEX": 2,
+        "INT": 1
+      },
+      "resource_bonuses": {
+        "hp": 6,
+        "sta": 16,
+        "mp": 2
+      },
+      "passive": "Overclock Reflex: Sprinting and vehicle operations gain +25% top speed; dodging hazards grants a burst of 5 temporary stamina.",
+      "system_boon": "Hotwire Expertise: Instantly jumpstart or repair abandoned civilian vehicles and battery power banks.",
+      "starting_item": "Custom Insulated Wire-Stripper & Nitro Injector Nozzle"
+    },
+    "UNION_CIVIC_ORGANIZER": {
+      "name": "Civic Organizer / Labor Union Leader",
+      "title": "Union Civic Organizer (Pre-Collapse Earth)",
+      "lore": "Organized community strikes, neighborhood defense, and mutual aid cooperatives during economic recessions. You know that solo heroes die, but solidarity holds the line.",
+      "stat_bonuses": {
+        "CHA": 1,
+        "CON": 1,
+        "WIS": 1
+      },
+      "resource_bonuses": {
+        "hp": 12,
+        "sta": 10,
+        "mp": 6
+      },
+      "passive": "Solidarity Aura: Standing within 15 feet of 2 or more squad members grants everyone in the radius +1 DT and +1 on all attack rolls.",
+      "system_boon": "Rally the Commons: Fort and fortification construction / repair activities by allies gain +25% structural output.",
+      "starting_item": "Reinforced Megaphone & Pre-Collapse First Aid Kit"
+    }
+  }
+}

@@ -1,0 +1,104 @@
+{
+    "id": "companion_zeddicus_volt_spark",
+    "name": "Zeddicus",
+    "full_name": "Zeddicus Volt-Spark",
+    "race": "Aether-Born Gnome / Conduit Mage (Arc-Caster)",
+    "class": "Mage / Conduit Arc-Caster",
+    "title": "High-Voltage Conduit Mage",
+    "role": "Chain Lightning Arc-Forking, Dielectric Armor Breakdown & Superconductor Buffs",
+    "level": 3,
+    "hp": 29,
+    "max_hp": 29,
+    "ac": 14,
+    "weight_lbs": 115.0,
+    "stealth_penalty": 0,
+    "xp": 425,
+    "next_level_xp": 900,
+    "stance": "chain_lightning_fork",
+    "morale": "Confident",
+    "affinity": 20,
+    "affinity_tier": "Acquaintance",
+    "recruited": true,
+    "active": false,
+    "avatar": "presets/Zeddicus Volt-Spark.png",
+    "recruitment_location": "Hopatcong Hydro-Relay / Washington Leyline Substation",
+    "stats": {
+        "STR": 9,
+        "DEX": 15,
+        "CON": 14,
+        "INT": 20,
+        "WIS": 15,
+        "CHA": 14
+    },
+    "bio": "An eccentric retired high-school physics teacher from Hackettstown who was demonstrating a homemade Van de Graaff generator when the Integration struck. Reconstructed into a four-foot-tall Aether-Born Conduit Gnome with white-blue plasma hair, he calculates exact amperage to arc chain lightning across entire rooms of enemies.",
+    "loadout": {
+        "main_hand": "Van de Graaff Tesla Staff (2d8+4 Lightning, 35% Fork)",
+        "off_hand": "Copper Induction Coil Orb (Flux Regenerator)",
+        "armor": "Dielectric Faraday Coat (Enchanted Cloth, DR 1, Lightning Immunity)",
+        "chest": "Dielectric Faraday Coat (Enchanted Cloth, DR 1, Lightning Immunity)"
+    },
+    "equipped": {
+        "main_hand": "Van de Graaff Tesla Staff (2d8+4 Lightning, 35% Fork)",
+        "off_hand": "Copper Induction Coil Orb (Flux Regenerator)",
+        "armor": "Dielectric Faraday Coat (Enchanted Cloth, DR 1, Lightning Immunity)",
+        "chest": "Dielectric Faraday Coat (Enchanted Cloth, DR 1, Lightning Immunity)"
+    },
+    "skills": {
+        "Ohm's Law Arc-Casting": {
+            "mastery": 220,
+            "tier": "Journeyman",
+            "description": "Calculating optimal dielectric paths to fork lightning across armored targets.",
+            "milestones_unlocked": [
+                "Triple-Arc Forking"
+            ]
+        },
+        "Superconductor Weapon Induction": {
+            "mastery": 185,
+            "tier": "Journeyman",
+            "description": "Magnetizing allied heavy weapons with high-amperage plasma.",
+            "milestones_unlocked": [
+                "Mjölnir Induction"
+            ]
+        },
+        "Faraday Field Physics": {
+            "mastery": 165,
+            "tier": "Journeyman",
+            "description": "Grounding enemy electrical attacks and harvesting stray voltage.",
+            "milestones_unlocked": [
+                "Voltage Siphon"
+            ]
+        }
+    },
+    "abilities": [
+        "Chain Lightning Arc (3d8 Lightning DMG jumping to 3 targets)",
+        "Dielectric Armor Breakdown (Ignores & shorts out metal/golem armor)",
+        "Superconductor Induction (+1d10 Lightning DMG & Stun on Banki's hammer)",
+        "Faraday Grounding Cage (Absorbs incoming lightning/energy attacks)"
+    ],
+    "stances": {
+        "chain_lightning_fork": {
+            "name": "Ohm's Law Chain-Arc",
+            "label": "⚡ Ohm's Law Chain-Arc",
+            "tag": "[ZEDDICUS ARC]",
+            "tactical_effect": "Discharges 2d8+4 Chain Lightning that forks across up to 3 enemies; +2 ATK vs armored foes.",
+            "desc": "Multi-target electrical arc-casting."
+        },
+        "superconductor_imbue": {
+            "name": "Superconductor Weapon Induction",
+            "label": "🔨 Superconductor Weapon Induction",
+            "tag": "[ZEDDICUS INDUCTION]",
+            "tactical_effect": "Charges Banki's axe/hammer with 50,000 volts; Banki deals +1d12 Lightning DMG and shocks adjacent foes.",
+            "desc": "High-voltage melee weapon amplification."
+        },
+        "dielectric_breakdown": {
+            "name": "Dielectric Construct Short-Circuit",
+            "label": "🌩️ Dielectric Construct Short-Circuit",
+            "tag": "[ZEDDICUS BREAKDOWN]",
+            "tactical_effect": "Treats enemy armor as an ohmic resistor; deals 3d8 Lightning DMG bypassing DR and inflicts Ionized (-2 AC).",
+            "desc": "Single-target armor-piercing voltage spike."
+        }
+    },
+    "dual_tech_id": "mjolnir_superconductor_discharge",
+    "dual_tech_name": "Zeddicus's Resonance Strike",
+    "behavior_prompt": "You are Zeddicus Volt-Spark, an eccentric electrical plasma-evoker. You speak fast with manic excitement, peppering your dialogue with electrical terminology ('Ohmic resistance', 'Amperage spike', 'Arc discharge'). You fry clusters of enemies with chain lightning, zap armored constructs with targeted dielectric breakdown, and charge Banki's weapons with crackling lightning buffs."
+}

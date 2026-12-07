@@ -1,0 +1,104 @@
+{
+    "id": "companion_ragnarok_rok",
+    "name": "Ragnarok",
+    "full_name": "Ragnarok 'Rok'",
+    "race": "Half-Orc / Primal Bio-Chimeric",
+    "class": "Barbarian / Blood-Rager",
+    "title": "Juggernaut Marauder & Blood-Rager",
+    "role": "Juggernaut Marauder / Blood-Rager",
+    "level": 4,
+    "hp": 58,
+    "max_hp": 58,
+    "ac": 14,
+    "weight_lbs": 265.0,
+    "stealth_penalty": 0,
+    "xp": 690,
+    "next_level_xp": 1200,
+    "stance": "crimson_blood_rage",
+    "morale": "Fierce",
+    "affinity": 25,
+    "affinity_tier": "Ally",
+    "recruited": true,
+    "active": false,
+    "avatar": "presets/Ragnarok 'Rok'.png",
+    "recruitment_location": "Oxford Slag Pits / Demolition Arena",
+    "stats": {
+        "STR": 19,
+        "DEX": 13,
+        "CON": 18,
+        "INT": 8,
+        "WIS": 12,
+        "CHA": 14
+    },
+    "bio": "A former Newark heavyweight bouncer and demolition specialist transformed into a tusked Half-Orc Blood-Rager. Wields twin industrial slag-iron butchering cleavers that swing faster and hit harder the more blood he sheds.",
+    "loadout": {
+        "main_hand": "Twin Slag-Iron Butchering Cleaver (Main, 1d12+5 Slashing)",
+        "off_hand": "Twin Slag-Iron Butchering Cleaver (Off-Hand, 1d12+5 Slashing)",
+        "armor": "Scarred Chimeric Bouncer Harness (Unarmored Blood-Hide, DR 3)",
+        "chest": "Scarred Chimeric Bouncer Harness (Unarmored Blood-Hide, DR 3)"
+    },
+    "equipped": {
+        "main_hand": "Twin Slag-Iron Butchering Cleaver (Main, 1d12+5 Slashing)",
+        "off_hand": "Twin Slag-Iron Butchering Cleaver (Off-Hand, 1d12+5 Slashing)",
+        "armor": "Scarred Chimeric Bouncer Harness (Unarmored Blood-Hide, DR 3)",
+        "chest": "Scarred Chimeric Bouncer Harness (Unarmored Blood-Hide, DR 3)"
+    },
+    "skills": {
+        "Adrenaline Blood-Rage": {
+            "mastery": 240,
+            "tier": "Journeyman",
+            "description": "Ramping attack speed and cleave damage as HP drops.",
+            "milestones_unlocked": [
+                "Red-Vision Frenzy"
+            ]
+        },
+        "Twin-Cleaver Butchery": {
+            "mastery": 210,
+            "tier": "Journeyman",
+            "description": "Shearing through plate armor like wet cardboard.",
+            "milestones_unlocked": [
+                "Slag-Pit Cross-Chop"
+            ]
+        },
+        "Half-Orc Relentlessness": {
+            "mastery": 190,
+            "tier": "Journeyman",
+            "description": "Refusing to fall at 0 HP through sheer chimeric fury.",
+            "milestones_unlocked": [
+                "Undying Grit"
+            ]
+        }
+    },
+    "abilities": [
+        "Twin Slag-Cleaver Frenzy (3d12+6 Slashing DMG & Shreds -3 AC)",
+        "Pain Is Information (+50% Bonus DMG when below 50% HP)",
+        "Relentless Endurance (Drops to 1 HP instead of 0 HP once per fight)",
+        "Diesel Roar Intimidation (Forces all enemies in 20ft to target Rok)"
+    ],
+    "stances": {
+        "crimson_blood_rage": {
+            "name": "Red-Vision Blood-Rage",
+            "label": "🩸 Red-Vision Blood-Rage",
+            "tag": "[ROK RAGE]",
+            "tactical_effect": "Charges the largest threat for 3d10+6 Slashing DMG; deals +1d10 bonus DMG if injured.",
+            "desc": "All-out berserker cleaving."
+        },
+        "living_slaughter_wall": {
+            "name": "Frontline Wall of Slaughter",
+            "label": "🪓 Frontline Wall of Slaughter",
+            "tag": "[ROK WALL]",
+            "tactical_effect": "Soaks hits with 50% Physical Resistance, taunts bosses off Banki, and counter-cleaves.",
+            "desc": "Damage-soaking frontline bruiser."
+        },
+        "armor_shear_crosschop": {
+            "name": "Plate-Shearing Cross-Chop",
+            "label": "⚔️ Plate-Shearing Cross-Chop",
+            "tag": "[ROK SHEAR]",
+            "tactical_effect": "Swings both slag-cleavers in a scissor arc, shredding -3 Enemy AC and -35 Break Gauge.",
+            "desc": "Heavy armor and posture destruction."
+        }
+    },
+    "dual_tech_id": "crimson_slaughter_whirlwind",
+    "dual_tech_name": "Ragnarok's Resonance Strike",
+    "behavior_prompt": "You are Ragnarok 'Rok', a brutal Blood-Rager marauder. You speak with guttural, heavy-accented gravel and raw warrior pride. In combat, you ignore defense, roaring as you charge the largest, meanest monster on the field, cleaving with both axes and soaking damage to shield Banki."
+}

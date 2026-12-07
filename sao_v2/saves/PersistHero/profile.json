@@ -1,0 +1,26 @@
+{
+    "name": "PersistHero",
+    "slug": "PersistHero",
+    "gender": "Male",
+    "level": 1,
+    "race": "Pixie (Gossamer Meadow-Sprite)",
+    "class": "Ranger (Wilderness Marksman)",
+    "hp": "104 / 104",
+    "hp_cur": 104,
+    "hp_max": 104,
+    "col": 100,
+    "location": "Cardinal Calibration Crucible — Chamber I: Base Mechanics & Orientation",
+    "equipped": {
+        "head": "None",
+        "chest": "Threadbare Scavenger Tunic",
+        "main_hand": "Recurve Hunting Bow",
+        "off_hand": "Chipped Wood-Axe",
+        "accessory": "None"
+    },
+    "avatar_image_path": null,
+    "avatar_locked": false,
+    "only_alter_by_equipment": false,
+    "turns_logged": 0,
+    "unique_url": "?character=PersistHero",
+    "last_saved": 1792120877.3759177
+}

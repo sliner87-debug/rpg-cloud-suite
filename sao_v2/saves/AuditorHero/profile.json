@@ -1,0 +1,26 @@
+{
+    "name": "AuditorHero",
+    "slug": "AuditorHero",
+    "gender": "Male",
+    "level": 1,
+    "race": "Sylvan Dryad (Oak-Heart Guardian)",
+    "class": "Druid (Primal Shifter)",
+    "hp": "108 / 108",
+    "hp_cur": 108,
+    "hp_max": 108,
+    "col": 100,
+    "location": "Sector 1 Safe-Zone: Washington Borough, NJ",
+    "equipped": {
+        "head": "None",
+        "chest": "Threadbare Scavenger Tunic",
+        "main_hand": "Kinetic Shock-Staff",
+        "off_hand": "None",
+        "accessory": "None"
+    },
+    "avatar_image_path": null,
+    "avatar_locked": false,
+    "only_alter_by_equipment": false,
+    "turns_logged": 0,
+    "unique_url": "?character=AuditorHero",
+    "last_saved": 1792127108.669479
+}

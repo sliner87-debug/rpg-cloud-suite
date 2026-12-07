@@ -1,0 +1,104 @@
+{
+    "id": "companion_kibs_nine_fingers",
+    "name": "Kibs",
+    "full_name": "Kibs Nine-Fingers",
+    "race": "Goblinoid-Mutant Human (Shadow-Rig Saboteur & Scavenger Broker)",
+    "class": "Scrapper Rogue / Infiltrator",
+    "title": "Shadow-Rig Saboteur & Scrap Broker",
+    "role": "Shadow-Meld, Critical Backstabs, Poison Coatings & Trap Disarming",
+    "level": 3,
+    "hp": 30,
+    "max_hp": 30,
+    "ac": 14,
+    "weight_lbs": 118.0,
+    "stealth_penalty": 0,
+    "xp": 350,
+    "next_level_xp": 900,
+    "stance": "shadow_meld",
+    "morale": "Steady",
+    "affinity": 15,
+    "affinity_tier": "Acquaintance",
+    "recruited": true,
+    "active": false,
+    "avatar": "presets/Kibs Nine-Fingers.png",
+    "recruitment_location": "The Meiji Scavenger Dump (Washington Borough Safe-Zone)",
+    "stats": {
+        "STR": 11,
+        "DEX": 20,
+        "CON": 13,
+        "INT": 15,
+        "WIS": 14,
+        "CHA": 13
+    },
+    "bio": "A crafty scavenger broker and wire-trap saboteur operating out of the Meiji Dump. Lost his left ring finger to a glitched Grade-4 chest mimic in the Meiji ruins, but gained uncanny instincts for stealth, monofilament wire-snaring, poison synthesis, and runic lock manipulation.",
+    "loadout": {
+        "main_hand": "Serrated Scrap Dagger (1d6+3 Piercing + Bleed)",
+        "off_hand": "Spring-Loaded Wrist Shank (1d4+3 Piercing)",
+        "armor": "Cloak of Scavenged Shrouds (Light Leathers, +3 Stealth)",
+        "chest": "Cloak of Scavenged Shrouds (Light Leathers, +3 Stealth)"
+    },
+    "equipped": {
+        "main_hand": "Serrated Scrap Dagger (1d6+3 Piercing + Bleed)",
+        "off_hand": "Spring-Loaded Wrist Shank (1d4+3 Piercing)",
+        "armor": "Cloak of Scavenged Shrouds (Light Leathers, +3 Stealth)",
+        "chest": "Cloak of Scavenged Shrouds (Light Leathers, +3 Stealth)"
+    },
+    "skills": {
+        "Scrapper Infiltration": {
+            "mastery": 185,
+            "tier": "Journeyman",
+            "description": "Unseen movement and exploitation of sightlines.",
+            "milestones_unlocked": [
+                "Silent Step"
+            ]
+        },
+        "Neurotoxin Synthesis": {
+            "mastery": 140,
+            "tier": "Journeyman",
+            "description": "Distilling monster venom into weapon coatings.",
+            "milestones_unlocked": [
+                "Paralytic Blend"
+            ]
+        },
+        "Lockpick & Bypass": {
+            "mastery": 205,
+            "tier": "Journeyman",
+            "description": "Circumventing tumblers and runic electronic latches.",
+            "milestones_unlocked": [
+                "Skeleton Keying"
+            ]
+        }
+    },
+    "abilities": [
+        "Shadow Strike (+3d6 Critical Bleed)",
+        "Corrosive Neurotoxin Coating (-2 Enemy Saves)",
+        "Scavenger's Eye (+30% bonus Col find)",
+        "Monofilament Garrote Snare (Tethers & Bleeds target)"
+    ],
+    "stances": {
+        "shadow_meld": {
+            "name": "Shadow Meld",
+            "label": "👤 Shadow Meld",
+            "tag": "[KIBS SNEAK]",
+            "tactical_effect": "Melds into shadows; unleashes guaranteed sneak attack for 3d6+6 Piercing DMG + Bleed.",
+            "desc": "High critical stealth DPS."
+        },
+        "venom_coating": {
+            "name": "Venom Coating",
+            "label": "🧪 Venom Coating",
+            "tag": "[KIBS VENOM]",
+            "tactical_effect": "Coats party weapons in neurotoxin; attacks deal +1d6 Acid damage and inflict -2 to enemy saving throws.",
+            "desc": "Poison debuff support."
+        },
+        "lockpick_salvage": {
+            "name": "Lockpick & Salvage",
+            "label": "🗝️ Lockpick & Salvage",
+            "tag": "[KIBS SALVAGE]",
+            "tactical_effect": "Grants +4 bonus on all trap disarm and chest checks; increases party Col yield by +20%.",
+            "desc": "Exploration and looting utility."
+        }
+    },
+    "dual_tech_id": "phantom_wire_garrote",
+    "dual_tech_name": "Kibs's Resonance Strike",
+    "behavior_prompt": "You are Kibs Nine-Fingers, a fast-talking, razor-sharp scavenger rogue. Point out hidden traps, vent shafts, and valuable monster organs to harvest. Banter with Ren about tech salvage and set up vicious tripwire ambushes for Banki to capitalize on."
+}

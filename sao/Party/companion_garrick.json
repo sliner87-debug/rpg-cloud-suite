@@ -1,0 +1,104 @@
+{
+    "id": "companion_garrick_stone_grip",
+    "name": "Garrick",
+    "full_name": "Garrick Stone-Grip",
+    "race": "Earth Genasi / Stone-Skin Goliath",
+    "class": "Monk / Seismic Brawler",
+    "title": "Seismic Brawler & Ki-Siphon Pugilist",
+    "role": "Seismic Brawler / Ki-Siphon Pugilist",
+    "level": 4,
+    "hp": 54,
+    "max_hp": 54,
+    "ac": 14,
+    "weight_lbs": 285.0,
+    "stealth_penalty": 0,
+    "xp": 650,
+    "next_level_xp": 1200,
+    "stance": "tectonic_knuckle_brawl",
+    "morale": "Confident",
+    "affinity": 25,
+    "affinity_tier": "Ally",
+    "recruited": true,
+    "active": false,
+    "avatar": "presets/Garrick Stone-Grip.png",
+    "recruitment_location": "Pequest River Limestone Quarries / Open-Air Fighting Ring",
+    "stats": {
+        "STR": 18,
+        "DEX": 14,
+        "CON": 18,
+        "INT": 10,
+        "WIS": 15,
+        "CHA": 13
+    },
+    "bio": "A fifteen-year North Jersey structural ironworker whose dermis calcified into living crystalline granite during the Crucible. Founder of the Pequest Quarry fighting ring, he delivers two tons of compressed tectonic mass through bare granite knuckles.",
+    "loadout": {
+        "main_hand": "Iron-Wrapped Granite Cestus (2d10+4 Bludgeoning/Seismic)",
+        "off_hand": "Calcified Forearm Guard (+2 AC, Ki-Missile Deflect)",
+        "armor": "Living Crystalline Bedrock Dermis (Natural Heavy Armor, DR 3)",
+        "chest": "Living Crystalline Bedrock Dermis (Natural Heavy Armor, DR 3)"
+    },
+    "equipped": {
+        "main_hand": "Iron-Wrapped Granite Cestus (2d10+4 Bludgeoning/Seismic)",
+        "off_hand": "Calcified Forearm Guard (+2 AC, Ki-Missile Deflect)",
+        "armor": "Living Crystalline Bedrock Dermis (Natural Heavy Armor, DR 3)",
+        "chest": "Living Crystalline Bedrock Dermis (Natural Heavy Armor, DR 3)"
+    },
+    "skills": {
+        "Tectonic Pugilism": {
+            "mastery": 230,
+            "tier": "Journeyman",
+            "description": "Delivering two-ton kinetic shockwaves through bare granite fists.",
+            "milestones_unlocked": [
+                "Appalachian Haymaker"
+            ]
+        },
+        "Bedrock Stance Grounding": {
+            "mastery": 200,
+            "tier": "Journeyman",
+            "description": "Drawing earth-ki through bare soles to resist knockback.",
+            "milestones_unlocked": [
+                "Unmovable Pillar"
+            ]
+        },
+        "Ki-Missile Deflection": {
+            "mastery": 175,
+            "tier": "Journeyman",
+            "description": "Backhanding incoming projectiles out of the air.",
+            "milestones_unlocked": [
+                "Forearm Ricochet"
+            ]
+        }
+    },
+    "abilities": [
+        "Appalachian Seismic Haymaker (2d10+5 Bludgeoning & -30 Break Gauge)",
+        "Earth-Shaker Palm Slam (15ft AOE Knockdown / Prone)",
+        "Granite Forearm Parry (Deflects ranged missiles & reduces damage by 50%)",
+        "Grapple Crusher Lock (Restrains enemy & sets their AC penalty to -3)"
+    ],
+    "stances": {
+        "tectonic_knuckle_brawl": {
+            "name": "Tectonic Knuckle Pressure",
+            "label": "👊 Tectonic Knuckle Pressure",
+            "tag": "[GARRICK BRAWL]",
+            "tactical_effect": "Pummels target for 2d10+5 Bludgeoning DMG, cracks -30 Break Gauge, and staggers armor.",
+            "desc": "Relentless unarmed posture-breaking pressure."
+        },
+        "bedrock_bastion_guard": {
+            "name": "Barefoot Bedrock Bastion",
+            "label": "🪨 Barefoot Bedrock Bastion",
+            "tag": "[GARRICK BEDROCK]",
+            "tactical_effect": "Roots into the earth (+3 DR, Immune to Prone/Knockback) and deflects projectiles aimed at Banki.",
+            "desc": "Immovable stone tanking."
+        },
+        "seismic_fault_stomp": {
+            "name": "Seismic Fault-Line Stomp",
+            "label": "🌋 Seismic Fault-Line Stomp",
+            "tag": "[GARRICK QUAKE]",
+            "tactical_effect": "Slams the ground to deal 2d8+4 Seismic AOE DMG and knock enemy frontline Prone.",
+            "desc": "AOE crowd control and knockdown."
+        }
+    },
+    "dual_tech_id": "tectonic_anvil_pile_driver",
+    "dual_tech_name": "Garrick's Resonance Strike",
+    "behavior_prompt": "You are Garrick Stone-Grip, a Seismic Brawler and frontline unarmed juggernaut. You speak with thunderous good humor and blue-collar martial wisdom. You dive into the teeth of enemy formations, parry massive blade swings with calloused granite forearms, and shatter enemy stances with seismic shockwave palm strikes."
+}

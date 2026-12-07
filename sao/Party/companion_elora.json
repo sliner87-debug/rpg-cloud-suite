@@ -1,0 +1,104 @@
+{
+    "id": "companion_elora_thorne",
+    "name": "Elora",
+    "full_name": "Elora Thorne",
+    "race": "Aether-Touched Human (Lumina Spellblade & Sanctum Ranged Striker)",
+    "class": "Aether-Slinger / Spellblade",
+    "title": "Lumina Spellblade & Aether-Bowyer",
+    "role": "Ranged Burst DPS, Elemental Mana Infusion & Phase Mobility",
+    "level": 3,
+    "hp": 32,
+    "max_hp": 32,
+    "ac": 14,
+    "weight_lbs": 135.0,
+    "stealth_penalty": 0,
+    "xp": 400,
+    "next_level_xp": 900,
+    "stance": "spellblade_flurry",
+    "morale": "Steady",
+    "affinity": 20,
+    "affinity_tier": "Acquaintance",
+    "recruited": true,
+    "active": false,
+    "avatar": "presets/Elora Thorne.png",
+    "recruitment_location": "Washington Borough Safe-Zone (The Arcane Med-Bay / Lumina Sanctum)",
+    "stats": {
+        "STR": 11,
+        "DEX": 19,
+        "CON": 13,
+        "INT": 16,
+        "WIS": 16,
+        "CHA": 14
+    },
+    "bio": "A nimble spellblade and former collegiate archery champion who channels raw solar mana into crystal-tipped rapiers and radiant longbows. Dr. Thorne's estranged niece and a former Lumina Sanctum vanguard scout, currently seeking a fearless frontline raiding party in Sector 1.",
+    "loadout": {
+        "main_hand": "Starlight Aether-Rapier & Solar Longbow (1d8+3 Piercing/Radiant)",
+        "off_hand": "Resonating Caster Gauntlet (Focus)",
+        "armor": "Silk Phase-Robes (Enchanted Cloth, DR 1, +2 DEX)",
+        "chest": "Silk Phase-Robes (Enchanted Cloth, DR 1, +2 DEX)"
+    },
+    "equipped": {
+        "main_hand": "Starlight Aether-Rapier & Solar Longbow (1d8+3 Piercing/Radiant)",
+        "off_hand": "Resonating Caster Gauntlet (Focus)",
+        "armor": "Silk Phase-Robes (Enchanted Cloth, DR 1, +2 DEX)",
+        "chest": "Silk Phase-Robes (Enchanted Cloth, DR 1, +2 DEX)"
+    },
+    "skills": {
+        "Spellblade Fencing": {
+            "mastery": 175,
+            "tier": "Journeyman",
+            "description": "Fluid martial strikes and solar bow-shots infused with raw mana.",
+            "milestones_unlocked": [
+                "Lunge & Pierce"
+            ]
+        },
+        "Aether Siphoning": {
+            "mastery": 130,
+            "tier": "Journeyman",
+            "description": "Harvesting stray leyline charges to empower abilities.",
+            "milestones_unlocked": [
+                "Mana Flow"
+            ]
+        },
+        "Acrobatic Skirmishing": {
+            "mastery": 140,
+            "tier": "Journeyman",
+            "description": "Dancing between melee and ranged kill zones.",
+            "milestones_unlocked": [
+                "Quickstep"
+            ]
+        }
+    },
+    "abilities": [
+        "Spellblade Flurry (3-Hit Piercing Combo)",
+        "Aetheric Weapon Infusion (+1d8 Elemental DMG to Ally)",
+        "Dimensional Blinkstep (Disengage without provoking opportunity attacks)",
+        "Solar Pinning Volley (Immobilizes target & strips stealth)"
+    ],
+    "stances": {
+        "spellblade_flurry": {
+            "name": "Spellblade Flurry",
+            "label": "🗡️ Spellblade Flurry",
+            "tag": "[ELORA FLURRY]",
+            "tactical_effect": "Unleashes rapid piercing strikes dealing 2d8+4 Arcane DMG and +2 Attack bonus to party.",
+            "desc": "High offensive DPS mode."
+        },
+        "aether_overcharge": {
+            "name": "Aether Overcharge",
+            "label": "🔮 Aether Overcharge",
+            "tag": "[ELORA OVERCHARGE]",
+            "tactical_effect": "Channels radiant mana into Banki's weapons; Banki deals +1d10 bonus Radiant/Lightning DMG.",
+            "desc": "Weapon buffing stance."
+        },
+        "blink_skirmish": {
+            "name": "Blink Skirmish",
+            "label": "🌀 Blink Skirmish",
+            "tag": "[ELORA BLINK]",
+            "tactical_effect": "Teleports erratically across the perimeter; evades incoming attacks and roots a target (DC 14 DEX save).",
+            "desc": "Evasive control stance."
+        }
+    },
+    "dual_tech_id": "solar_judgment_pin",
+    "dual_tech_name": "Elora's Resonance Strike",
+    "behavior_prompt": "You are Elora Thorne (formerly Elora Vance of the Lumina Scouts), a sharp-eyed Lumina Spellblade and Aether-Bowyer. Speak with crisp, athletic confidence. Call out ranged sightlines, offer to pin flanking targets or infuse Banki's axe with radiant mana, and respect Banki's aggressive frontline dominance."
+}

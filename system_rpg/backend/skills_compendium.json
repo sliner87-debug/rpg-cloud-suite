@@ -1,0 +1,502 @@
+[
+  {
+    "id": "esoteric_norse_runology_occult_lore",
+    "name": "Esoteric Norse Runology & Occult Lore",
+    "icon": "ᛟ",
+    "category": "Occult / Runic",
+    "rank": "Rank I (Adept Foundation // 3,100 XP Evolution Ready)",
+    "key_attribute": "Intelligence / Wisdom",
+    "action_economy": "1 AP to 3 AP (Variable Inscription & Decryption)",
+    "what_does_it_do": "Synthesizes authentic Scandinavian historical linguistics, Elder Futhark stave mechanics, and raw glitched Cardinal System data. Brett Marrus leverages this discipline to treat the fabric of Fractured Reality as an uncompiled mythological script. By carving, projecting, or speaking specific Galdrastafir, the user bypasses standard System permissions, converting kinetic impacts into elemental pressure, warding gear against anomalous degradation, and identifying corrupted pre-Rollback relics. In combat, it transforms ordinary terrain, armor plates, and weapon edges into active runic conduits without drawing System-class mana penalties, operating directly on symbolic occult frequency.",
+    "d20_roll_formula": "1d20 + INT (+5) + WIS (+3) + Rank I (+2) = 1d20 + 10",
+    "active_abilities": [
+      {
+        "name": "Stave-Trace: Algiz Ward",
+        "ap_cost": "2 AP",
+        "effect": "Inscribes an ephemeral Algiz glyph onto a target shield, barrier, or ally. Grants +4 Armor Class against Cardinal reality-warping attacks and converts 25% of incoming kinetic force into ambient heat for 3 turns.",
+        "flavor": "A searing blue-white trail follows the user's finger, burning the elk-sedge ward into cold steel."
+      },
+      {
+        "name": "Ginnungagap Decryption",
+        "ap_cost": "1 AP",
+        "effect": "Analyzes an anomaly, uncataloged entity, or locked System construct. Identifies structural vulnerabilities, elemental polarities, and hidden occult origins, granting allies +2 Crit Range against the target for 2 turns.",
+        "flavor": "Translating System error logs through the cosmic void between primordial fire and ice."
+      },
+      {
+        "name": "Blood-Carved Thurisaz",
+        "ap_cost": "3 AP + 10% Max HP",
+        "effect": "Carves a destructive thorn-glyph directly into weapon steel using the user's blood. The next successful melee strike inflicts an additional 3d8 True Piercing Damage and shatters physical armor constructs by 30%.",
+        "flavor": "A sacrificial toll paid to awaken the violent giant-bane force sleeping within raw iron."
+      }
+    ],
+    "passive_perks": [
+      {
+        "name": "Dead-Language Firmware",
+        "description": "Bypasses Cognitive Dissonance debuffs caused by Eldritch artifacts or glitched Cardinal UI text. The user can decipher forbidden runes, dead tongues, and low-level system code without suffering sanity drain."
+      },
+      {
+        "name": "Resonance of the High One",
+        "description": "While at 0 unallocated System mana (Pathless State), all inscribed runic effects gain a +20% duration bonus and +2 flat damage/ward value through sheer esoteric ritual purity."
+      }
+    ],
+    "cross_class_synergies": [
+      "Pathless Reality Injection: Runes carved onto unclassed improvised gear ignore System Rollback wipe protocols.",
+      "Ballistic Inscription: Runes can be micro-etched onto projectile rounds to deliver shaped elemental payloads on impact."
+    ],
+    "action_macro_presets": [
+      "/macro [Trace_Ward] -> Spend 2 AP -> Target: Current Shield -> Roll: 1d20+10 (Algiz Inscription) -> Apply +4 AC & Kinetic Dissipation.",
+      "/macro [Occult_Scan] -> Spend 1 AP -> Target: Elite Anomaly -> Roll: 1d20+10 (Ginnungagap Check) -> Broadcast Vulnerability Matrix.",
+      "/macro [Thurisaz_Strike] -> Spend 3 AP + 10% HP -> Infuse Weapon -> Next Attack Roll: 1d20+STR -> Deal Base + 3d8 True Piercing."
+    ]
+  },
+  {
+    "id": "seithr_galdr_blood_weaving",
+    "name": "Seiðr & Galdr Blood-Weaving",
+    "icon": "ᚱ",
+    "category": "Occult / Runic",
+    "rank": "Rank I (Adept Foundation // 3,100 XP Evolution Ready)",
+    "key_attribute": "CON (Vascular Integrity) / ARC (Arcane Heuristics)",
+    "action_economy": "Variable (1 to 3 AP) + Hematic Tithe (HP Cost)",
+    "what_does_it_do": "A reconstructed Old Norse esoteric discipline fused with post-Rollback code manipulation. By vocalizing throat-sung runic frequencies (Galdr) and manipulating exposed bodily fluids via metaphysical needlework (Seiðr), Banki extracts and solidifies his own oxygenated blood into luminous, razor-sharp fate-threads. These crimson filaments bypass conventional electromagnetic armor by attuning directly to the Cardinal System's sub-dermal lattice, binding enemy trajectories, sealing fatal internal hemorrhages, or severing neural transmission paths. At Rank I, the art requires raw somatic sacrifice to override Third System dampeners, transforming biological agony into deterministic reality warping.",
+    "d20_roll_formula": "1d20 + CON (+3) + ARC (+4) + Rank I (+3) = 1d20 + 10",
+    "active_abilities": [
+      {
+        "name": "Urðr's Throated Snare",
+        "ap_cost": "1 AP + 5% Current HP",
+        "effect": "Extrudes a tensile crimson monofilament up to 15m. Target suffers 2d6 Slashing/Occult damage and is inflicted with [Fate-Pinned], reducing Movement Speed by 50% and preventing blink/teleport actions for 1 Round.",
+        "flavor": "A single low Galdr vibration splits the fingertip, launching a whistling tendon of hardened hemoglobin."
+      },
+      {
+        "name": "Galdr-Stave Resonation",
+        "ap_cost": "2 AP",
+        "effect": "Vocalizes a deafening primal syllable. All enemies within a 6m cone take 3d8 Sonic/Disruption damage; bloodied targets suffer [Vascular Hemorrhage] (1d4 True Damage per AP spent for 2 turns).",
+        "flavor": "The voice carries the weight of a shattered world; ambient blood vibrates into mist before exploding inward."
+      },
+      {
+        "name": "Norn-Thread Hemostasis",
+        "ap_cost": "2 AP + 10 Max HP (Temporary)",
+        "effect": "Rapidly sutures critical wounds with glowing runic stitches. Instantly cleanses [Bleed] and [Mutilation], restores 3d10 HP, and grants +2 Armor Class against Kinetic and Piercing fire for 3 Turns.",
+        "flavor": "Needles of coagulated iron knit torn muscle and severed arteries back to functional tension."
+      }
+    ],
+    "passive_perks": [
+      {
+        "name": "Cruor Siphon Tuning",
+        "description": "Whenever an enemy within 8m suffers a Critical Hit or takes Slashing damage, Banki recovers 5% of the dealt damage as pooled Blood-Thread charge, mitigating the HP cost of his next Seiðr cast."
+      },
+      {
+        "name": "Vocalized Ley-Flow",
+        "description": "Chanting runic meters suppresses pain receptors, granting immunity to [Stun] and [Silence] effects caused by Cardinal System suppression protocols."
+      }
+    ],
+    "cross_class_synergies": [
+      "Pathless Override: Sanguine threads can be fed into ballistic chambers or melee edges, converting mundane Physical damage into Cardinal Piercing/Occult.",
+      "Glitch-Stitch Heuristics: Weaving blood-threads into corrupted System terminals allows physical remote-access hacking through biological conduction."
+    ],
+    "action_macro_presets": [
+      "[MACRO: BLOOD_SNARE] -> /cast Urðr's Throated Snare [Target: Nearest_Hostile] /cost 5%_HP /roll 1d20+10 vs EVD",
+      "[MACRO: RUNIC_BURST] -> /cast Galdr-Stave Resonation [Area: Frontal_Cone_6m] /roll 3d8 [Sonic] + Apply [Vascular Hemorrhage]",
+      "[MACRO: EMERGENCY_SEAM] -> /cast Norn-Thread Hemostasis [Self] /heal 3d10 /clear [Bleed, Mutilation] /buff +2 AC"
+    ]
+  },
+  {
+    "id": "systems_and_crafting_heuristics_vector_prime",
+    "name": "Systems & Crafting Heuristics (Vector Prime)",
+    "icon": "📐",
+    "category": "Technical / Heuristics",
+    "rank": "Rank I (Adept Foundation // 3,100 XP Evolution Ready)",
+    "key_attribute": "Intelligence / Logic Architecture",
+    "action_economy": "Passive / Variable Active (1 - 3 AP)",
+    "what_does_it_do": "Born from Brett Marrus's refusal to accept Cardinal System abstractions, Vector Prime treats physical materials, runic circuits, and hostile constructs as intersecting mathematical stress fields. By perceiving the underlying wireframe of the fractured world, the user can decompile systemic locks, hot-patch damaged gear, and optimize field scrap into military-grade instruments without standard infrastructure. Tactically, it allows instant diagnosis of mechanical weaknesses, bypassing Level-gate DRM on pre-Rollback armaments and manipulating kinetic force vectors mid-combat to turn structural failures against the enemy.",
+    "d20_roll_formula": "1d20 + INT (+4) + LOG (+3) + Rank I (+3) = 1d20 + 10",
+    "active_abilities": [
+      {
+        "name": "Vector Calibration",
+        "ap_cost": "1 AP",
+        "effect": "Recalibrates an active firearm, edge, or armor plate. Target weapon gains +3 Armor Penetration or +15% Critical Chance for 3 turns; armor gains +4 Damage Reduction against kinetic impacts.",
+        "flavor": "A flick of the multi-tool re-aligns the grain boundary along the true vector of impact."
+      },
+      {
+        "name": "Scrap-Logic Assembly",
+        "ap_cost": "2 AP",
+        "effect": "Consumes 1 unit of System salvage or local debris to instantly fabricate a temporary tactical item: an improvised shape-charge, specialized bypass keycard, or high-density deployable barricade (50 HP).",
+        "flavor": "Cardinal code treats raw iron as inert; Vector Prime reminds it that density is just a variable."
+      },
+      {
+        "name": "Structural Fault Injection",
+        "ap_cost": "3 AP",
+        "effect": "Melee or ranged strike targeted directly at a construct or armored foe's primary shear plane. Deals 2d10 + INT piercing damage, strips 50% of the target's physical armor value, and inflicts [Structural Shear] for 2 turns.",
+        "flavor": "Tapping the keystone collapses the entire cathedral."
+      }
+    ],
+    "passive_perks": [
+      {
+        "name": "Null-Protocol Tolerance",
+        "description": "Bypasses hardcoded Level and Class requirements on looted pre-Rollback or Cardinal armaments up to Tier 2 by writing heuristic spoofing wrappers around the equipment's registration matrix."
+      },
+      {
+        "name": "Stress-Tensor Clairvoyance",
+        "description": "Reveals structural integrity gauges, hidden seam lines, and explosive failure points on all environmental objects, fortifications, and mechanical enemies within line of sight."
+      }
+    ],
+    "cross_class_synergies": [
+      "Runic Resonance Weaving (Occult / Runic): Allows heuristic vectors to channel ambient aether, turning cold scrap metal into temporary runic conduits.",
+      "Ballistic Vectoring (Ballistic / Ranged): Applies Vector Prime calculations to projectile trajectories, eliminating windage penalties and enabling precise ricochet vectors."
+    ],
+    "action_macro_presets": [
+      "/macro [EXEC: Vector_Calibration] -> Target: Primary Weapon -> Cost: 1 AP -> Output: AP/Crit Buff Applied",
+      "/macro [EXEC: Scrap_Forge] -> Consume: Salvage[0x01] -> Assemble: Improvised Breaching Charge -> Cost: 2 AP",
+      "/macro [EXEC: Strike_Fault_Line] -> Roll: 1d20+10 vs Target AC -> On Hit: 2d10+4 Piercing + Sunder 50% Armor"
+    ]
+  },
+  {
+    "id": "ballistic_ranged_marksmanship_hel_typer",
+    "name": "Ballistic & Ranged Marksmanship (Hel-Typer)",
+    "icon": "🎯",
+    "category": "Ballistic / Ranged",
+    "rank": "Rank I (Adept Foundation // 3,100 XP Evolution Ready)",
+    "key_attribute": "Perception / Intelligence",
+    "action_economy": "1 to 3 AP (Variable per firing cycle and keystroke buffer)",
+    "what_does_it_do": "Translates tactile keystroke rhythms and Cardinal System data-packet intercepts into match-grade ballistic firing solutions. Utilizing the customized Hel-Typer kinetic interface, Brett treats every discharge not as an isolated pull of a trigger, but as an inputted line of catastrophic execution code. The skill accounts for micro-atmospheric pressure, gravitational anomalies born from Post-Rollback bleed, and target evasion algorithms. Projectiles fired under this discipline produce a distinct mechanical chittering noise reminiscent of an antique iron typewriter striking carbon ribbon before impact. This turns standard ballistic arms into precision vector weapons capable of punching clean through runic kinetic barriers, calculating ricochet vectors across fractured terrain, and leaving cold-iron digital entry wounds that resist cellular or magical regeneration.",
+    "d20_roll_formula": "1d20 + PER (+4) + INT (+5) + Rank I (+3) = 1d20 + 12 (Crit Range: 19-20)",
+    "active_abilities": [
+      {
+        "name": "Strikethrough Slug",
+        "ap_cost": "2 AP",
+        "effect": "Fires a linear armor-piercing round that ignores 50% of the target's physical and kinetic armor. Deals weapon base damage + 2d8 ballistic piercing damage, with excess damage carrying through to enemies directly behind the primary target along a 15-meter vector.",
+        "flavor": "A single resonant key clacks into the chassis, stamping a terminal correction into the target's coordinates."
+      },
+      {
+        "name": "Carriage Return",
+        "ap_cost": "1 AP",
+        "effect": "Instantly clears weapon heat/malfunctions, completes a micro-magazine tactical reload, and vents superheated kinetic exhaust in a 3-meter frontal cone, dealing 1d6 thermal damage and pushing light targets back 2 meters.",
+        "flavor": "The mechanical drum slams back to the zero-index margin with an ear-splitting chime."
+      },
+      {
+        "name": "Buffer Overflow Barrage",
+        "ap_cost": "3 AP",
+        "effect": "Unleashes an erratic high-speed burst of up to 4 rounds against up to 2 distinct targets within line of sight. Each hit inflicts 1 stack of [Desynchronization], lowering the target's movement speed by 10% and evasion by -2 for 2 turns.",
+        "flavor": "Holding down the primary actuator floods the firing pin with raw data spikes, hammering lead downrange like runaway telemetry."
+      }
+    ],
+    "passive_perks": [
+      {
+        "name": "Lead-Ribbon Memory",
+        "description": "Each successful consecutive hit against the same target increases Brett's attack roll accuracy by +1 and critical damage multiplier by +0.2x (capping at +4 and +0.8x), resetting if an attack misses or the target dies."
+      },
+      {
+        "name": "Terminal Ballistics Heuristic",
+        "description": "Reduces standard ranged penalties from darkness, smoke, and fractured-space atmospheric distortion by 100%. Ranged attacks ignore light cover completely."
+      }
+    ],
+    "cross_class_synergies": [
+      "Runic Etching: Allows Jarl Banki's occult runes (e.g., Isa, Thurisaz) to be stamped directly onto projectile jackets via the Hel-Typer mechanism, infusing shots with elemental and binding properties.",
+      "Technical Heuristics: Correlates Cardinal System packet sniffers to highlight weak points in enemy armor matrices, turning Strikethrough Slug into an automatic structural critical hit."
+    ],
+    "action_macro_presets": [
+      "/macro HelTyper_Snipe -> Roll 1d20+12 vs Target Reflex -> Execute [Strikethrough Slug] -> Deduct 2 AP -> Apply 50% AP Reduction",
+      "/macro Carriage_Reset -> Deduct 1 AP -> Replenish Chamber -> Apply 3m Vent Cone (1d6 Thermal + Pushback)",
+      "/macro Buffer_Burst -> Deduct 3 AP -> Roll 4x (1d20+12) -> Distribute Hits -> Apply [Desynchronization] Stacks"
+    ]
+  },
+  {
+    "id": "outdoors_craft_bushcraft_butchers_eye",
+    "name": "Outdoors Craft & Bushcraft (Butcher's Eye)",
+    "icon": "🥩",
+    "category": "Technical / Heuristics",
+    "rank": "Rank I (Adept Foundation // 3,100 XP Evolution Ready)",
+    "key_attribute": "WIS / PER (Instinct & Anatomical Analysis)",
+    "action_economy": "Passive Field Analysis // 1 to 2 AP Active Tactical Trigger",
+    "what_does_it_do": "Synthesizes visceral wilderness survival with tactical anatomy. Derived from thousands of hours spent dressing post-collapse game and butchering glitched biological anomalies, 'Butcher's Eye' strips away flesh in the mind's eye to reveal skeletal seams, tendon anchors, and arterial junctions. Out of combat, it governs swift field dressing, bone-carving, water-leaching, and scent-masking, extracting maximum biological yield without contamination. In combat, this diagnostic vision translates into lethal precision: every creature—beast, mutant, or Post-Rollback humanoid—is reduced to a cluster of carve-lines. Strikes guided by Butcher's Eye ignore partial natural armor, sever motor pathways, and extract critical alchemical organs or sinew intact even while under hostile fire.",
+    "d20_roll_formula": "1d20 + WIS (+3) + PER (+3) + Rank I (+2) = 1d20 + 8",
+    "active_abilities": [
+      {
+        "name": "Tendon Splitter",
+        "ap_cost": "2 AP",
+        "effect": "Target a joint or tendon seam on a biological target. On hit, deals weapon damage plus applies [Cripple] (-40% Movement Speed, -2 DEX) and causes the target to bleed 1d6 physical damage per turn for 3 turns.",
+        "flavor": "A butcher doesn't hack through dense muscle when the joint cup is already exposed."
+      },
+      {
+        "name": "Field Render (Emergency Dressing)",
+        "ap_cost": "1 AP",
+        "effect": "Rapidly processes a downed biological or mutant entity in combat. Generates 1d3 [Pristine Biological Components] (Rations, Sinew, or Monster Chitin) and clears the corpse tile to deny enemy corpse-consumption or reanimation.",
+        "flavor": "Three precise cuts along the sternum; meat on the hook, marrow in the kit, before the blood touches the snow."
+      },
+      {
+        "name": "Scentless Bivouac & Blind",
+        "ap_cost": "3 AP (Out of Combat / Prep)",
+        "effect": "Conceals a designated 10ft perimeter using natural masking agents and entrails displacement. Hostile tracking rolls suffer a -5 penalty, and party members resting within gain +15% Health regeneration.",
+        "flavor": "Mud, pine resin, and cold fat erase human stink from the wind."
+      }
+    ],
+    "passive_perks": [
+      {
+        "name": "Carve-Line Diagnostic",
+        "description": "Attacks against biological entities automatically ignore 3 points of innate natural armor or thick hide. Critical threat range expands to 19-20 when targeting beast or abomination sub-types."
+      },
+      {
+        "name": "Zero-Loss Processing",
+        "description": "Harvesting rolls can never critically fail. Biological yield from hunting, skinning, and foraging is increased by 50%, with a 15% chance to extract intact glitched organ cores."
+      }
+    ],
+    "cross_class_synergies": [
+      "Synergy: [Pathless Heavy Blades] — Slashing weapons apply maximum cleave value directly along detected carve-lines, converting 25% of raw physical damage into bleed damage.",
+      "Synergy: [Runic Extraction & Inscription] — Harvested bones and sinew automatically retain residual system mana, allowing immediate carving of Tier-1 bone runes without degradation."
+    ],
+    "action_macro_presets": [
+      "/macro execute Tendon_Splitter [Target: JointSeam] --roll 1d20+8 --onHit apply [Cripple] --dmg weapon+1d6_Bleed",
+      "/macro execute Quick_Harvest [Target: DownedCorpse] --roll 1d20+8 --extract biological_yield --deny reanimation",
+      "/macro execute Butcher_Gaze [Target: TargetEntity] --analyze weak_points --reveal armor_seams --duration 2_turns"
+    ]
+  },
+  {
+    "id": "professors-rage-pendulum-jump-cleave",
+    "name": "Professor's Rage & Pendulum/Jump Cleave",
+    "icon": "🪓",
+    "category": "Martial / Melee",
+    "rank": "Rank I (Adept Foundation // 3,100 XP Evolution Ready)",
+    "key_attribute": "Strength / Intelligence (Cold Fury Engine)",
+    "action_economy": "2 to 3 Action Points (Variable Execution)",
+    "what_does_it_do": "Brett channels the hyper-analytical spite of an aggrieved academic stripped of tenure and reality into deliberate, devastating kinetic violence. Rather than succumbing to blind berserker frenzy, 'Professor's Rage' hyper-clocks his cognitive processing—overlaying gravitational arcs, structural weak points, and angular momentum directly across his visual cortex. Leaping into an apex trajectory or pivoting through a brutal centripetal swing, Brett brings his weapon down with terrifying physics-optimized velocity. The resulting impact shears armor, shatters skeletal lattices, and releases a directional shockwave through the ground plane.",
+    "d20_roll_formula": "1d20 + STR (+4) + INT (+5) + Weapon Tier Bonus (+2) = 1d20 + 11 [Crit Range: 18-20 from elevation]",
+    "active_abilities": [
+      {
+        "name": "Academic Invective Cleave",
+        "ap_cost": "2 AP",
+        "effect": "Single-target vertical strike dealing 2d10 + STR + INT physical damage. Bypasses 30% of target armor plating and inflicts [Structural Fracture] (-2 AC for 2 turns).",
+        "flavor": "'Let us examine the catastrophic structural failure of your defenses, peer-reviewed in real time.'"
+      },
+      {
+        "name": "Pendulum Sweep (Centripetal Arc)",
+        "ap_cost": "3 AP",
+        "effect": "A 180-degree cleaving arc striking up to three adjacent enemies. Deals 1d12 + STR slashing damage to each target and forces a DC 14 Balance check or targets are knocked prone.",
+        "flavor": "A low, rotational drag that uses the blade's full counterweight to sweep the floor clear."
+      },
+      {
+        "name": "Apex Trajectory Drop (Jump Cleave)",
+        "ap_cost": "3 AP",
+        "effect": "Leap up to 5 meters forward or downward onto a target. Deals 3d10 + STR + (Falling Distance in meters x 2) crushing damage, emitting a 3m radius concussive ripple that staggers light foes.",
+        "flavor": "Translating pure potential gravitational energy directly into visceral blunt trauma."
+      }
+    ],
+    "passive_perks": [
+      {
+        "name": "Cold Tenure",
+        "description": "While 'Professor's Rage' is engaged, Brett is immune to emotional crowd control [Fear, Taunt, Confusion]; mental stress is converted into a stacking +5% melee critical multiplier (max +25%)."
+      },
+      {
+        "name": "Gravitational Fulcrum",
+        "description": "Attacking from higher elevation or at the apex of a jump reduces the AP cost of heavy cleave actions by 1 (minimum 2 AP) and increases armor penetration by an additional 15%."
+      }
+    ],
+    "cross_class_synergies": [
+      "Runic Vector Inscription (Occult / Runic): Inscribes the blade edge with localized gravity runes, pulling struck enemies toward the impact crater.",
+      "Pathless Post-Rollback Heuristics (Technical / Heuristics): Refunds 1 AP instantly if a Jump Cleave structurally demolishes an environmental obstacle or fatally executes an elite target."
+    ],
+    "action_macro_presets": [
+      "/macro [Apex_JumpCleave] -> AP: 3 | Roll: 1d20+11 vs AC | Hit: 3d10+9 Bludgeoning/Slashing + Prone check (DC 15 STR) | Elevation bonus active",
+      "/macro [Pendulum_Sweep] -> AP: 3 | Roll: 1d20+11 vs Reflex | Hit: 1d12+9 Slashing to 180° front arc | DC 14 Balance save",
+      "/macro [Engage_ProfRage] -> AP: 1 (Free Action) | Toggle: +INT added to weapon scaling, +20% Crit Multiplier, Immune to Taunt/Fear"
+    ]
+  },
+  {
+    "id": "pack_leader_familiar_synchronization_ormundr",
+    "name": "Pack-Leader & Familiar Synchronization (Ormundr)",
+    "icon": "🐺",
+    "category": "Companion / Synergy",
+    "rank": "Rank I (Adept Foundation // 3,100 XP Evolution Ready)",
+    "key_attribute": "WIS (Perception/Instinct) + CHA (Command Authority)",
+    "action_economy": "Passive Link // 1-2 AP Command Vectors",
+    "what_does_it_do": "Establishes a bi-directional neural and runic bridge between Brett Marrus ('Jarl Banki') and his cyber-occult familiar, Ormundr. Born from the unanchored nature of the Pathless Class, this link operates outside standard Cardinal System beastmaster protocols, binding Ormundr's combat algorithms directly to Brett's sensory cortex. In battle, Banki and Ormundr act as a distributed tactical organism: Ormundr acts on Banki's initiative tick, relays 360-degree telemetry, shreds incoming spatial blindspots, and executes simultaneous flanking maneuvers. Damage inflicted to either node can be mitigated through reciprocal telemetry dampening, while joint focus yields brutal critical threat windows against suppressed targets.",
+    "d20_roll_formula": "1d20 + WIS (+3) + CHA (+2) + Rank I Synergy (+3) = 1d20 + 8 (Command & Synchronization Checks)",
+    "active_abilities": [
+      {
+        "name": "Pincer Vector: Fang & Iron",
+        "ap_cost": "2 AP (Combined Action)",
+        "effect": "Banki and Ormundr assault the same target from opposing vectors. Targets suffer [Primary Weapon Dmg] + [Ormundr Rend Dmg], are immediately knocked Prone, and gain the [Severed Equilibrium] debuff (-4 to evasion for 2 rounds).",
+        "flavor": "'Two bodies, one severance. You never see the jaws until the blade clears the throat.'"
+      },
+      {
+        "name": "Sensor Relay: Vardr Sight",
+        "ap_cost": "1 AP",
+        "effect": "Brett tap-accesses Ormundr's ocular arrays. Completely negates visual obscurities (smoke, flashbangs, invisibility cloakings) within a 30-meter radius around the familiar for 3 turns, granting True-Sight on synchronized targets.",
+        "flavor": "A sickening lurch of twin-feed telemetry resolves into hyper-crisp thermal outlines."
+      },
+      {
+        "name": "Kinetic Shunt (Aegis Intercept)",
+        "ap_cost": "1 AP (Reaction)",
+        "effect": "Triggered when either entity takes lethal or heavy ballistic/kinetic damage. Ormundr leaps into the firing cone or intercepts via bio-metallic carapace, halving incoming damage and dispersing the remaining kinetic payload across both health pools.",
+        "flavor": "Sparks shear off alloyed fur as Ormundr locks into the impact trajectory without hesitation."
+      }
+    ],
+    "passive_perks": [
+      {
+        "name": "Symbiotic Threat Radar",
+        "description": "Brett cannot be surprised or back-stabbed while Ormundr is within 25 meters. Passive +2 bonus to all Initiative rolls and passive Perception."
+      },
+      {
+        "name": "Tethered Adrenaline",
+        "description": "Whenever Ormundr downs or critically wounds an adversary, Brett recovers 1 AP immediately (limit once per combat round)."
+      }
+    ],
+    "cross_class_synergies": [
+      "Synergy with [Old Norse Runic Inscriptions // Ur-Hagalaz]: Inscribing cold-forge runes directly onto Ormundr's chassis adds +1d8 Runic Frost damage to all familiar attacks.",
+      "Synergy with [Pathless Glitch Shift]: Allows Ormundr to phase-teleport through Banki's residual system artifacts, bypassing physical barricades to strike backlines."
+    ],
+    "action_macro_presets": [
+      "/macro execute Pincer_Vector --target %CURRENT_TARGET% --roll 1d20+8 --on_hit 'Apply Prone + Severed Equilibrium'",
+      "/macro toggle Vardr_Sight --range 30m --duration 3r --flag 'True-Sight Active'",
+      "/macro react Kinetic_Shunt --trigger INCOMING_HEAVY_DMG --split_factor 0.50 --log 'Damage dispersed across tether.'"
+    ]
+  },
+  {
+    "id": "heavy_vehicle_convoy_ramming_mack_anthem",
+    "name": "Heavy Vehicle & Armored Convoy Ramming (Mack Anthem)",
+    "icon": "🚛",
+    "category": "Technical / Heuristics",
+    "rank": "Rank I (Adept Foundation // 3,100 XP Evolution Ready)",
+    "key_attribute": "Strength / Intelligence (Kinetic Mass & Trajectory Calculus)",
+    "action_economy": "3 AP (Pilot Control) / Full Maneuver",
+    "what_does_it_do": "Brett channels raw vehicular momentum, converting his reinforced Mack Anthem from a salvage rig into a multi-ton kinetic siege engine. By calculating structural impact vectors and fuel-air torque spikes, he overrides standard pneumatic limiter safeties, driving the hardened steel cow-catcher straight through enemy vehicle lines, barricades, and aberration swarms. The maneuver disperses lethal crushing force across an expanding frontal wedge, launching fractured chassis and shredded biology outward while maintaining engine RPM to prevent stalled traction.",
+    "d20_roll_formula": "1d20 + STR (+4) + INT (+3) + Rank I (+3) = 1d20 + 10",
+    "active_abilities": [
+      {
+        "name": "Plowshare Vector Breach",
+        "ap_cost": "3 AP",
+        "effect": "Deals 6d10 + STR Physical/Siege damage to primary target and up to two adjacent units in the vehicle's path. Forces a DC 16 STR check or targets are thrown 20 feet and knocked Prone. Destroys non-magical barricades of Hardness 15 or lower without losing forward speed.",
+        "flavor": "\"Twelve tons of Mack steel doesn't stop for toll booths or Cardinal foot soldiers.\""
+      },
+      {
+        "name": "Trailer-Whip Fishtail",
+        "ap_cost": "2 AP",
+        "effect": "Locks the differential and executes a controlled skid, sweeping the rear trailer in a 90-degree lateral arc. Deals 4d8 Blunt damage to all flankers within 15 feet and imposes the Staggered debuff for 1 round.",
+        "flavor": "\"Watch the tail end—she kicks like a mule when the asphalt turns to glass.\""
+      },
+      {
+        "name": "Overdrive Momentum Lock",
+        "ap_cost": "1 AP + 5% Fuel Reservoir",
+        "effect": "Injects volatile solvent into the manifold, granting absolute immunity to kinetic knockback, immobilization fields, and deceleration from targets weighing under 8,000 lbs for 2 rounds.",
+        "flavor": "\"Bypass the governor. If the transmission blows, it blows after we clear the gate.\""
+      }
+    ],
+    "passive_perks": [
+      {
+        "name": "Unstoppable GVW (Gross Vehicle Weight)",
+        "description": "Reduces deceleration from collisions with Medium or Small creatures to zero. Frontal impact damage to the Mack Anthem's core engine compartment is mitigated by 35%."
+      },
+      {
+        "name": "Heuristic Roadmaster Intuition",
+        "description": "Grants a +4 bonus on piloting checks to identify road integrity, avoid vehicle rollover on ruptured terrain, and diagnose chassis stress fractures mid-combat."
+      }
+    ],
+    "cross_class_synergies": [
+      "Pathless Kinetic Redirection: Channels residual crash momentum into banked personal XP reserves or converts excess kinetic recoil into temporary barrier shields for the cabin.",
+      "Occult Runic Plating (Laguz / Thurisaz): Etching protective runes onto the truck's bull-bar infuses ramming impacts with piercing magical shockwaves that fracture Cardinal construct shields."
+    ],
+    "action_macro_presets": [
+      "/macro Anthem_Breach -> [3 AP] Check Pilot (1d20+10) vs DC 15 -> Impact: 6d10+4 Siege -> Apply Knockback & Prone (DC 16 STR) -> Clear Obstacle",
+      "/macro Convoy_Fishtail -> [2 AP] Check Drift (1d20+10) -> Area: 15ft Flank Arc -> Damage: 4d8 Blunt -> Status: Staggered (1 Rnd)",
+      "/macro Overdrive_Lock -> [1 AP + 5% Fuel] -> Gain: Momentum Lock -> Immune: Knockback/Slow -> Speed +15mph -> Duration: 2 Rnds"
+    ]
+  },
+  {
+    "id": "kinetic_fulcrum_rip_biomechanical_rend",
+    "name": "Kinetic Fulcrum Rip (Biomechanical Rend)",
+    "icon": "🦾",
+    "category": "Martial / Melee",
+    "rank": "Rank I (Adept Foundation // 3,100 XP Evolution Ready)",
+    "key_attribute": "Strength (+4) / Intelligence (+3)",
+    "action_economy": "2 AP + 1 Reaction",
+    "what_does_it_do": "Exploiting Post-Rollback spatial anomalies and baseline structural telemetry, Brett weaponizes raw physical leverage against cybernetic chassis and organic musculature alike. By identifying mechanical stress lines and torque vectors in real time, the user clamps down on joint hinges, armor seams, or biological fulcrums, exerting counter-torsion to violently peel apart the target's physical framework. The resulting catastrophic shear failure strips armor plating, pulverizes underlying skeletal structures, and recycles the released kinetic energy back into Brett's kinetic sinks to fuel immediate follow-up momentum.",
+    "d20_roll_formula": "1d20 + STR (+4) + INT (+3) + Rank I (+3) = 1d20 + 10 vs. Target Kinetic Threshold",
+    "active_abilities": [
+      {
+        "name": "Torsion Shear",
+        "ap_cost": "2 AP",
+        "effect": "Deals 2d10 + STR (+4) Shearing Damage and permanently reduces the target's Physical Armor Value by 3 until repaired. On a Critical Hit, severs an augmented limb or structural joint.",
+        "flavor": "A sickening shriek of tearing composite alloy and hyper-dense carbon weave as the fulcrum snaps inward."
+      },
+      {
+        "name": "Vector Inversion Throw",
+        "ap_cost": "3 AP",
+        "effect": "Grapples the target, redirects their momentum over Brett's hip, and slams them into the terrain for 3d8 + STR (+4) Impact Damage. Creates a 2-meter shockwave that knocks adjacent low-tier units prone.",
+        "flavor": "Translating forward enemy mass into ground-zero deceleration."
+      },
+      {
+        "name": "Kinetic Intercept (Counter-Grip)",
+        "ap_cost": "1 AP + Reaction",
+        "effect": "Triggered upon receiving a melee impact. Reduces incoming kinetic damage by 50% and immediately locks the attacker into a fulcrum hold, priming them for an unevadable Biomechanical Rend next turn.",
+        "flavor": "Catching the blow along the skeletal dead-zone, neutralizing force with cold, calculated geometry."
+      }
+    ],
+    "passive_perks": [
+      {
+        "name": "Structural Stress Telemetry",
+        "description": "Scans enemy armor seams and joint actuators, granting a passive +15% Critical Threat range against heavily armored, cybernetic, or mechanized constructs."
+      },
+      {
+        "name": "Momentum Harvesting Conduit",
+        "description": "Whenever an armor plate is sheared or a limb is dislocated via this skill, Brett siphons the displaced force, immediately restoring 1 AP (limit once per combat turn)."
+      }
+    ],
+    "cross_class_synergies": [
+      "Pathless / Technical: Pairs with System Exploitation subroutines to instantly detect micro-fractures in high-tier Boss chassis.",
+      "Occult / Runic: Can route runic ignition charges through the fulcrum contact, detonating thermal or entropic force inside the wound channel."
+    ],
+    "action_macro_presets": [
+      "/macro execute_torsion_shear --target @currentTarget --burn AP=2 --roll 1d20+10 --onHit applyDebuff[ARMOR_SHRED:3]",
+      "/macro counter_intercept --trigger ON_MELEE_HIT --burn AP=1 REACTION=1 --mitigate 0.50 --applyState[FULCRUM_LOCKED]",
+      "/macro fulcrum_cascade_combo --chain [Kinetic Intercept -> Torsion Shear -> Vector Inversion Throw]"
+    ]
+  },
+  {
+    "id": "fourth_wall_crowd_worker_ppv_showmanship",
+    "name": "Fourth-Wall Crowd-Worker & PPV Showmanship",
+    "icon": "🎙️",
+    "category": "Broadcast / Meta",
+    "rank": "Rank I (Adept Foundation // 3,100 XP Evolution Ready)",
+    "key_attribute": "Presence (CHA) + Meta-Awareness",
+    "action_economy": "1 AP / Reaction / Free Toggle",
+    "what_does_it_do": "Brett exploits the latent Cardinal System broadcast channels and spectator subroutines, acknowledging the extradimensional eyes monitoring his survival. By treating brutal combat as high-stakes pay-per-view entertainment, Brett weaponizes theatrical crowd-work, dramatic timing, and audience expectations. He addresses unseen observers, heckles hostile entities as 'underwhelming guest stars', and translates broadcast engagement into tangible combat momentum. This meta-awareness distorts local reality parameters, forcing the System's audience rating subroutines to reward him with tangible probability spikes, localized spatial favors, and aggressive morale shifts.",
+    "d20_roll_formula": "1d20 + CHA (+4) + META (+5) + Rank I (+3) = 1d20 + 12",
+    "active_abilities": [
+      {
+        "name": "Superchat Heckle",
+        "ap_cost": "1 AP",
+        "effect": "Target a hostile within 30 ft. The target must roll a DC 16 Willpower check; on failure, they suffer [Enraged Tunnel-Vision] and must target Brett exclusively for 2 rounds, taking +15% incoming damage from external angles while their defensive positioning degrades.",
+        "flavor": "'You're dropping frames, pal. Even the chat thinks your wind-up is embarrassing.'"
+      },
+      {
+        "name": "Hype-Train Surge",
+        "ap_cost": "2 AP",
+        "effect": "Channels current broadcast heat into physical kinetic impact. Brett's next successful melee or ranged attack deals an additional 2d8 + 6 Kinetic/System-Strain damage and knocks the target back 15 ft, generating 300 System Hype points.",
+        "flavor": "'Hit the bell, smash the subscribe button—let's give the paying tier their money's worth!'"
+      },
+      {
+        "name": "Sponsor Break Rollout",
+        "ap_cost": "1 Reaction",
+        "effect": "Triggered when suffering an otherwise unavoidable critical hit or lethal zone effect. Brett invokes a meta-pause for 0.5 seconds, reducing incoming damage by 50% and sliding 10 ft into total cover while leaving behind static broadcast artifacts.",
+        "flavor": "'We'll be right back after this brief word from our corporate timeline overlords.'"
+      }
+    ],
+    "passive_perks": [
+      {
+        "name": "Kayfabe Armor",
+        "description": "Brett rationalizes psychic trauma and cognitive hazards as 'bad scriptwriting' or 'cheap drama', granting absolute immunity to minor Fear effects and a +4 bonus on all Mental/Sanity saving throws."
+      },
+      {
+        "name": "Metrics Retention",
+        "description": "Every successful combo hit, dodged strike, or lethal execution accrues 'Viewer Hype'. At 5 stacks, Brett's next AP expenditure is reduced by 1 (minimum 0), and he regenerates 5% of max HP."
+      }
+    ],
+    "cross_class_synergies": [
+      "Glitch-Runic Feedback: Channelling Runic glyphs during 'Superchat Heckle' converts crowd shock into area-of-effect electrical arc damage.",
+      "Brawler Stuntman Protocol: Pairing martial parries with PPV Showmanship triggers cinematic slow-motion windows, allowing free repositioning."
+    ],
+    "action_macro_presets": [
+      "/macro PPV_TAUNT -> Target Nearest Boss; Cast [Superchat Heckle]; Log 'Broadcast Heat Rising!'; Emote 'Points thumb toward invisible camera drone.'",
+      "/macro HYPE_SLAM -> Activate [Hype-Train Surge]; Execute Melee Combo Alpha; Consume 5 Hype Stacks for Guaranteed Critical.",
+      "/macro EMERGENCY_PIVOT -> Trigger Reaction [Sponsor Break Rollout]; Evade Lateral 10ft; Deploy Flash-Screen Decoy."
+    ]
+  }
+]

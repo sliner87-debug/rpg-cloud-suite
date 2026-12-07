@@ -1,0 +1,122 @@
+{
+    "id": "ren_sasaki",
+    "name": "Ren Sasaki",
+    "class": "Aether-Scholar & MageTech Artificer",
+    "title": "Aether-Scholar & MageTech Artificer",
+    "role": "MageTech Vanguard (Trapped 17yo Game Tester)",
+    "level": 3,
+    "hp": 35,
+    "max_hp": 35,
+    "xp": 450,
+    "next_level_xp": 900,
+    "stance": "overwatch_hacking",
+    "morale": "Steady",
+    "affinity": 35,
+    "affinity_tier": "Ally",
+    "recruited": true,
+    "active": true,
+    "subroutine_stage": 0,
+    "ocular_kernel": "Serpent-Script (Ouroboros Kernel v3.14)",
+    "subroutine_metadata": {
+        "subroutine_id": "ren_diag_v2.py",
+        "kernel_language": "Serpent-Script (Ouroboros Kernel v3.14)",
+        "sandbox_scope": "Staging_Ground/visible_room.json",
+        "stage": 0
+    },
+    "recruitment_location": "Washington Borough Safe-Zone (Starting Companion / Vanguard)",
+    "recruitment_requirements": {
+        "min_level": 1,
+        "col_cost": 0,
+        "description": "Form a co-op pact in Sector 1."
+    },
+    "bio": "A studious 17-year-old survivor and trapped game tester who fused his engineering background with esoteric aetheric rune-matrices. Wields a custom brass-and-crystal MageTech caster firearm.",
+    "loadout": {
+        "main_hand": "Aether-Etched MageTech Caster (Runic Firearm)",
+        "tool": "Runic Scribe Slate (Aether-Grid Focus)",
+        "deck": "Runic Scribe Slate (Aether-Grid Focus)",
+        "armor": "Woven Leyline Duster (Enchanted Cloth, DR 1)",
+        "chest": "Woven Leyline Duster (Enchanted Cloth, DR 1)"
+    },
+    "equipped": {
+        "main_hand": "Aether-Etched MageTech Caster (Runic Firearm)",
+        "tool": "Runic Scribe Slate (Aether-Grid Focus)",
+        "deck": "Runic Scribe Slate (Aether-Grid Focus)",
+        "armor": "Woven Leyline Duster (Enchanted Cloth, DR 1)",
+        "chest": "Woven Leyline Duster (Enchanted Cloth, DR 1)"
+    },
+    "skills": {
+        "Mesh Exploitation": {
+            "mastery": 190,
+            "tier": "Journeyman",
+            "description": "Perceiving spatial seams and leylines.",
+            "milestones_unlocked": [
+                "Logic Buffer Exploit"
+            ]
+        },
+        "Stun-Pistol Marksmanship": {
+            "mastery": 95,
+            "tier": "Apprentice",
+            "description": "Discharging lightning runes from MageTech firearm.",
+            "milestones_unlocked": []
+        },
+        "Diagnostic Triage": {
+            "mastery": 110,
+            "tier": "Journeyman",
+            "description": "Channelling restorative aether-salves.",
+            "milestones_unlocked": [
+                "Patch Script v1.0"
+            ]
+        }
+    },
+    "abilities": [
+        "Aura Weakpoint Scan (-2 Enemy AC)",
+        "MageTech Stun-Arc Salvo (DC 13 CON save vs Stun)",
+        "Aether-Scrap Extraction (+25% salvage yield)"
+    ],
+    "stances": {
+        "overwatch_hacking": {
+            "name": "Leyline Overwatch",
+            "label": "👁️ Leyline Overwatch",
+            "tag": "[REN OVERWATCH]",
+            "tactical_effect": "-2 Enemy AC debuff to primary target via weakpoint telemetry.",
+            "desc": "Scans leylines and structural telemetry, debuffing target AC."
+        },
+        "suppression_fire": {
+            "name": "MageTech Arc Suppression",
+            "label": "⚡ MageTech Arc Suppression",
+            "tag": "[REN SUPPRESSION]",
+            "tactical_effect": "Discharges lightning-mana salvos; forces DC 13 CON save vs Staggered.",
+            "desc": "Suppresses targets with crackling lightning bolts."
+        },
+        "full_evasion": {
+            "name": "Aetheric Phase-Veil",
+            "label": "🌫️ Aetheric Phase-Veil",
+            "tag": "[REN EVASION]",
+            "tactical_effect": "Weaves spatial distortion cloak; completely immune to single-target attacks.",
+            "desc": "Blinks out of direct reality."
+        },
+        "utility_rigging": {
+            "name": "Arcane Artificing & Mending",
+            "label": "✨ Arcane Artificing & Mending",
+            "tag": "[REN UTILITY]",
+            "tactical_effect": "Restores +15 durability to worn equipment or scavenges bonus crystallite.",
+            "desc": "Channels mending runes into ally equipment."
+        }
+    },
+    "dual_tech_id": "runic_axe_storm",
+    "archetype": "MageTech Vanguard (Trapped 17yo Game Tester)",
+    "ac": 16,
+    "status": "Vigilant and operational",
+    "active_grafts": [
+        {
+            "name": "Aetheric Ocular Lens",
+            "slot": "Head",
+            "effect": "Darkvision, reveals arcane matrices & traps"
+        }
+    ],
+    "inventory": [
+        "Aether-Lock Carbine",
+        "Runic Vanguard Blade",
+        "Alchemical Haze Pellets"
+    ]
+}

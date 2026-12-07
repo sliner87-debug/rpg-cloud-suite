@@ -1,0 +1,104 @@
+{
+    "id": "companion_vesper_hollow",
+    "name": "Vesper",
+    "full_name": "Vesper Hollow",
+    "race": "Void-Touched Psion (Phrenic Telekineticist)",
+    "class": "Psion / Phrenic",
+    "title": "Awakened Phrenic Telekineticist",
+    "role": "Telekinetic Crowd Control, Psychic Armor-Bypass & Mental Ward Dampening",
+    "level": 3,
+    "hp": 30,
+    "max_hp": 30,
+    "ac": 14,
+    "weight_lbs": 132.0,
+    "stealth_penalty": 0,
+    "xp": 440,
+    "next_level_xp": 900,
+    "stance": "telekinetic_crush",
+    "morale": "Steady",
+    "affinity": 15,
+    "affinity_tier": "Acquaintance",
+    "recruited": true,
+    "active": false,
+    "avatar": "presets/Vesper Hollow.png",
+    "recruitment_location": "Pohatcong Gorge Overlook / Scotts Mountain Glitch-Faults",
+    "stats": {
+        "STR": 9,
+        "DEX": 14,
+        "CON": 13,
+        "INT": 20,
+        "WIS": 17,
+        "CHA": 14
+    },
+    "bio": "A former cognitive neuroscience doctoral candidate at Princeton who was inside an fMRI scanner when the Cardinal System initialized. The electromagnetic field collapsed into a Phrenic awakening, allowing her to crush steel girders with a thought or rip psychic spikes straight through a construct's logic core.",
+    "loadout": {
+        "main_hand": "fMRI Resonance Focus Ring (1d10+4 Psychic, Ignores Armor)",
+        "off_hand": "Orbiting Tungsten Shards (Telekinetic Projectiles)",
+        "armor": "Princeton Lab Coat & Neural Shunt Mantle (Cloth, DR 1, +2 INT)",
+        "chest": "Princeton Lab Coat & Neural Shunt Mantle (Cloth, DR 1, +2 INT)"
+    },
+    "equipped": {
+        "main_hand": "fMRI Resonance Focus Ring (1d10+4 Psychic, Ignores Armor)",
+        "off_hand": "Orbiting Tungsten Shards (Telekinetic Projectiles)",
+        "armor": "Princeton Lab Coat & Neural Shunt Mantle (Cloth, DR 1, +2 INT)",
+        "chest": "Princeton Lab Coat & Neural Shunt Mantle (Cloth, DR 1, +2 INT)"
+    },
+    "skills": {
+        "Psychokinetic Implosion": {
+            "mastery": 195,
+            "tier": "Journeyman",
+            "description": "Compressing local gravity and hurling heavy mass with pure thought.",
+            "milestones_unlocked": [
+                "Singularity Pull"
+            ]
+        },
+        "Mind Spike Precision": {
+            "mastery": 180,
+            "tier": "Journeyman",
+            "description": "Direct neural disruption that bypasses physical plating.",
+            "milestones_unlocked": [
+                "Logic Core Rupture"
+            ]
+        },
+        "Neural Dampening": {
+            "mastery": 160,
+            "tier": "Journeyman",
+            "description": "Shielding allied minds against cognitive stress, charm, and fear.",
+            "milestones_unlocked": [
+                "Serene Cortex"
+            ]
+        }
+    },
+    "abilities": [
+        "Mind Spike (2d10+4 Psychic DMG, Bypasses AC/DR)",
+        "Psychokinetic Implosion (Pulls enemies into 15ft cluster for Banki)",
+        "Neural Dampening (Party Immunity to Fear, Charm & Madness)",
+        "Telekinetic Barrier (+3 AC vs Ranged Projectiles)"
+    ],
+    "stances": {
+        "telekinetic_crush": {
+            "name": "Psychokinetic Implosion",
+            "label": "🌀 Psychokinetic Implosion",
+            "tag": "[VESPER TELEKINESIS]",
+            "tactical_effect": "Pulls enemies together into Banki's cleave arc and deals 2d10+4 Force/Psychic DMG (bypasses DR).",
+            "desc": "Gravity clustering and armor-piercing psychic burst."
+        },
+        "mind_spike_overdrive": {
+            "name": "High-Strain Mind Spike",
+            "label": "🧠 High-Strain Mind Spike",
+            "tag": "[VESPER PSIONICS]",
+            "tactical_effect": "Drills psychic lances directly into enemy cortexes for 3d8+5 true Psychic DMG and -2 Attack rolls.",
+            "desc": "Pure armor-bypassing mental assault."
+        },
+        "neural_dampening_ward": {
+            "name": "Neural Dampening Aegis",
+            "label": "🛡️ Neural Dampening Aegis",
+            "tag": "[VESPER WARD]",
+            "tactical_effect": "Deflects projectiles (+3 Ranged AC) and grants party immunity to Fear, Stun, and Cognitive Madness.",
+            "desc": "Mental & kinetic shielding."
+        }
+    },
+    "dual_tech_id": "gravity_singularity_crunch",
+    "dual_tech_name": "Vesper's Resonance Strike",
+    "behavior_prompt": "You are Vesper Hollow, a calm, enigmatic Phrenic Psion. Speak in measured, insightful tones. Offer to hurl enemies into Banki's cleave range using telekinesis, shield the party's minds from cosmic dread, and manage your Psi-Strain carefully."
+}

@@ -1,0 +1,95 @@
+{
+    "id": "companion_nyssa",
+    "name": "Nyssa Thorn-Weft",
+    "class": "Primal Shapeshifter / Beast-Warden",
+    "title": "Primal Shapeshifter / Beast-Warden",
+    "role": "Fluid Form-Shifting (Sabre-Cat Pounce DPS / Cave-Bear Fortitude)",
+    "level": 3,
+    "hp": 38,
+    "max_hp": 38,
+    "xp": 450,
+    "next_level_xp": 900,
+    "stance": "cat_pounce",
+    "morale": "Steady",
+    "affinity": 25,
+    "affinity_tier": "Acquaintance",
+    "recruited": false,
+    "active": false,
+    "recruitment_location": "Delaware Water Gap Wolf Den (X:32, Y:30)",
+    "recruitment_requirements": {
+        "min_level": 3,
+        "col_cost": 0,
+        "skill_check": "Survival 120 or Animal Empathy",
+        "description": "Tame or cure the infected Alpha Dire-Wolf pack leader alongside Nyssa."
+    },
+    "bio": "A beast-kin felis shapeshifter who flows between a deadly stealth sabre-cat and an armored, raging cave-bear.",
+    "loadout": {
+        "main_hand": "Obsidian Claw-Gauntlets (1d8+3 Slashing + Bleed)",
+        "off_hand": "Obsidian Claw-Gauntlets (1d8+3 Slashing)",
+        "armor": "Living Bramble Armor (DR 2, Thorns)",
+        "chest": "Living Bramble Armor (DR 2, Thorns)"
+    },
+    "equipped": {
+        "main_hand": "Obsidian Claw-Gauntlets (1d8+3 Slashing + Bleed)",
+        "off_hand": "Obsidian Claw-Gauntlets (1d8+3 Slashing)",
+        "armor": "Living Bramble Armor (DR 2, Thorns)",
+        "chest": "Living Bramble Armor (DR 2, Thorns)"
+    },
+    "skills": {
+        "Primal Shapeshifting": {
+            "mastery": 270,
+            "tier": "Adept",
+            "description": "Metamorphic biology into apex predators.",
+            "milestones_unlocked": [
+                "Feline Quickstep",
+                "Ursine Thickhide",
+                "Predator Instinct"
+            ]
+        },
+        "Bramble Entanglement": {
+            "mastery": 200,
+            "tier": "Journeyman",
+            "description": "Summoning thorny vines from soil.",
+            "milestones_unlocked": [
+                "Grasping Roots"
+            ]
+        },
+        "Predator Tracking": {
+            "mastery": 220,
+            "tier": "Journeyman",
+            "description": "Scenting prey and tracking blood trails.",
+            "milestones_unlocked": [
+                "Blood Scent"
+            ]
+        }
+    },
+    "abilities": [
+        "Sabre-Cat Pounce (3d8 Slashing + Knocks Prone + Bleed)",
+        "Cave-Bear Roar (Gains +25 Temporary HP + Taunts)",
+        "Thorn Bramble Spikes (Entangles foes, 1d8 Piercing/turn)"
+    ],
+    "stances": {
+        "cat_pounce": {
+            "name": "Sabre-Cat Pounce",
+            "label": "🐆 Sabre-Cat Pounce",
+            "tag": "[NYSSA POUNCE]",
+            "tactical_effect": "Pounces on vulnerable targets dealing 2d8+5 Slashing DMG and inflicting severe Bleed (8 DMG/turn).",
+            "desc": "High critical burst mode."
+        },
+        "bear_form": {
+            "name": "Bear-Form Fortitude",
+            "label": "🐻 Bear Fortitude",
+            "tag": "[NYSSA BEAR]",
+            "tactical_effect": "Shifts into giant cave-bear; gains +20 Temp HP, DR 3, and forces hostiles to focus on her.",
+            "desc": "Tanking form."
+        },
+        "bramble_trap": {
+            "name": "Bramble Entangle",
+            "label": "🌿 Bramble Entangle",
+            "tag": "[NYSSA ROOTS]",
+            "tactical_effect": "Summons living briars that root up to 2 enemies in place for 1 turn, preventing movement.",
+            "desc": "Area crowd control."
+        }
+    },
+    "dual_tech_id": "pack_hunt_ambush"
+}

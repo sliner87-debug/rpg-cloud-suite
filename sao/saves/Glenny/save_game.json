@@ -1,0 +1,165 @@
+{
+    "player": {
+        "name": "Glenny",
+        "gender": "Non-Binary",
+        "level": 1,
+        "xp": 0,
+        "hp": 110,
+        "max_hp": 110,
+        "combat_resource": {
+            "name": "Anomaly Resonance",
+            "max": 100,
+            "current": 0,
+            "type": "resonance"
+        },
+        "free_attribute_points": 0,
+        "col": 100,
+        "race": "Pure Human",
+        "lineage_key": "pure_human",
+        "lifestyle": "desk_bound",
+        "size_category": "Medium",
+        "height_in": 69.0,
+        "height_formatted": "5'9\"",
+        "weight_lbs": 170.0,
+        "space_ft": 5.0,
+        "reach_ft": 5.0,
+        "physical": {
+            "height_cm": 175,
+            "height_in": 69.0,
+            "height_formatted": "5'9\"",
+            "weight_kg": 77,
+            "weight_lbs": 170.0,
+            "age": 20,
+            "size": "Medium",
+            "age_category": "Prime",
+            "stat_modifiers": {}
+        },
+        "class": "Pathless (Freeform Anomaly)",
+        "class_key": "pathless",
+        "favored_skills": [
+            "Universal Versatility"
+        ],
+        "native_armor": [
+            "Adaptive"
+        ],
+        "stats": {
+            "STR": 12,
+            "DEX": 12,
+            "CON": 13,
+            "INT": 17,
+            "WIS": 17,
+            "CHA": 15
+        },
+        "skills": {
+            "Magi-Tech Hacking": {
+                "mastery": 90,
+                "tier": "Novice",
+                "description": "Bypassing arcane firewalls, terminal encryption, and logic wards.",
+                "milestones_unlocked": [
+                    50
+                ]
+            },
+            "Aether-Circuit Query": {
+                "mastery": 65,
+                "tier": "Novice",
+                "description": "Tracing leyline data flows and construct signal routing.",
+                "milestones_unlocked": [
+                    50
+                ]
+            }
+        },
+        "spells": [],
+        "feats": [
+            "Tenacious Will: +10% bonus experience gain from all combat and discovery actions.",
+            "Versatile Conditioning: +1 additional starting Feat slot.",
+            "Logic Probe (Passive): Enhanced perception when analyzing corrupted terminals, cyber-doors, and security subroutines.",
+            "Adaptive Weapon Mastery",
+            "Unshackled Potential",
+            "Analytical Hyper-Focus",
+            "Relic Attunement (Earth Smartphone (99% Battery, No Signal)): Psychological Anchor: Gazing at family photos during a short rest cures 1 level of cognitive stress / psychological despair and provides advantage on the next saving throw against cosmic madness or horror. Emergency Lumens: Emits a 20ft cone of LED light without open flame. Encrypted Cache: Once per day, querying offline notes grants +2 on an INT check regarding pre-collapse Earth history or engineering. Battery drains 1% per 10 active uses (99 charges total; cannot recharge until MageTech dynamo power is discovered)."
+        ],
+        "racial_abilities": [
+            "Tenacious Will: +10% bonus experience gain from all combat and discovery actions.",
+            "Versatile Conditioning: +1 additional starting Feat slot."
+        ],
+        "inventory": [
+            {
+                "name": "Earth Smartphone (99% Battery, No Signal)",
+                "rarity": "Unique",
+                "category": "Psychological Anchor & Illuminator",
+                "durability": 99,
+                "max_durability": 100,
+                "qty": 1,
+                "desc": "A personal flagship smartphone with a spiderweb fracture across the Gorilla Glass screen. Held in an otterbox case, it displays 99% battery, zero cellular bars, and the offline calendar locked onto the final afternoon before the Rift collapse. Its memory stores unread text messages from family ('Where are you? Dinner is cold'), offline music playlists, photos of pets, and an encrypted corporate employee app.",
+                "mechanics": "Psychological Anchor: Gazing at family photos during a short rest cures 1 level of cognitive stress / psychological despair and provides advantage on the next saving throw against cosmic madness or horror. Emergency Lumens: Emits a 20ft cone of LED light without open flame. Encrypted Cache: Once per day, querying offline notes grants +2 on an INT check regarding pre-collapse Earth history or engineering. Battery drains 1% per 10 active uses (99 charges total; cannot recharge until MageTech dynamo power is discovered)."
+            },
+            {
+                "name": "Rusted Iron Sword",
+                "rarity": "Common",
+                "durability": 45,
+                "max_durability": 50,
+                "qty": 1,
+                "desc": "Starting Grade 1 weapon (Rusted Iron Sword)."
+            },
+            {
+                "name": "Bottled Water",
+                "rarity": "Common",
+                "durability": 1,
+                "max_durability": 1,
+                "qty": 2,
+                "desc": "Clean, sealed drinking water from before the collapse."
+            },
+            {
+                "name": "Survival Rations",
+                "rarity": "Common",
+                "durability": 1,
+                "max_durability": 1,
+                "qty": 2,
+                "desc": "Vacuum-sealed nutrient paste and dried trail mix."
+            }
+        ],
+        "equipped": {
+            "head": "None",
+            "chest": "Threadbare Scavenger Tunic",
+            "main_hand": "Rusted Iron Sword",
+            "off_hand": "None",
+            "accessory": "None"
+        },
+        "gear_durability": {
+            "head": {
+                "cur": 50,
+                "max": 50
+            },
+            "chest": {
+                "cur": 100,
+                "max": 100
+            },
+            "main_hand": {
+                "cur": 45,
+                "max": 50
+            },
+            "off_hand": {
+                "cur": 0,
+                "max": 0
+            },
+            "accessory": {
+                "cur": 100,
+                "max": 100
+            }
+        },
+        "quests": [],
+        "location": "Sector 1 Safe-Zone: Washington Borough, NJ",
+        "companions": {},
+        "is_paused": false,
+        "start_tutorial": true,
+        "chimera_choices": null
+    },
+    "messages": [
+        {
+            "role": "system",
+            "content": "### \u26a1 CARDINAL SYSTEM INITIALIZATION // LINK START\n\n**Subject Identification:** `Glenny`\n**Genetic Lineage:** `Pure Human` | **Combat Doctrine:** `Pathless (Freeform Anomaly)`\n**Biometric Vital Signs:** `110/110 HP` | **Current Grid:** `Sector 1 Safe-Zone: Washington Borough, NJ`\n\nNeural bridge synchronization confirmed at 99.8% fidelity. The Aetheric Overlay has integrated your biometric parameters into the planetary matrix. Logout interface: **UNAVAILABLE**. All vital damage is persistent. Survive, adapt, and claim your destiny.",
+            "image_path": null
+        }
+    ],
+    "last_saved": 1793663314.2025483
+}

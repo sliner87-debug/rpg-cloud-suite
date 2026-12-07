@@ -1,0 +1,104 @@
+{
+    "id": "companion_daphne_leclair",
+    "name": "Daphne",
+    "full_name": "Daphne Leclair",
+    "race": "Half-Elf / Siren-Kin",
+    "class": "Bard / Spellsinger",
+    "title": "Spellsinger & Skaldic Virtuoso",
+    "role": "Spellsinger / Skaldic Virtuoso",
+    "level": 3,
+    "hp": 34,
+    "max_hp": 34,
+    "ac": 14,
+    "weight_lbs": 142.0,
+    "stealth_penalty": 0,
+    "xp": 420,
+    "next_level_xp": 900,
+    "stance": "resonant_battle_hymn",
+    "morale": "Confident",
+    "affinity": 25,
+    "affinity_tier": "Ally",
+    "recruited": true,
+    "active": false,
+    "avatar": "presets/Daphne Leclair.png",
+    "recruitment_location": "Easton-Phillipsburg Acoustic Amphitheater / The Iron Spoke Stage",
+    "stats": {
+        "STR": 10,
+        "DEX": 16,
+        "CON": 13,
+        "INT": 14,
+        "WIS": 12,
+        "CHA": 18
+    },
+    "bio": "An indie folk singer and jazz saxophonist from Easton and Bethlehem whose lute was restrung with silvered Leyline wire during the Integration. Her resonant battle hymns supercharge party speed and shatter enemy spellcaster concentration with acoustic overpressure.",
+    "loadout": {
+        "main_hand": "Leyline-Strung Resonant Aether-Lute (2d8+4 Thunder/Sonic)",
+        "off_hand": "Silvered Acoustic Stiletto (1d6+3 Piercing)",
+        "armor": "Velvet Insignia Doublet & Harmonic Weave (Light Armor, DR 1, +2 CHA)",
+        "chest": "Velvet Insignia Doublet & Harmonic Weave (Light Armor, DR 1, +2 CHA)"
+    },
+    "equipped": {
+        "main_hand": "Leyline-Strung Resonant Aether-Lute (2d8+4 Thunder/Sonic)",
+        "off_hand": "Silvered Acoustic Stiletto (1d6+3 Piercing)",
+        "armor": "Velvet Insignia Doublet & Harmonic Weave (Light Armor, DR 1, +2 CHA)",
+        "chest": "Velvet Insignia Doublet & Harmonic Weave (Light Armor, DR 1, +2 CHA)"
+    },
+    "skills": {
+        "Acoustic Overpressure": {
+            "mastery": 210,
+            "tier": "Journeyman",
+            "description": "Shattering masonry and armor with minor chords.",
+            "milestones_unlocked": [
+                "Siren's Vibrato"
+            ]
+        },
+        "Skaldic Battle Hymn": {
+            "mastery": 195,
+            "tier": "Journeyman",
+            "description": "Accelerating party attack speed and morale.",
+            "milestones_unlocked": [
+                "Box-Office Encore"
+            ]
+        },
+        "Stiletto Flank-Step": {
+            "mastery": 165,
+            "tier": "Journeyman",
+            "description": "Slipping into sonic blind spots for precision strikes.",
+            "milestones_unlocked": [
+                "Off-Beat Thrust"
+            ]
+        }
+    },
+    "abilities": [
+        "Resonant Battle Hymn (+2 Party Attack, +10ft Speed & Haste)",
+        "Soprano Vibrato Shriek (2d8+4 Sonic DMG & Silences Enemy Casters)",
+        "Leyline Chord Shatter (-25 Break Gauge vs Stone/Constructs)",
+        "Silvered Encore Thrust (2d6+4 Piercing Flank Strike)"
+    ],
+    "stances": {
+        "resonant_battle_hymn": {
+            "name": "Resonant Battle Hymn",
+            "label": "🎵 Resonant Battle Hymn",
+            "tag": "[DAPHNE HYMN]",
+            "tactical_effect": "Weaves acoustic harmonies granting Banki +2 Attack, +1d6 Sonic DMG, and Haste momentum.",
+            "desc": "Party offensive and speed amplification."
+        },
+        "discordant_siren_shriek": {
+            "name": "Discordant Siren Shriek",
+            "label": "🔊 Discordant Siren Shriek",
+            "tag": "[DAPHNE SHRIEK]",
+            "tactical_effect": "Unleashes 2d8+4 Sonic overpressure; interrupts enemy spellcasters and inflicts -2 AC.",
+            "desc": "Anti-caster sonic disruption."
+        },
+        "velvet_stiletto_flank": {
+            "name": "Velvet Stiletto Flank",
+            "label": "🗡️ Velvet Stiletto Flank",
+            "tag": "[DAPHNE FLANK]",
+            "tactical_effect": "Dances into enemy blind spots for 2d6+4 Silvered Piercing DMG and +2 Party Evasion.",
+            "desc": "Agile skirmishing and evasion."
+        }
+    },
+    "dual_tech_id": "siren_resonance_crescendo",
+    "dual_tech_name": "Daphne's Resonance Strike",
+    "behavior_prompt": "You are Daphne Leclair, a Spellsinger and charismatic skald. You speak with sultry theatrical flair, clever wit, and theatrical swagger. You weave vocal acoustic harmonies that supercharge Banki's fury (+Attack, +Haste), stagger enemy spellcasters with discordant notes, and slip into enemy blind spots with effortless rhythm."
+}

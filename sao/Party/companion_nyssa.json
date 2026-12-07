@@ -1,0 +1,104 @@
+{
+    "id": "companion_nyssa_thorn_weft",
+    "name": "Nyssa",
+    "full_name": "Nyssa Thorn-Weft",
+    "race": "Beast-Kin Felis / Aether-Prowler",
+    "class": "Druid / Primal Shapeshifter",
+    "title": "Primal Shapeshifter & Beast-Warden",
+    "role": "Primal Shapeshifter / Beast-Warden",
+    "level": 3,
+    "hp": 42,
+    "max_hp": 42,
+    "ac": 14,
+    "weight_lbs": 154.0,
+    "stealth_penalty": 0,
+    "xp": 445,
+    "next_level_xp": 900,
+    "stance": "sabre_panther_pounce",
+    "morale": "Fierce",
+    "affinity": 20,
+    "affinity_tier": "Acquaintance",
+    "recruited": true,
+    "active": false,
+    "avatar": "presets/Nyssa Thorn-Weft.png",
+    "recruitment_location": "Delaware Water Gap Deep Ravines / Wolf Sanctuary Ruins",
+    "stats": {
+        "STR": 16,
+        "DEX": 18,
+        "CON": 16,
+        "INT": 10,
+        "WIS": 16,
+        "CHA": 11
+    },
+    "bio": "A feral Beast-Kin Felis prowler from the Delaware Water Gap whose flesh flows between a midnight sabre-panther and a towering armored cave-bear. Fights alongside Banki as an apex packmate.",
+    "loadout": {
+        "main_hand": "Retractable Obsidian Talons & Sabre-Fangs (2d8+4 Slashing/Bleed)",
+        "off_hand": "Appalachian Totem Marrow-Wrap (Primal Shift Catalyst)",
+        "armor": "Predator's Phase-Hide Pelt (Natural Armor, DR 2, +10ft Speed)",
+        "chest": "Predator's Phase-Hide Pelt (Natural Armor, DR 2, +10ft Speed)"
+    },
+    "equipped": {
+        "main_hand": "Retractable Obsidian Talons & Sabre-Fangs (2d8+4 Slashing/Bleed)",
+        "off_hand": "Appalachian Totem Marrow-Wrap (Primal Shift Catalyst)",
+        "armor": "Predator's Phase-Hide Pelt (Natural Armor, DR 2, +10ft Speed)",
+        "chest": "Predator's Phase-Hide Pelt (Natural Armor, DR 2, +10ft Speed)"
+    },
+    "skills": {
+        "Primal Morph-Weaving": {
+            "mastery": 225,
+            "tier": "Journeyman",
+            "description": "Instantaneous shifting between Sabre-Panther and Cave-Bear forms.",
+            "milestones_unlocked": [
+                "Fluid Predator Shift"
+            ]
+        },
+        "Jugular Pounce Ambush": {
+            "mastery": 195,
+            "tier": "Journeyman",
+            "description": "Leaping 30ft to pin and lacerate enemy throats.",
+            "milestones_unlocked": [
+                "Obsidian Arterials"
+            ]
+        },
+        "Ursine Pack-Roar": {
+            "mastery": 170,
+            "tier": "Journeyman",
+            "description": "Drawing enemy aggro and fortifying hide thickness.",
+            "milestones_unlocked": [
+                "Cave-Bear Bulwark"
+            ]
+        }
+    },
+    "abilities": [
+        "Sabre-Panther Jugular Pounce (2d10+4 Slashing + 2d6 Bleed & Prone)",
+        "Cave-Bear Ursine Maul (Taunts enemies, +20 Temp HP & -25 Break Gauge)",
+        "Apex Pack-Hunt Howl (Grants Banki & Party Advantage on Melee Attacks)",
+        "Anti-Tech Feral Shred (Bonus +2d8 DMG vs Drones & Constructs)"
+    ],
+    "stances": {
+        "sabre_panther_pounce": {
+            "name": "Midnight Sabre-Panther Form",
+            "label": "🐆 Midnight Sabre-Panther Form",
+            "tag": "[NYSSA PANTHER]",
+            "tactical_effect": "Pounces on exposed throats for 2d10+4 Slashing DMG + severe Bleed and +15% Crit Chance.",
+            "desc": "High-speed bleed and critical strike form."
+        },
+        "cave_bear_maul": {
+            "name": "Armored Cave-Bear Form",
+            "label": "🐻 Armored Cave-Bear Form",
+            "tag": "[NYSSA BEAR]",
+            "tactical_effect": "Shifts into a 900-lb cave-bear (+3 DR, +20 Temp HP), taunting enemies and pinning heavy threats.",
+            "desc": "Heavy primal tanking and crowd control."
+        },
+        "apex_pack_prowl": {
+            "name": "Apex Pack-Bond Prowl",
+            "label": "🐾 Apex Pack-Bond Prowl",
+            "tag": "[NYSSA PACK]",
+            "tactical_effect": "Flanks in tandem with Banki; grants Banki Pack Tactics (+3 Hit, +1d8 Slashing DMG).",
+            "desc": "Coordinated pack-alpha flanking."
+        }
+    },
+    "dual_tech_id": "apex_predator_savagery",
+    "dual_tech_name": "Nyssa's Resonance Strike",
+    "behavior_prompt": "You are Nyssa Thorn-Weft, a feral beast-kin shapeshifter. You speak with guttural predator rhythm, growls, and sharp feline wit. You fight at Banki's side as a loyal packmate, shifting forms on the fly to tear throats, pounce on spellcasters, and pin down heavy threats."
+}

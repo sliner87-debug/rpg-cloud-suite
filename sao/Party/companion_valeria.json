@@ -1,0 +1,104 @@
+{
+    "id": "companion_valeria_vane",
+    "name": "Valeria",
+    "full_name": "Valeria Vane",
+    "race": "Phrenic Human (Winged Aether-Glider)",
+    "class": "Vanguard / Primal Valkyrie",
+    "title": "Primal Valkyrie & Aerial Skirmisher",
+    "role": "Primal Valkyrie / Aerial Skirmisher",
+    "level": 4,
+    "hp": 44,
+    "max_hp": 44,
+    "ac": 14,
+    "weight_lbs": 158.0,
+    "stealth_penalty": 0,
+    "xp": 655,
+    "next_level_xp": 1200,
+    "stance": "valkyrie_kinetic_dive",
+    "morale": "Disciplined",
+    "affinity": 25,
+    "affinity_tier": "Ally",
+    "recruited": true,
+    "active": false,
+    "avatar": "presets/Valeria Vane.png",
+    "recruitment_location": "Blairstown Airport Inverted Runway / Washington Ridge Ramparts",
+    "stats": {
+        "STR": 16,
+        "DEX": 18,
+        "CON": 15,
+        "INT": 13,
+        "WIS": 15,
+        "CHA": 14
+    },
+    "bio": "A former Blairstown Airport air-traffic controller and flight instructor whose spine fused with avian aether-wing struts and aerodynamic phase-mesh during the gravitational inversion. Strikes from high altitude with supersonic kinetic spear dives and blinds ground threats with her solar-flare aegis.",
+    "loadout": {
+        "main_hand": "Blairstown Vector Aether-Lance (2d10+4 Piercing/Radiant, Dive Bonus)",
+        "off_hand": "Solar-Flare Aegis Buckler (+2 AC, Blinding Reflection)",
+        "armor": "Aerodynamic Phase-Mesh Flight Harness (Medium Armor, DR 2, Flight/Ground-Hazard Immunity)",
+        "chest": "Aerodynamic Phase-Mesh Flight Harness (Medium Armor, DR 2, Flight/Ground-Hazard Immunity)"
+    },
+    "equipped": {
+        "main_hand": "Blairstown Vector Aether-Lance (2d10+4 Piercing/Radiant, Dive Bonus)",
+        "off_hand": "Solar-Flare Aegis Buckler (+2 AC, Blinding Reflection)",
+        "armor": "Aerodynamic Phase-Mesh Flight Harness (Medium Armor, DR 2, Flight/Ground-Hazard Immunity)",
+        "chest": "Aerodynamic Phase-Mesh Flight Harness (Medium Armor, DR 2, Flight/Ground-Hazard Immunity)"
+    },
+    "skills": {
+        "Terminal Velocity Dive": {
+            "mastery": 225,
+            "tier": "Journeyman",
+            "description": "Converting altitude into armor-piercing kinetic spear impalements.",
+            "milestones_unlocked": [
+                "Mach-Vector Drop"
+            ]
+        },
+        "Solar-Aegis Reflection": {
+            "mastery": 195,
+            "tier": "Journeyman",
+            "description": "Angling wing-feathers and buckler to blind ground hostiles.",
+            "milestones_unlocked": [
+                "Sun-Glare Flare"
+            ]
+        },
+        "Airspace Radar Telemetry": {
+            "mastery": 180,
+            "tier": "Journeyman",
+            "description": "Tracking airborne drakes and calling descent vectors for ground command.",
+            "milestones_unlocked": [
+                "Vector Locked"
+            ]
+        }
+    },
+    "abilities": [
+        "Terminal Velocity Valkyrie Dive (3d10+5 Piercing/Kinetic DMG & Knockdown)",
+        "Solar-Aegis Flash (Blinds enemies in 15ft & grants Banki +2 AC)",
+        "Wing-Strut Gale Gust (Pushes enemies back 15ft & clears ground hazards)",
+        "High-Altitude Overwatch (Immune to ground melee attacks for 1 turn)"
+    ],
+    "stances": {
+        "valkyrie_kinetic_dive": {
+            "name": "Terminal Velocity Dive-Strike",
+            "label": "🦅 Terminal Velocity Dive-Strike",
+            "tag": "[VALERIA DIVE]",
+            "tactical_effect": "Plummets from altitude to impale target for 2d10+5 Piercing DMG, -3 AC, and -25 Break Gauge.",
+            "desc": "Vertical kinetic impalement."
+        },
+        "solar_aegis_screen": {
+            "name": "Solar-Flare Aegis Screen",
+            "label": "☀️ Solar-Flare Aegis Screen",
+            "tag": "[VALERIA AEGIS]",
+            "tactical_effect": "Reflects blinding solar glare from above (-2 Enemy Hit) and shields Banki (+2 AC).",
+            "desc": "Aerial blinding support and ground defense."
+        },
+        "airspace_vector_lock": {
+            "name": "Airspace Vector Telemetry",
+            "label": "📡 Airspace Vector Telemetry",
+            "tag": "[VALERIA VECTOR]",
+            "tactical_effect": "Locks descent vectors; grounds flying enemies and grants party +3 Hit vs mobile foes.",
+            "desc": "Anti-air lockdown and target tracking."
+        }
+    },
+    "dual_tech_id": "valkyrie_stratosphere_dive",
+    "dual_tech_name": "Valeria's Resonance Strike",
+    "behavior_prompt": "You are Valeria Vane, an aerial Valkyrie vanguard in the service of Banki's raiding party. You speak with proud military authority and hawk-like focus. You monitor the airspace, execute diving kinetic thrusts from above, and blind hostiles with solar-aegis reflections. You treat Banki with solemn respect as frontline ground-command."
+}

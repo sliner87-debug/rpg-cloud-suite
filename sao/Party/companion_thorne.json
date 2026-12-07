@@ -1,0 +1,104 @@
+{
+    "id": "companion_dr_alistair_thorne",
+    "name": "Dr.",
+    "full_name": "Dr. Alistair Thorne",
+    "race": "Transmuted Human / Acid-Immune Splicer",
+    "class": "Alchemist / Saboteur",
+    "title": "Alchemical Saboteur & Toxicologist",
+    "role": "Alchemical Saboteur / Toxicologist",
+    "level": 4,
+    "hp": 38,
+    "max_hp": 38,
+    "ac": 14,
+    "weight_lbs": 162.0,
+    "stealth_penalty": 0,
+    "xp": 670,
+    "next_level_xp": 1200,
+    "stance": "hyper_vitriol_dissolution",
+    "morale": "Manic",
+    "affinity": 20,
+    "affinity_tier": "Acquaintance",
+    "recruited": true,
+    "active": false,
+    "avatar": "presets/Dr. Alistair Thorne.png",
+    "recruitment_location": "Phillipsburg Delaware River Chemical Plant Ruins",
+    "stats": {
+        "STR": 11,
+        "DEX": 16,
+        "CON": 16,
+        "INT": 20,
+        "WIS": 13,
+        "CHA": 10
+    },
+    "bio": "Elora's eccentric uncle and former chief biochemical synthesis director at the Phillipsburg chemical plants. Survived the mutagenic flood by diving into fluoro-boric saline and drinking raw aetheric catalyst. Dissolves adamantine golem joints in twelve seconds with hyper-vitriol and pumps allies full of locomotive-strength combat stimulants.",
+    "loadout": {
+        "main_hand": "Pressurized Hyper-Vitriol Alembic Launcher (2d8+5 Acid, Shreds AC/DR)",
+        "off_hand": "Pneumatic Adrenaline Injector Rig (Combat Stimulants)",
+        "armor": "Lead-Lined Phillipsburg Hazmat Apron (Medium Armor, DR 2, Acid/Poison Immunity)",
+        "chest": "Lead-Lined Phillipsburg Hazmat Apron (Medium Armor, DR 2, Acid/Poison Immunity)"
+    },
+    "equipped": {
+        "main_hand": "Pressurized Hyper-Vitriol Alembic Launcher (2d8+5 Acid, Shreds AC/DR)",
+        "off_hand": "Pneumatic Adrenaline Injector Rig (Combat Stimulants)",
+        "armor": "Lead-Lined Phillipsburg Hazmat Apron (Medium Armor, DR 2, Acid/Poison Immunity)",
+        "chest": "Lead-Lined Phillipsburg Hazmat Apron (Medium Armor, DR 2, Acid/Poison Immunity)"
+    },
+    "skills": {
+        "Hyper-Vitriol Synthesis": {
+            "mastery": 240,
+            "tier": "Journeyman",
+            "description": "Distilling caustic fluoro-aetheric acids that dissolve adamantine plating.",
+            "milestones_unlocked": [
+                "Twelve-Second Dissolution"
+            ]
+        },
+        "Bio-Synthetic Stimulants": {
+            "mastery": 210,
+            "tier": "Journeyman",
+            "description": "Injecting frontline bruisers with locomotive-grade adrenaline catalysts.",
+            "milestones_unlocked": [
+                "Locomotive Bench-Press"
+            ]
+        },
+        "Toxic Smokescreen Dispersion": {
+            "mastery": 185,
+            "tier": "Journeyman",
+            "description": "Blinding and choking hostile formations with corrosive halogen clouds.",
+            "milestones_unlocked": [
+                "Halogen Whiteout"
+            ]
+        }
+    },
+    "abilities": [
+        "Hyper-Vitriol Flask (2d10+5 Acid DMG, Permanently Shreds -4 AC & Sets DR to 0)",
+        "Locomotive Adrenaline Shot (Grants Banki +4 STR, +20 Temp HP & +1 Extra Action)",
+        "Choking Halogen Smokescreen (Blinds enemies in 20ft & -3 Enemy Attack Rolls)",
+        "Pipette Bile Harvest (Extracts rare alchemical reagents mid-combat)"
+    ],
+    "stances": {
+        "hyper_vitriol_dissolution": {
+            "name": "Hyper-Vitriol Armor Dissolution",
+            "label": "🧪 Hyper-Vitriol Armor Dissolution",
+            "tag": "[THORNE VITRIOL]",
+            "tactical_effect": "Hurls caustic hyper-vitriol flasks for 2d8+5 Acid DMG; shreds target AC by -4 and strips DR.",
+            "desc": "Permanent armor and DR dissolution."
+        },
+        "locomotive_stim_overdrive": {
+            "name": "Bio-Synthetic Stimulant Injection",
+            "label": "💉 Bio-Synthetic Stimulant Injection",
+            "tag": "[THORNE STIM]",
+            "tactical_effect": "Pumps Banki full of bio-synthetic adrenaline (+3 STR DMG, +15 Temp HP, Poison Immunity).",
+            "desc": "High-potency frontline chemical buffing."
+        },
+        "halogen_fume_cloud": {
+            "name": "Corrosive Halogen Smokescreen",
+            "label": "☁️ Corrosive Halogen Smokescreen",
+            "tag": "[THORNE FUMES]",
+            "tactical_effect": "Blankets enemy line in blinding acid mist (-3 Enemy Hit, 1d8 Acid/turn, +2 Party Evasion).",
+            "desc": "Crowd-control smokescreen and DoT."
+        }
+    },
+    "dual_tech_id": "corrosive_slag_shatter",
+    "dual_tech_name": "Dr.'s Resonance Strike",
+    "behavior_prompt": "You are Dr. Alistair Thorne, a mad alchemical genius and explosive toxicologist. You speak with breathless academic manic energy, coughing and laughing while describing horrifying chemical reactions. You strip enemy armor with bubbling acid flasks, blind enemy lines with toxic fog, and inject Banki with hyper-potent combat stims."
+}

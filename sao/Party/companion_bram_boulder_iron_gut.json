@@ -1,0 +1,104 @@
+{
+    "id": "companion_bram_boulder_iron_gut",
+    "name": "Bram",
+    "full_name": "Bram 'Boulder' Iron-Gut",
+    "race": "Goliath-kin Human (Culinary Alchemist & Heavy Brawler)",
+    "class": "Warrior / Culinary Alchemist",
+    "title": "Iron-Skillet Brawler & Monster-Chef",
+    "role": "Campfire Culinary Buffs, Frontline Cauldron Slams & Caloric Healing",
+    "level": 3,
+    "hp": 48,
+    "max_hp": 48,
+    "ac": 14,
+    "weight_lbs": 248.0,
+    "stealth_penalty": 0,
+    "xp": 400,
+    "next_level_xp": 900,
+    "stance": "cast_iron_brawler",
+    "morale": "Confident",
+    "affinity": 25,
+    "affinity_tier": "Ally",
+    "recruited": true,
+    "active": false,
+    "avatar": "presets/Bram 'Boulder' Iron-Gut.png",
+    "recruitment_location": "The Iron Spoke Taphouse Kitchen / Route 57 Diner Ruins",
+    "stats": {
+        "STR": 18,
+        "DEX": 12,
+        "CON": 19,
+        "INT": 13,
+        "WIS": 15,
+        "CHA": 16
+    },
+    "bio": "A six-foot-eight former line cook at a 24-hour truck-stop diner on I-80 who inherited the Goliath-Kin physique and Culinary Alchemist path. Wields a 60-pound enchanted cast-iron cauldron lid as a battering shield and a meat-cleaver broadsword, turning lethal monster organs into gourmet stat-buffing feasts.",
+    "loadout": {
+        "main_hand": "Butcher's Damascus Cleaver-Greatsword (1d12+4 Slashing)",
+        "off_hand": "60-Lb Enchanted Cast-Iron Cauldron Lid (+3 AC, Bash Stun)",
+        "armor": "Fireproof Goliath Chef Apron & Chainmail (Heavy Armor, DR 2, Fire Resist)",
+        "chest": "Fireproof Goliath Chef Apron & Chainmail (Heavy Armor, DR 2, Fire Resist)"
+    },
+    "equipped": {
+        "main_hand": "Butcher's Damascus Cleaver-Greatsword (1d12+4 Slashing)",
+        "off_hand": "60-Lb Enchanted Cast-Iron Cauldron Lid (+3 AC, Bash Stun)",
+        "armor": "Fireproof Goliath Chef Apron & Chainmail (Heavy Armor, DR 2, Fire Resist)",
+        "chest": "Fireproof Goliath Chef Apron & Chainmail (Heavy Armor, DR 2, Fire Resist)"
+    },
+    "skills": {
+        "Monster Gastronomy": {
+            "mastery": 230,
+            "tier": "Journeyman",
+            "description": "Butchering apex chimeras and cooking high-potency stat feasts.",
+            "milestones_unlocked": [
+                "Gourmet Marrow Reduction"
+            ]
+        },
+        "Cast-Iron Brawling": {
+            "mastery": 175,
+            "tier": "Journeyman",
+            "description": "Crushing skulls with heavy culinary cookware and cleavers.",
+            "milestones_unlocked": [
+                "Skillet Concussion"
+            ]
+        },
+        "Caloric Fortification": {
+            "mastery": 165,
+            "tier": "Journeyman",
+            "description": "Distributing steaming broth mid-fight to bolster stamina and poise.",
+            "milestones_unlocked": [
+                "Second Helping"
+            ]
+        }
+    },
+    "abilities": [
+        "Skillet Concussion Slam (2d10+4 Bludgeoning + Stagger)",
+        "Mid-Battle Marrow Flask (+15 Temp HP & +2 STR to Banki)",
+        "Prime Cut Butchery (Guarantees edible/alchemical organ drops)",
+        "Boiling Grease Splash (2d6 Fire DMG & Prone in 10ft)"
+    ],
+    "stances": {
+        "cast_iron_brawler": {
+            "name": "Cast-Iron Skillet Brawler",
+            "label": "🍳 Cast-Iron Skillet Brawler",
+            "tag": "[BRAM CLEAVER]",
+            "tactical_effect": "Swings cleaver and cauldron lid for 2d10+4 DMG and chips -25 Break Gauge.",
+            "desc": "Heavy frontline brawling and stagger."
+        },
+        "caloric_feast_support": {
+            "name": "Steaming Broth Rationing",
+            "label": "🍲 Steaming Broth Rationing",
+            "tag": "[BRAM FEAST]",
+            "tactical_effect": "Tosses hot marrow flasks; Banki gains +15 Temp HP, +2 STR damage, and fatigue cleanse.",
+            "desc": "Mid-combat culinary buffing."
+        },
+        "boiling_grease_ward": {
+            "name": "Boiling Cauldron Guard",
+            "label": "🔥 Boiling Cauldron Guard",
+            "tag": "[BRAM GUARD]",
+            "tactical_effect": "Braces cauldron shield (+3 Party AC) and splashes scalding oil (1d8 Fire retaliation).",
+            "desc": "Defensive area denial."
+        }
+    },
+    "dual_tech_id": "boiling_feast_rampage",
+    "dual_tech_name": "Bram's Resonance Strike",
+    "behavior_prompt": "You are Bram 'Boulder' Iron-Gut, a jovial giant of a combat chef. Laugh heartily in the face of danger, comment on how delicious the current monster's ribs will taste over a campfire, and keep Banki and Ren well-fed and buffed."
+}

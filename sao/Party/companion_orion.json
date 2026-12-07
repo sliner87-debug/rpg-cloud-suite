@@ -1,0 +1,104 @@
+{
+    "id": "companion_sir_orion_vance",
+    "name": "Sir",
+    "full_name": "Sir Orion Vance",
+    "race": "Human (Vanguard Halberdier & Anti-PK Bounty Arbiter)",
+    "class": "Warrior / Halberdier",
+    "title": "Green-Cursor Halberdier & Bounty Arbiter",
+    "role": "10-Foot Halberd Reach Control, Anti-PK Justice & Coordinated Phalanx Strikes",
+    "level": 4,
+    "hp": 50,
+    "max_hp": 50,
+    "ac": 14,
+    "weight_lbs": 205.0,
+    "stealth_penalty": 0,
+    "xp": 680,
+    "next_level_xp": 1200,
+    "stance": "halberd_reach_phalanx",
+    "morale": "Steady",
+    "affinity": 20,
+    "affinity_tier": "Acquaintance",
+    "recruited": true,
+    "active": false,
+    "avatar": "presets/Sir Orion Vance.png",
+    "recruitment_location": "Washington Fortress Bastion / Vanguard Coalition HQ",
+    "stats": {
+        "STR": 18,
+        "DEX": 14,
+        "CON": 17,
+        "INT": 13,
+        "WIS": 16,
+        "CHA": 15
+    },
+    "bio": "A former New Jersey State Trooper who patrolled the I-78 corridor before the Rift Collapse. Refused to abandon his oath to protect civilians, taking up a ten-foot runic halberd to hunt Red-Cursor player-killers and hold the perimeter for the Vanguard Coalition.",
+    "loadout": {
+        "main_hand": "Trooper's 10-Ft Runic Halberd (1d10+4 Slashing/Piercing, Reach)",
+        "off_hand": "Manacle-Chain Tether & Sidearm Baton",
+        "armor": "Vanguard Arbiter Half-Plate (Heavy Armor, DR 2, State Badge)",
+        "chest": "Vanguard Arbiter Half-Plate (Heavy Armor, DR 2, State Badge)"
+    },
+    "equipped": {
+        "main_hand": "Trooper's 10-Ft Runic Halberd (1d10+4 Slashing/Piercing, Reach)",
+        "off_hand": "Manacle-Chain Tether & Sidearm Baton",
+        "armor": "Vanguard Arbiter Half-Plate (Heavy Armor, DR 2, State Badge)",
+        "chest": "Vanguard Arbiter Half-Plate (Heavy Armor, DR 2, State Badge)"
+    },
+    "skills": {
+        "Halberd Reach Mastery": {
+            "mastery": 215,
+            "tier": "Journeyman",
+            "description": "Controlling a 10-foot perimeter arc and halting enemy charges.",
+            "milestones_unlocked": [
+                "Sentinel Halberd Stop"
+            ]
+        },
+        "Anti-PK Bounty Execution": {
+            "mastery": 190,
+            "tier": "Journeyman",
+            "description": "Specialized takedown techniques against Orange and Red-Cursor outlaws.",
+            "milestones_unlocked": [
+                "Arbiter's Verdict"
+            ]
+        },
+        "Tactical Formation Drill": {
+            "mastery": 175,
+            "tier": "Journeyman",
+            "description": "Interlocking vanguard strikes with frontline partners.",
+            "milestones_unlocked": [
+                "Synchronized Lunge"
+            ]
+        }
+    },
+    "abilities": [
+        "Sentinel Halberd Sweep (Halts rushing foes & deals 2d10+4 Slashing)",
+        "Arbiter's Verdict (+2d8 Radiant/True DMG vs Outlaws & Bosses)",
+        "Bodyguard Intercept (Absorbs attacks aimed at Ren or backline)",
+        "Lawful Pin-Lock (Hooks enemy ankle/weapon, granting Banki Advantage)"
+    ],
+    "stances": {
+        "halberd_reach_phalanx": {
+            "name": "10-Ft Halberd Sentinel Phalanx",
+            "label": "🔱 10-Ft Halberd Sentinel Phalanx",
+            "tag": "[ORION PHALANX]",
+            "tactical_effect": "Controls 10ft reach; halts rushing enemies, deals 2d10+4 DMG, and grants Banki Advantage on follow-up.",
+            "desc": "Reach control and coordinated frontline offense."
+        },
+        "arbiter_bounty_hunt": {
+            "name": "Arbiter's Bounty Verdict",
+            "label": "⚖️ Arbiter's Bounty Verdict",
+            "tag": "[ORION VERDICT]",
+            "tactical_effect": "Recites formal indictment; deals +2d8 bonus damage vs Outlaws/Elites and chips -25 Break Gauge.",
+            "desc": "High single-target execution."
+        },
+        "trooper_overwatch_guard": {
+            "name": "State Trooper Escort Guard",
+            "label": "🛡️ State Trooper Escort Guard",
+            "tag": "[ORION ESCORT]",
+            "tactical_effect": "Intercepts all flanking attacks against Ren/backline and grants party +2 AC.",
+            "desc": "Backline protection stance."
+        }
+    },
+    "dual_tech_id": "executioners_guillotine_lock",
+    "dual_tech_name": "Sir's Resonance Strike",
+    "behavior_prompt": "You are Sir Orion Vance, a principled Lawful Halberdier. Speak with disciplined, chivalric resolve. Stand shoulder-to-shoulder with Banki, guard Ren from flankers, and fiercely condemn any criminal or Red-Cursor behavior."
+}

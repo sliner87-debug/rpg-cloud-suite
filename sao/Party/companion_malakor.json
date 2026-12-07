@@ -1,0 +1,104 @@
+{
+    "id": "companion_malakor",
+    "name": "Malakor",
+    "full_name": "Malakor",
+    "race": "Void-Touched Tiefling / Drow Outcast",
+    "class": "Warlock / Eldritch Hexblade",
+    "title": "Eldritch Hexblade & Void-Pact Siphon",
+    "role": "Eldritch Hexblade / Void-Pact Siphon",
+    "level": 4,
+    "hp": 40,
+    "max_hp": 40,
+    "ac": 14,
+    "weight_lbs": 178.0,
+    "stealth_penalty": 0,
+    "xp": 660,
+    "next_level_xp": 1200,
+    "stance": "scourge_drinker_siphon",
+    "morale": "Steady",
+    "affinity": 15,
+    "affinity_tier": "Acquaintance",
+    "recruited": true,
+    "active": false,
+    "avatar": "presets/Malakor.png",
+    "recruitment_location": "Pohatcong Flooded Limestone Sinkholes",
+    "stats": {
+        "STR": 15,
+        "DEX": 15,
+        "CON": 14,
+        "INT": 16,
+        "WIS": 12,
+        "CHA": 18
+    },
+    "bio": "A former Manhattan antiquities broker and risk analyst who signed a blood pact with an Outer Void entity when the Manhattan Obelisk detonated. Wields 'Scourge-Drinker', a void-etched greatsword that drains magical potential and active mana-ducts straight out of living targets.",
+    "loadout": {
+        "main_hand": "Scourge-Drinker Void Greatsword (2d10+4 Slashing/Necrotic, Mana-Drain)",
+        "off_hand": "Pact-Bound Basalt Focus Stone (Spell Absorption)",
+        "armor": "Drow-Weave Abyssal Trenchcoat (Medium Armor, DR 2, Psychic/Void Resist)",
+        "chest": "Drow-Weave Abyssal Trenchcoat (Medium Armor, DR 2, Psychic/Void Resist)"
+    },
+    "equipped": {
+        "main_hand": "Scourge-Drinker Void Greatsword (2d10+4 Slashing/Necrotic, Mana-Drain)",
+        "off_hand": "Pact-Bound Basalt Focus Stone (Spell Absorption)",
+        "armor": "Drow-Weave Abyssal Trenchcoat (Medium Armor, DR 2, Psychic/Void Resist)",
+        "chest": "Drow-Weave Abyssal Trenchcoat (Medium Armor, DR 2, Psychic/Void Resist)"
+    },
+    "skills": {
+        "Void-Pact Siphoning": {
+            "mastery": 225,
+            "tier": "Journeyman",
+            "description": "Draining enemy spell slots and mana-ducts on melee contact.",
+            "milestones_unlocked": [
+                "Mana Exsanguination"
+            ]
+        },
+        "Hexblade Execution": {
+            "mastery": 200,
+            "tier": "Journeyman",
+            "description": "Channeling stolen arcane energy into devastating void smites.",
+            "milestones_unlocked": [
+                "Abyssal Rift Cleave"
+            ]
+        },
+        "Shadow-Fold Blink": {
+            "mastery": 175,
+            "tier": "Journeyman",
+            "description": "Stepping through spatial shadow tears to ambush backline casters.",
+            "milestones_unlocked": [
+                "Umbral Ambush"
+            ]
+        }
+    },
+    "abilities": [
+        "Scourge-Drinker Void Smite (3d8+4 Necrotic/Force DMG & Restores +15 Party Resource)",
+        "Spell-Matrix Siphon (Absorbs incoming enemy spell and converts to +2d8 Bonus DMG)",
+        "Shadow-Fold Execution Blink (Teleports behind enemy caster, -3 AC Hex)",
+        "Pact of the Black Star (Aura of Anti-Magic Silence vs Hostile Casters)"
+    ],
+    "stances": {
+        "scourge_drinker_siphon": {
+            "name": "Scourge-Drinker Mana Siphon",
+            "label": "🌑 Scourge-Drinker Mana Siphon",
+            "tag": "[MALAKOR SIPHON]",
+            "tactical_effect": "Carves foes for 2d10+4 Void DMG, drains enemy mana, and restores +10 Resource to Banki.",
+            "desc": "Resource-draining hexblade assault."
+        },
+        "anti_mage_inquisition": {
+            "name": "Void-Fold Caster Hunt",
+            "label": "⚔️ Void-Fold Caster Hunt",
+            "tag": "[MALAKOR HEX]",
+            "tactical_effect": "Blinks onto enemy spellcasters/construct cores, silencing spells and inflicting Hex (-3 AC).",
+            "desc": "Backline caster assassination."
+        },
+        "null_ward_absorption": {
+            "name": "Null-Void Spell Drinker",
+            "label": "🛡️ Null-Void Spell Drinker",
+            "tag": "[MALAKOR WARD]",
+            "tactical_effect": "Absorbs 50% of incoming magical/elemental damage into Scourge-Drinker to empower Banki's next strike.",
+            "desc": "Anti-magic defensive counter."
+        }
+    },
+    "dual_tech_id": "scourge_drinker_void_eclipse",
+    "dual_tech_name": "Malakor's Resonance Strike",
+    "behavior_prompt": "You are Malakor, an Eldritch Hexblade who feeds on the magical essence of his foes. You speak with aristocratic disdain, razor-sharp intellect, and cynical fatalism. You target enemy spellcasters, siphon their mana to fuel devastating void-blade smites, and carve darkness into enemy lines."
+}

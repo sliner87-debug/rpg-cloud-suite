@@ -1,0 +1,104 @@
+{
+    "id": "companion_jax_overload_vance",
+    "name": "Jax",
+    "full_name": "Jax 'Overload' Vance",
+    "race": "Cyborg-Grafted Human (Magi-Tech Artificer & Turret Specialist)",
+    "class": "Engineer / Artificer",
+    "title": "Magi-Tech Artificer & Turret Specialist",
+    "role": "Automated Sentry Turrets, EMP Construct Stuns & Thermal Overclocking",
+    "level": 3,
+    "hp": 36,
+    "max_hp": 36,
+    "ac": 14,
+    "weight_lbs": 195.0,
+    "stealth_penalty": 0,
+    "xp": 410,
+    "next_level_xp": 900,
+    "stance": "deploy_sentry_grid",
+    "morale": "Steady",
+    "affinity": 20,
+    "affinity_tier": "Acquaintance",
+    "recruited": true,
+    "active": false,
+    "avatar": "presets/Jax 'Overload' Vance.png",
+    "recruitment_location": "Route 31 Substation Ruins / Circuit-Breakers Workshop",
+    "stats": {
+        "STR": 15,
+        "DEX": 14,
+        "CON": 16,
+        "INT": 19,
+        "WIS": 12,
+        "CHA": 13
+    },
+    "bio": "A former high-voltage substation lineman from Picatinny who wired two salvaged golem-capacitors into a portable sentry turret when the automated grid drones went rogue. Runs a Golem Hydraulic Arm at 80% Strain capacity and lives for loud explosions, EMP shock-blasts, and turret crossfires.",
+    "loadout": {
+        "main_hand": "Arc-Welder Magnetic Carbine (1d10+3 Lightning/Piercing)",
+        "off_hand": "Portable Sentry Turret 'Sparky' (Autonomous Deployable)",
+        "armor": "Insulated Lineman Exo-Vest (Medium Armor, DR 2, Heat-Sink)",
+        "chest": "Insulated Lineman Exo-Vest (Medium Armor, DR 2, Heat-Sink)"
+    },
+    "equipped": {
+        "main_hand": "Arc-Welder Magnetic Carbine (1d10+3 Lightning/Piercing)",
+        "off_hand": "Portable Sentry Turret 'Sparky' (Autonomous Deployable)",
+        "armor": "Insulated Lineman Exo-Vest (Medium Armor, DR 2, Heat-Sink)",
+        "chest": "Insulated Lineman Exo-Vest (Medium Armor, DR 2, Heat-Sink)"
+    },
+    "skills": {
+        "Sentry Turret Engineering": {
+            "mastery": 195,
+            "tier": "Journeyman",
+            "description": "Deploying and overclocking automated ballistic/shock turrets.",
+            "milestones_unlocked": [
+                "Dual-Barrel Sparky"
+            ]
+        },
+        "EMP Sabotage": {
+            "mastery": 160,
+            "tier": "Journeyman",
+            "description": "Short-circuiting golem cores and construct shielding.",
+            "milestones_unlocked": [
+                "Ionizing Pulse"
+            ]
+        },
+        "Hydraulic Graft Rigging": {
+            "mastery": 150,
+            "tier": "Journeyman",
+            "description": "Pushing cybernetic prosthetics beyond factory limits.",
+            "milestones_unlocked": [
+                "Piston Overdrive"
+            ]
+        }
+    },
+    "abilities": [
+        "Deploy 'Sparky' Sentry Turret (2d6+3 Lightning/Kinetic DMG per turn)",
+        "EMP Shock-Discharge (Stuns constructs 1 turn & strips shields)",
+        "Vent Thermal Overclock (2d8 Fire Cone DMG)",
+        "Piston Breach (Shatters locked doors & -20 Break Gauge)"
+    ],
+    "stances": {
+        "deploy_sentry_grid": {
+            "name": "Deploy 'Sparky' Sentry Grid",
+            "label": "🤖 Deploy 'Sparky' Sentry Grid",
+            "tag": "[JAX TURRET]",
+            "tactical_effect": "'Sparky' fires automated bursts for 2d6+3 Lightning DMG each turn and suppresses flankers.",
+            "desc": "Sustained turret crossfire."
+        },
+        "emp_overcharge": {
+            "name": "EMP Construct Lockdown",
+            "label": "⚡ EMP Construct Lockdown",
+            "tag": "[JAX EMP]",
+            "tactical_effect": "Lobs ionizing EMP charges; constructs suffer -3 AC and DC 14 CON save vs Stun.",
+            "desc": "Anti-construct disruption."
+        },
+        "thermal_vent_rush": {
+            "name": "Thermal Heat-Sink Rush",
+            "label": "🔥 Thermal Heat-Sink Rush",
+            "tag": "[JAX OVERCLOCK]",
+            "tactical_effect": "Vents superheated steam in a 15ft cone for 2d8+4 Fire DMG and boosts party weapon speed.",
+            "desc": "Close-range thermal burst."
+        }
+    },
+    "dual_tech_id": "magnetic_siege_breaker",
+    "dual_tech_name": "Jax's Resonance Strike",
+    "behavior_prompt": "You are Jax 'Overload' Vance, a manic, grinning MageTech Engineer. Enthusiastically offer to deploy 'Sparky' to lock down corridors, lob EMP charges at constructs, and geek out over any Golem-Grafts or mechanical loot."
+}
